@@ -1,12 +1,13 @@
 # Aven Properties — فهرس مكتبة المهارات (`INDEX.md`)
 
-**إجمالي مجلدات المهارات:** **287 مجلد مهارة** داخل `.agents/skills/`  
+**إجمالي مجلدات المهارات:** **288 مجلد مهارة** داخل `.agents/skills/`  
 **الفهرس التفصيلي الكامل:** [skills-index.csv](skills-index.csv)  
 **تعليمات الشات الدائمة والبايو:** [AGENTS.md](AGENTS.md)
 
 ## أبرز مهارات المونتاج والفيديو والعقارات المضافة حديثًا (44 مهارة)
 
 ### 🎬 المونتاج وإيديت العقارات
+- `real-estate-montage-styles` — 7 استايلات مونتاج ريل إستيت (إنستجرام + جيت هاب 2026): Speed Ramp، Before & After، Talking-Head، Luxury Calm، Neighborhood، Kinetic Typography، Split-Screen
 - `realestate-video-montage` — هيكل Reels العقارات (`9:16`)، أسلوب Talking-head + B-roll، ترجمة عربية RTL
 - `real-estate-editor` — مونتاج فيديوهات عرض الوحدات العقارية
 - `walkthrough-tour` — إيقاع جولات العقارات متعددة الغرف
