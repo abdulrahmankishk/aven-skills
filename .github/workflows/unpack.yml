@@ -2,7 +2,7 @@ name: unpack-skills
 on:
   push:
     paths:
-      - 'aven-claude-code-skills.zip'
+      - '*.zip'
   workflow_dispatch:
 permissions:
   contents: write
@@ -13,14 +13,16 @@ jobs:
       - uses: actions/checkout@v4
       - name: Unpack zip into .agents/skills
         run: |
+          ZIP=$(ls -1 *.zip 2>/dev/null | head -1)
+          echo "using zip: $ZIP"
           rm -rf /tmp/unpacked
           mkdir -p /tmp/unpacked
-          unzip -q aven-claude-code-skills.zip -d /tmp/unpacked
+          unzip -q "$ZIP" -d /tmp/unpacked
           mkdir -p .agents/skills
           cp -R /tmp/unpacked/aven-claude-code/skills/. .agents/skills/
           cp /tmp/unpacked/aven-claude-code/skills-index.csv skills-index.csv
           cp /tmp/unpacked/aven-claude-code/README.md README-claude-code-installer.md
-          rm -f aven-claude-code-skills.zip
+          rm -f *.zip
           git config user.name "aven-skills-bot"
           git config user.email "actions@github.com"
           git add -A
