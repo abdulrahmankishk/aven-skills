@@ -1,6 +1,6 @@
 # Aven Properties — مكتبة المهارات
 
-**243 مهارة** جاهزة لـ **Antigravity** (وClaude Code). كل مهارة فولدر فيه `SKILL.md`.
+**287 مهارة** جاهزة لـ **Antigravity** (وClaude Code). كل مهارة فولدر فيه `SKILL.md`.
 
 ## الشكل
 
@@ -18,7 +18,9 @@ Antigravity بيقرا المهارات من `.agents/skills/` في الريبو
 
 ## الملفات
 
-- `.agents/skills/` — الـ243 مهارة (اسم الفولدر = اسم المهارة في الـfrontmatter).
+- `.agents/skills/` — الـ287 مهارة (اسم الفولدر = اسم المهارة في الـfrontmatter).
+- `AGENTS.md` — التعليمات الدائمة لكل شات جديد + البايو + أول رسالة واتساب.
+- `INDEX.md` — فهرس سريع لأبرز مهارات المونتاج والفيديو والعقارات.
 - `skills-index.csv` — كل مهارة: الاسم + مصدرها في مكتبة Aven + وصفها.
 - `README-claude-code-installer.md` — طريقة تسطيب نفس المكتبة على Claude Code.
 
