@@ -1,0 +1,28 @@
+name: unpack-skills
+on:
+  push:
+    paths:
+      - 'aven-claude-code-skills.zip'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack zip into .agents/skills
+        run: |
+          rm -rf /tmp/unpacked
+          mkdir -p /tmp/unpacked
+          unzip -q aven-claude-code-skills.zip -d /tmp/unpacked
+          mkdir -p .agents/skills
+          cp -R /tmp/unpacked/aven-claude-code/skills/. .agents/skills/
+          cp /tmp/unpacked/aven-claude-code/skills-index.csv skills-index.csv
+          cp /tmp/unpacked/aven-claude-code/README.md README-claude-code-installer.md
+          rm -f aven-claude-code-skills.zip
+          git config user.name "aven-skills-bot"
+          git config user.email "actions@github.com"
+          git add -A
+          git commit -m "Unpack skills into .agents/skills [skip ci]" || true
+          git push
