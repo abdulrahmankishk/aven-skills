@@ -25,8 +25,10 @@ jobs:
           cp /tmp/unpacked/aven-claude-code/skills-index.csv skills-index.csv
           cp /tmp/unpacked/aven-claude-code/README.md README-claude-code-installer.md
           rm -f *.zip
+          echo "dirs copied: $(ls -1 .agents/skills | wc -l)"
           git config user.name "aven-skills-bot"
           git config user.email "actions@github.com"
+          rm -f .git/index
           git add -A
           git commit -m "Unpack skills into .agents/skills [skip ci]" || true
           git push
