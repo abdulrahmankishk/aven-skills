@@ -1,0 +1,24 @@
+---
+name: claude-skills-humanizer
+description: 'Humanizer'
+---
+
+# Humanizer
+
+**الحالة:** ✅ جاهزة للرفع على Claude · **المصدر:** blader/humanizer · **الرخصة:** MIT · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦
+
+## بتعمل إيه
+بتعيد كتابة النص اللي شكله AI ليبدو أسلوبك
+
+## تنفع في
+الكابشن والسكربتات والنشرات
+
+## الملفات
+الزيب الجاهز للرفع: `/downloads/claude-skills-bundle/humanizer.zip` — جواه `SKILL.md` في الجذر + ملفات مساعدة + `LICENSE`.
+النسخة المقروءة: `cat /downloads/claude-skills-bundle/humanizer/SKILL.md`
+
+## المصدر الأصلي
+جاءت من كاروسيل @thesanskaarsingh «١٠ مهارات Claude لصنّاع المحتوى» (٢٥ ديسمبر ٢٠٢٦). المهارة رقم ٦ (`remotion`) مكتوبة عندنا لأن الريبو الأصلي بلا رخصة.
+
+## الحدود
+`skill-creator` فيها سكربتات بتشغّل `claude` كـsubprocess وبتقرا متغيرات البيئة — راجعها قبل تشغيلها على مشروع فيه أسرار.

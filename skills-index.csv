@@ -1,0 +1,244 @@
+﻿name,source,description
+antigravity-superpowers,antigravity/01-superpowers,Superpowers
+antigravity-get-shit-done,antigravity/02-get-shit-done,Get Shit Done
+antigravity-webapp-testing,antigravity/03-webapp-testing,Webapp Testing
+antigravity-playwright,antigravity/04-playwright,Playwright Skill
+antigravity-mcp-builder,antigravity/05-mcp-builder,MCP Builder
+antigravity-expo-skills,antigravity/06-expo-skills,Expo Skills
+antigravity-skill-creator,antigravity/07-skill-creator,Skill Creator
+antigravity-ios-simulator,antigravity/08-ios-simulator,iOS Simulator
+antigravity-frontend-design,antigravity/09-frontend-design,Frontend Design
+antigravity-canvas-design,antigravity/10-canvas-design,Canvas Design
+antigravity-ui-ux-pro-max,antigravity/11-ui-ux-pro-max,UI/UX Pro Max
+antigravity-web-asset-generator,antigravity/12-web-asset-generator,Web Asset Generator
+antigravity-shadcn-ui,antigravity/13-shadcn-ui,shadcn/ui
+antigravity-ui-animation,antigravity/14-ui-animation,UI Animation
+antigravity-web-artifacts-builder,antigravity/15-web-artifacts-builder,Web Artifacts Builder
+antigravity-frontend-slides,antigravity/16-frontend-slides,Frontend Slides
+antigravity-static-analysis,antigravity/17-static-analysis,Static Analysis
+antigravity-sharp-edges,antigravity/18-sharp-edges,Sharp Edges
+antigravity-differential-review,antigravity/19-differential-review,Differential Review
+antigravity-ffuf-web-fuzzing,antigravity/20-ffuf-web-fuzzing,ffuf Web Fuzzing
+antigravity-variant-analysis,antigravity/21-variant-analysis,Variant Analysis
+antigravity-fp-check,antigravity/22-fp-check,FP Check
+antigravity-supply-chain-auditor,antigravity/23-supply-chain-auditor,Supply Chain Auditor
+antigravity-insecure-defaults,antigravity/24-insecure-defaults,Insecure Defaults
+antigravity-copywriting,antigravity/25-copywriting,Copywriting
+antigravity-content-strategy,antigravity/26-content-strategy,Content Strategy
+antigravity-seo-audit,antigravity/27-seo-audit,SEO Audit
+antigravity-marketing-psychology,antigravity/28-marketing-psychology,Marketing Psychology
+antigravity-ai-seo,antigravity/29-ai-seo,AI SEO
+antigravity-pricing-strategy,antigravity/30-pricing-strategy,Pricing Strategy
+antigravity-programmatic-seo,antigravity/31-programmatic-seo,Programmatic SEO
+antigravity-ab-testing,antigravity/32-ab-testing,A/B Testing
+antigravity-remotion,antigravity/33-remotion,Remotion
+antigravity-ffmpeg,antigravity/34-ffmpeg,FFmpeg Skill
+antigravity-remotion-captions,antigravity/35-remotion-captions,Remotion Captions
+antigravity-slack-gif-creator,antigravity/36-slack-gif-creator,Slack GIF Creator
+antigravity-hyperframes,antigravity/37-hyperframes,HyperFrames
+antigravity-remotion-maps,antigravity/38-remotion-maps,Remotion Maps
+antigravity-video-use,antigravity/39-video-use,video-use
+antigravity-openmontage,antigravity/40-openmontage,Video Edit (OpenMontage)
+antigravity-n8n-official,antigravity/41-n8n-official,n8n Official Skills
+antigravity-n8n-workflow-pack,antigravity/42-n8n-workflow-pack,n8n Workflow Pack
+antigravity-docker,antigravity/43-docker,Docker Skills
+antigravity-supabase,antigravity/44-supabase,Supabase
+antigravity-postgres-best-practices,antigravity/45-postgres-best-practices,Postgres Best Practices
+antigravity-cloudflare-workers,antigravity/46-cloudflare-workers,Cloudflare Workers
+antigravity-react-next-perf,antigravity/47-react-next-perf,React & Next.js Perf
+antigravity-browser-use,antigravity/48-browser-use,Browser Use CLI
+automation-n8n-recipes,automation/01-n8n-recipes,أتمتة بـn8n (self-hosted مجاني) — لما تلاقي نفسك بتعمل
+automation-local-cron,automation/02-local-cron,جدولة محلية بدون سيرفر — لما تحتاج حاجة تتكرر كل يوم
+automation-whatsapp-cloud-api,automation/03-whatsapp-cloud-api,واتساب رسمي (Cloud API) — لو احتاج أتمتة رسائل واتساب
+automation-sheets-sync,automation/04-sheets-sync,مزامنة جوجل شيت — لما تحب البيانات تبقى في شيت يتشارك
+automation-aven-10-systems,automation/05-aven-10-systems,العشرة سيستمات بتاعة Aven (من دليل «10 AI Systems for
+automation-manychat-claude-replies,automation/06-manychat-claude-replies,رد آلي على العملاء بشخصيتك (دليل ندى عودة — الدرس ٨
+automation-free-ai-stack,automation/07-free-ai-stack,ستاك الأدوات المجانية — إيه اللي بنستخدمه بدل إيه
+automation-brand-claim,automation/08-brand-claim,توثيق براند Aven جوه ChatGPT (لو احتاجناه بعدين)
+automation-build-with-ai-method,automation/09-build-with-ai-method,منهج «ابنِ بالذكاء الاصطناعي» — من سلمان الفارس
+automation-free-api-tiers,automation/10-free-api-tiers,مفاتيح API: إيه اللي ببلاش وإيه اللي بفلوس — السبب
+automation-gemini-free,automation/11-gemini-free,Gemini المجاني — المفتاح شغّال (اتأكد ١٣ ديسمبر ٢٠٢٦)
+automation-tool-alternatives,automation/12-tool-alternatives,بدائل وشبيهات كل أداة بعتها كشك (١٣ ديسمبر ٢٠٢٦)
+automation-agentic-patterns,automation/13-agentic-patterns,بناء وكيل شغّال: الأنماط الأربعة + الاختبار وتحليل
+automation-fastsh,automation/14-fastsh,fastsh — مسرّع أوامر للوكلاء على **ويندوز** (MIT)
+automation-fastsh-tools,automation/15-fastsh-tools,٣ أدوات من fastsh — منفّذة عندنا وشغّالة (مش أفكار)
+automation-skillspector,automation/16-skillspector,SkillSpector — فحص أمان أي سكيل قبل تثبيته
+automation-skill-creator,automation/17-skill-creator,Skill Creator — منهجية بناء وتقييم السكيلز (مش متثبت)
+automation-markitdown,automation/18-markitdown,MarkItDown — تحويل PDF وWord وExcel لـMarkdown
+claude-skills-humanizer,claude-skills/01-humanizer,Humanizer
+claude-skills-copywriting,claude-skills/02-copywriting,Copywriting
+claude-skills-social,claude-skills/03-social,Social
+claude-skills-content-strategy,claude-skills/04-content-strategy,Content Strategy
+claude-skills-marketing-psychology,claude-skills/05-marketing-psychology,Marketing Psychology
+claude-skills-remotion,claude-skills/06-remotion,Remotion
+claude-skills-canvas-design,claude-skills/07-canvas-design,Canvas Design
+claude-skills-theme-factory,claude-skills/08-theme-factory,Theme Factory
+claude-skills-frontend-design,claude-skills/09-frontend-design,Frontend Design
+claude-skills-skill-creator,claude-skills/10-skill-creator,Skill Creator
+claude-skills-agency-director,claude-skills/11-agency-director,Agency Director
+claude-skills-reels-testing-system,claude-skills/12-reels-testing-system,Reels Testing System
+claude-skills-ponytail,claude-skills/13-ponytail,Ponytail
+claude-skills-skillspector-skill,claude-skills/14-skillspector-skill,SkillSpector (مهارة الفحص)
+content-why-people-like,content/01-why-people-like,ليه الناس بتحب حاجة؟ ٦ أسباب قابلة للاستخدام
+content-shareable-content,content/02-shareable-content,إيه اللي بيخلّي المحتوى يتشارك ويتحفظ
+content-trust-broker,content/03-trust-broker,إيه اللي بيخلّي حد يثق في وسيط ويبعتله رقمه
+content-persona-tone,content/04-persona-tone,تبقى «شخص معروف» مش «صفحة إعلانات»
+content-posting-rhythm,content/05-posting-rhythm,إيقاع النشر و٥ أنواع محتوى متكررة
+content-what-repels,content/06-what-repels,اللي بيكرّه الناس — وكسر السمعة
+content-weekly-plan,content/07-weekly-plan,خطة أسبوع محتوى على قد الوقت اللي موجود فعلًا — الخطة
+context-head-chef,context/01-head-chef,Head Chef
+context-token-saver,context/02-token-saver,Token Saver
+context-token-optimizer-fast-path,context/03-token-optimizer-fast-path,Token Optimizer — Fast Path
+context-token-optimizer-ultimate,context/04-token-optimizer-ultimate,Token Optimizer — Ultimate
+context-agentic-harness-patterns,context/05-agentic-harness-patterns,Agentic Harness Patterns
+context-context7-docs,context/06-context7-docs,Context7 Docs
+data-lead-list-builder,data/01-lead-list-builder,بناء قايمة ليدز من مصادر عامة — لما تجمع أسماء شركات
+data-csv-clean,data/02-csv-clean,تنظيف أي CSV — لما يوصلك ملف من حد أو تصدير من منصة
+data-company-verify,data/03-company-verify,تأكيد شركة من السجل التجاري — قبل أي تعامل أو إرسال
+data-email-verify,data/04-email-verify,تأكيد إيميلات قبل الإرسال — قبل أي إرسال جماعي
+data-excel-report,data/05-excel-report,إكسل منسّق من أي CSV — لما تحتاج تسلّم تقرير لعميل أو
+data-pdpl-guardrails,data/06-pdpl-guardrails,ضوابط قانون حماية البيانات — أي شغل فيه بيانات عملاء
+economy-macro-dashboard,economy/01-macro-dashboard,لوحة مؤشرات الاقتصاد — لما تحتاج تتكلم بثقة عن الفايدة
+economy-interest-impact,economy/02-interest-impact,أثر الفايدة على السوق — لما عميل يسأل «أستنى لما
+economy-price-index,economy/03-price-index,مؤشر أسعار عقاري محلي — لما تعايز تتابع تغيّر الأسعار
+economy-mortgage-finance,economy/04-mortgage-finance,التمويل العقاري والتضخم — الحساب اللي بيقنع — لما
+legal-company-setup,legal/01-company-setup,تأسيس شركة عقارات (GAFI) — لما تبدأ تسجيل Aven
+legal-broker-register,legal/02-broker-register,القيد في سجل السماسرة العقاريين — أي وساطة عقارية بأجر
+legal-brokerage-contract,legal/03-brokerage-contract,عقد سمسرة (docx) — كل صفقة — العقد المكتوب بقى إلزامي
+legal-tax-obligations,legal/04-tax-obligations,الالتزامات الضريبية — من أول يوم فيه إيراد عمولة
+legal-pdpl,legal/05-pdpl,حماية البيانات في التشغيل — لما تخزّن بيانات عملاء أو
+marketing-carousel-instagram,marketing/01-carousel-instagram,كاروسيل إنستجرام لعقار — لما تعرض عقار على
+marketing-listing-card,marketing/02-listing-card,كارت عقار واحد + QR واتساب — لما تحتاج صورة واحدة
+marketing-caption-arabic,marketing/03-caption-arabic,كابشن عربي بستايل Aven — لكل بوست أو ريل محتاج كابشن
+marketing-reel-script,marketing/04-reel-script,سكريبت ريل ٣٠ ثانية — لما تعمل ريل عن عقار أو نصيحة
+marketing-content-calendar,marketing/05-content-calendar,تقويم محتوى ٣٠ يوم — لما تحتاج خطة محتوى شهرية بدل ما
+marketing-brand-kit,marketing/06-brand-kit,هوية Aven: ألوان وخط ونبرة — أي حاجة بتتصمم للمكتب
+marketing-whatsapp-broadcast,marketing/07-whatsapp-broadcast,برودكاست واتساب بالضوابط — لما تنزل عقار جديد وتعرضه
+marketing-facebook-groups,marketing/08-facebook-groups,نشر في جروبات فيسبوك — لما تنزل عقار في جروبات
+marketing-seo-local,marketing/09-seo-local,ظهور المكتب في البحث المحلي — لما حد يدوّر «وسيط عقاري
+marketing-positioning-aven,marketing/10-positioning-aven,Positioning (Obviously Awesome) — مطبّق على Aven
+marketing-offer-building,marketing/11-offer-building,بناء عرض (Grand Slam Offer) — $100M Offers
+marketing-wondel-library,marketing/12-wondel-library,مكتبة Wondel — ٥١ إطار عمل كسكيلز مجانية
+marketing-carousel-system,marketing/13-carousel-system,سيستم كاروسيل Aven (براند نوت + ديزاين سيستم + تخطيط)
+marketing-meta-ads-table,marketing/14-meta-ads-table,تقرير إعلانات ميتا (جدول عربي + توصيات) — تخترع رقم أو
+marketing-before-you-pay,marketing/15-before-you-pay,قبل ما تدفع — تشيك ليست اشتراك أو أداة
+marketing-marketing-audit-team,marketing/16-marketing-audit-team,فريق تسويق كامل: تدقيق ١٢ مرحلة + خطة ٣٠ يوم (من دليل
+marketing-aven-brand-guidelines,marketing/17-aven-brand-guidelines,هوية Aven — الدليل اللي أي مخرج بيتقيد بيه — قاعدة
+marketing-content-system-method,marketing/18-content-system-method,سيستم المحتوى اليومي — المنهج (من gwk لمحمد خلف الله)
+marketing-humanizer-arabic,marketing/19-humanizer-arabic,Humanizer عربي — تنضيف بصمة الكتابة الآلية
+marketing-ad-copy-framework,marketing/20-ad-copy-framework,كتابة إعلان عقاري بيبيع (فرايموركس) — تكتب إعلان «واعي
+marketing-storytelling-ads,marketing/21-storytelling-ads,ستوريتيلنج للإعلان والفيديو (٣٠ ثانية)
+marketing-hooks-copywriting,marketing/22-hooks-copywriting,الهوكس — أول ٣ ثواني
+marketing-fb-ads-geo,marketing/23-fb-ads-geo,إعلانات فيسبوك للعقارات — استهداف المناطق
+marketing-obviously-awesome-positioning,marketing/24-obviously-awesome-positioning,استخدمها عشان تحدد Aven بتخدم مين وإيه اللي العميل
+marketing-storybrand-messaging,marketing/25-storybrand-messaging,استخدمها لما عايز تعريف Aven في البايو أو مقدمة مكالمة
+marketing-contagious,marketing/26-contagious,استخدمها لعمل فكرة ريل أو صورة واتساب تستاهل تتبعت، من
+marketing-made-to-stick,marketing/27-made-to-stick,استخدمها لمراجعة بيان، هوك لريل أو افتتاحية مكالمة من
+marketing-predictable-revenue,marketing/28-predictable-revenue,استخدمها لتقسيم وقت جلب الليدز عن التأهيل والمعاينات
+marketing-marketing-council,marketing/29-marketing-council,مجلس التسويق — ١٢ خبير بيتخانقوا على قرارك
+marketing-social-playbook,marketing/30-social-playbook,بلايبوك السوشيال — المنصات والقوالب والحدود
+marketing-marketingskills,marketing/31-marketingskills,حزمة marketingskills — ٥٣ مهارة تسويق (Corey Haines)
+motion-remotion-lower-third,motion/01-remotion-lower-third,لوور ثيرد بالكود (Remotion) — لما تحتاج اسم
+motion-price-ticker,motion/02-price-ticker,موشن أسعار/أرقام — لما تعرض تغيّر سعر أو إحصائية (سعر
+motion-logo-sting,motion/03-logo-sting,انترو لوجو ٢ ثانية — بداية كل ريل — بصمة بصرية بتخلي
+motion-floorplan-3d,motion/04-floorplan-3d,من مخطط لمجسم/جولة — لما المطور يديك مخطط وانت عايز
+motion-spatial-code-hud,motion/05-spatial-code-hud,ستايل SPATIAL CODE HUD (ستايل ٣ من ٣٠
+motion-html-to-video,motion/06-html-to-video,HTML/CSS → فيديو (Chrome headless) — لما تحتاج موشن
+motion-hyperframes-vs-alternatives,motion/07-hyperframes-vs-alternatives,HyperFrames والبدائل — مقارنة عملية — | | HyperFrames
+motion-arabic-motion-prompts,motion/08-arabic-motion-prompts,برومبتات موشن معرّبة (من Claude Motion Pack) — كل مرة
+motion-goal-motion-analysis,motion/09-goal-motion-analysis,Turn a football goal clip into a broadcast-style
+motion-remotion-templates,motion/10-remotion-templates,٥٠ قالب Remotion مجاني (MIT) — مكسب سريع
+motion-reanimate,motion/11-reanimate,Reanimate — تفكيك حركة من مرجع ومطابقتها بالأرقام
+motion-remotion-video,motion/12-remotion-video,فيديو بالكود بـRemotion — أي فيديو متكرر أو متولّد من
+motion-explainer-video,motion/13-explainer-video,فيديو شرح ٣٠–٩٠ ثانية — شرح «إزاي بتشتري في التجمع» أو
+motion-animated-infographic,motion/14-animated-infographic,إنفوجرافيك متحرك — مقارنة منطقتين أو مشروعين بأرقام
+motion-chart-animation,motion/15-chart-animation,تحريك أرقام ورسوم بيانية — أسعار المتر في التجمع عبر
+motion-talking-head-b-roll,motion/16-talking-head-b-roll,B-roll على فيديو كلام — أي فيديو معاينة أو كلام لكشك
+motion-lower-thirds,motion/17-lower-thirds,شرائط الأسماء والزوايا (lower thirds) — اسم المشروع
+motion-motion-art-direction,motion/18-motion-art-direction,إدارة فنية للحركة — قبل أي فيديو: يحدد «إحساس Aven»
+motion-animation-principles,motion/19-animation-principles,مبادئ الحركة (ليه الحركة بتبان رخيصة) — لما حركة تطلع
+motion-javascript-animation,motion/20-javascript-animation,أنيميشن بالكود من غير أصول — لما ميبقاش فيه صور للعقار
+ops-weekly-report,ops/01-weekly-report,تقرير أسبوعي — كل أحد — تعرف كم ليد جديد، كم معاينة
+ops-file-naming,ops/02-file-naming,تسمية الملفات — عشان تلاقي أي ملف بعد ٣ شهور. الفوضى
+ops-backup,ops/03-backup,نسخة احتياطية — أي شغل مهم على الجهاز — المكتبة
+ops-invoice,ops/04-invoice,فاتورة عمولة — لما صفقة تتم — فاتورة فورية بمعادلات
+ops-meeting-notes,ops/05-meeting-notes,مستند اجتماع: قرارات + مهام + مواعيد
+ops-writing-plans,ops/06-writing-plans,كتابة خطة تنفيذ قبل أي شغل متعدد الخطوات
+ops-verification-before-done,ops/07-verification-before-done,التحقق قبل ما تقول «خلص»
+ops-decision-thinking,ops/08-decision-thinking,تفكير القرار — ٤ أدوات تمنع قرارات غبية
+ops-critical-thinking,ops/09-critical-thinking,تفكير نقدي — إزاي تفحص أي ادعاء
+ops-appflowy,ops/10-appflowy,AppFlowy — ملاحظات وخطط محتوى (أداة موثقة، مش متثبتة)
+ops-chatwoot,ops/11-chatwoot,Chatwoot — صندوق رسائل موحّد (أداة موثقة، مش متثبتة)
+ops-cal-diy,ops/12-cal-diy,Cal.diy — حجوزات سيلف-هوست (أداة موثقة — ومش منصوح
+ops-openproject,ops/13-openproject,OpenProject — إدارة مشاريع (أداة موثقة، مش متثبتة)
+ops-task-observer,ops/14-task-observer,Task Observer — سكيل بيتعلم من تصليحاتك (مراجَع، مش
+ops-master-directive,ops/15-master-directive,البروتوكول الدائم (v2) — نسخة عمل من MASTER SYSTEM
+psychology-influence,psychology/01-influence,التأثير — ٧ مبادئ Cialdini في البيع العقاري
+psychology-pre-suasion,psychology/02-pre-suasion,Pre-Suasion — جهّز ذهن العميل قبل ما تعرض — قبل عرض
+realestate-listing-format,realestate/01-listing-format,فورم البيان بتاعه — الفورم اللي هو معروف بيه (النقطة
+realestate-photo-shotlist,realestate/02-photo-shotlist,قائمة كادرات تصوير عقار — قبل أي تصوير — التصوير
+realestate-valuation-comps,realestate/03-valuation-comps,تسعير بالمقارنة — لما مالك يقولك «أنا عايز ١٠ مليون»
+realestate-buyer-matching,realestate/04-buyer-matching,مطابقة طلب/عرض — لما حد ينشر «مطلوب شقة في التجمع ١٥٠
+realestate-owner-hunting,realestate/05-owner-hunting,إيجاد ملاك مباشر — لما تعايز عقار لعميل ومفيش في
+realestate-listing-flyer-pdf,realestate/06-listing-flyer-pdf,بروشور PDF للعقار — لما تحتاج حاجة تُطبع أو تتبعت على
+realestate-design-benchmark,realestate/07-design-benchmark,سحب نظام تصميم أي موقع منافس (SkillUI) — ومقارنته
+realestate-owner-listing-deck,realestate/08-owner-listing-deck,عرض تقديمي للمالك (Listing Presentation)
+research-price-report,research/01-price-report,تقرير أسعار المناطق — لما تحتاج تعرف سعر المتر الحقيقي
+research-competitor-scan,research/02-competitor-scan,مسح منافسين — لما تعرف مين أقوى ٥ مكاتب في منطقته
+research-market-digest,research/03-market-digest,نشرة أخبار السوق (RSS) — نشرة أسبوعية مجانية للعملاء
+research-developer-dossier,research/04-developer-dossier,ملف مطور عقاري — قبل ما تتعامل مع مطور أو تعرض مشروعه
+research-social-trends,research/05-social-trends,ترندات سوشيال لآخر ٣٠ يوم — لما تحتاج أفكار محتوى
+research-property-due-diligence,research/06-property-due-diligence,فحص عقار قبل البيع — قبل ما تعرض عقار أو تاخد عمولة
+research-egypt-market,research/07-egypt-market,السوق العقاري المصري — إيه اللي بيحرّك السعر — قبل أي
+research-neighborhood-compare,research/08-neighborhood-compare,مقارنة أحياء/مناطق بمصفوفة قرار
+sales-lead-qualification,sales/01-lead-qualification,تأهيل المشتري في أول مكالمة — أول تواصل مع أي حد سأل
+sales-follow-up-sequence,sales/02-follow-up-sequence,تسلسل متابعة ٥ رسائل — لما حد ياخد تفاصيل عقار ويسكت
+sales-objection-handling,sales/03-objection-handling,الرد على الاعتراضات — «غالي» · «السوق واقف» · «هستنى»
+sales-viewing-checklist,sales/04-viewing-checklist,تشيك ليست المعاينة — قبل وأثناء وبعد أي معاينة — عشان
+sales-offer-negotiation,sales/05-offer-negotiation,التفاوض على العرض — لما العميل يقول رقم أقل من السعر
+sales-crm-excel,sales/06-crm-excel,CRM إكسل جاهز — لما تحس إنك بتنسى مين كلّمته. ٣ شيتات
+sales-spin-discovery,sales/07-spin-discovery,مكالمة أولى بمنهج SPIN — سكريبت بالعامية — أول مكالمة
+sales-gap-selling,sales/08-gap-selling,Gap Selling — تبيع الفرق بين حاله اللي عايزه وحاله
+sales-price-objection,sales/09-price-objection,الرد على «غالي» و«هستشير» و«هبعتلك» — تنزل في السعر
+sales-whatsapp-first-contact,sales/10-whatsapp-first-contact,أول رسالة واتساب + متابعة ٣ أيام
+sales-challenger,sales/11-challenger,Challenger — علّم العميل حاجة ميعرفهاش — مع عميل واعي
+sales-negotiation-batna,sales/12-negotiation-batna,التفاوض — BATNA وZOPA بدون حرق السعر
+sales-owner-commission,sales/13-owner-commission,التفاوض على العمولة مع المالك
+sales-developer-discount,sales/14-developer-discount,طلب خصم من المطوّر (بدون ما تحرق العميل)
+sales-crm-relationship,sales/15-crm-relationship,إدارة العلاقة والـCRM — من أول رسالة لصفقة
+sales-reactivation,sales/16-reactivation,إعادة تنشيط ليدز قديمة
+sales-referrals,sales/17-referrals,طلب الإحالة — أحسن مصدر ليدز
+sales-scorecard-readiness,sales/18-scorecard-readiness,استخدمها عشان ترتب متابعة العملاء بمقياس واضح بدل ما
+sales-hundred-million-offers,sales/19-hundred-million-offers,استخدمها لو العميل مش شايف قيمة خدمة الوساطة أو بيركز
+social-trend-radar,social/01-trend-radar,رادار الترند اليومي (١٠ دقايق) — السؤال اللي بيتكرر
+social-google-trends,social/02-google-trends,جوجل ترندز بالكود (pytrends) — لما تحتاج تعرف الطلب
+social-tiktok-creative-center,social/03-tiktok-creative-center,مركز إبداع تيك توك (مجاني) — أهم مصدر مجاني لمعرفة
+social-competitor-audit,social/04-competitor-audit,تحليل حساب منافس — لما تعايز تعرف ليه مكتب تاني في
+social-hashtags-arabic,social/05-hashtags-arabic,هاشتاجات عربية للعقارات — كل بوست محتاج هاشتاجات — بس
+social-viral-teardown,social/06-viral-teardown,تفكيك فيديو ناجح — لما تلاقي ريل شغال في العقارات
+social-facebook-ad-library,social/07-facebook-ad-library,مكتبة إعلانات ميتا (مجاني) — لما تعايز تعرف المطورين
+social-best-time-posting,social/08-best-time-posting,أفضل وقت للنشر — لما تنشر ومحدش يشوف — التوقيت بيفرق
+social-instagram-audit,social/09-instagram-audit,تحليل حساب إنستجرام وخطة محتوى (من دليل ندى عودة
+social-linkedin-agent,social/10-linkedin-agent,وكيل لينكد إن — ١١ مهارة (MIT، مجانية بالكامل)
+social-instagram-content,social/11-instagram-content,محتوى إنستجرام — ١٣ مهارة (كتابة، مش أتمتة) — كلها
+video-vertical-9x16,video/01-vertical-9x16,تحويل فيديو أفقي لريلز — أي فيديو اتصلح ١٦:٩ وعايز
+video-ken-burns,video/02-ken-burns,حركة كاميرا من صورة — لما يكون عندك صور حلوة بس مفيش
+video-before-after,video/03-before-after,قبل/بعد بمسحة — لتجديد أو تشطيب أو ستاجينج — أقوى شكل
+video-watermark,video/04-watermark,ووترمارك Aven — أي فيديو بيطلع من المكتب — عشان لو حد
+video-audio-ducking,video/05-audio-ducking,خفض الموسيقى تحت الكلام — لما تحط موسيقى على فيديو فيه
+video-subtitles,video/06-subtitles,سبتايتل عربي محروق — الريلز بتتشاف بدون صوت كتير
+video-photo-fix,video/07-photo-fix,تحسين صور العقارات — قبل أي بوست: صور الموبايل بتبقى
+video-compress-whatsapp,video/08-compress-whatsapp,ضغط فيديو للواتساب — لما الفيديو كبير ومش بيتبعت على
+video-photo-slideshow,video/09-photo-slideshow,سلايدشو صور بموسيقى — عرض سريع لـ٣-٦ عقارات في فيديو
+video-voiceover-tts,video/10-voiceover-tts,تعليق صوتي عربي مجاني — لما تحتاج صوت يشرح العقار أو
+video-reel-studio,video/11-reel-studio,Reel Studio — استوديو ريلز وكيلي (Remotion) — متثبت
+video-reel-editor,video/12-reel-editor,مونتاج ريل ومراجعته قبل النشر (من دليل Claude Video
+video-yt-script,video/13-yt-script,سكريبت فيديو من فكرة + تقييم الهوك
+video-yt-package,video/14-yt-package,العنوان والثمبنيل كوحدة واحدة + فحص قبل النشر
+video-yt-edit,video/15-yt-edit,قائمة قص من الترانسكريبت (هواء ميت + حشو مصري) — مش
+video-yt-shorts,video/16-yt-shorts,الشورتس المخبية جوه فيديو طويل — رتّب المرشحين واعرض
+video-yt-chapters,video/17-yt-chapters,فصول الفيديو (توقيتات) متوافقة مع قواعد يوتيوب
+video-yt-seo,video/18-yt-seo,وصف الفيديو والتاجز والكلمات اللي بتجيب مشاهدات
+video-yt-channel-tools,video/19-yt-channel-tools,أدوات القناة (ريتنشن · كومنتات · أوديت · فيرال)
+video-yt-script-writer,video/20-yt-script-writer,سكريبت يوتيوب طويل — قالب تاني (تغليف → كولد أوبن
+video-video-use,video/22-video-use,video-use — مونتاج بالمحادثة (قص، ألوان، ترجمة
