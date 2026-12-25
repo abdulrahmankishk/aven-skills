@@ -79,6 +79,7 @@ claude-skills-agency-director,claude-skills/11-agency-director,Agency Director
 claude-skills-reels-testing-system,claude-skills/12-reels-testing-system,Reels Testing System
 claude-skills-ponytail,claude-skills/13-ponytail,Ponytail
 claude-skills-skillspector-skill,claude-skills/14-skillspector-skill,SkillSpector (مهارة الفحص)
+claude-skills-claude-code-five-tools,claude-skills/15-claude-code-five-tools,٥ أدوات مجانية مع Claude Code من ريل bassemosama
 content-why-people-like,content/01-why-people-like,ليه الناس بتحب حاجة؟ ٦ أسباب قابلة للاستخدام
 content-shareable-content,content/02-shareable-content,إيه اللي بيخلّي المحتوى يتشارك ويتحفظ
 content-trust-broker,content/03-trust-broker,إيه اللي بيخلّي حد يثق في وسيط ويبعتله رقمه
@@ -114,6 +115,20 @@ economy-macro-dashboard,economy/01-macro-dashboard,لوحة مؤشرات الا�
 economy-interest-impact,economy/02-interest-impact,أثر الفايدة على السوق — لما عميل يسأل «أستنى لما
 economy-price-index,economy/03-price-index,مؤشر أسعار عقاري محلي — لما تعايز تتابع تغيّر الأسعار
 economy-mortgage-finance,economy/04-mortgage-finance,التمويل العقاري والتضخم — الحساب اللي بيقنع — لما
+integrations-gmail,integrations/01-gmail,قراءة وكتابة إيميل من حساب Gmail
+integrations-google-calendar,integrations/02-google-calendar,مواعيد المعاينة والاجتماعات على تقويم جوجل
+integrations-google-drive,integrations/03-google-drive,ملفات العقارات والعروض على درايف
+integrations-google-sheets,integrations/04-google-sheets,شيتات العملاء والأسعار والمتابعة
+integrations-notion,integrations/05-notion,صفحات وقواعد معرفة المشروع
+integrations-linear,integrations/06-linear,مهام وتذاكر الفريق
+integrations-github,integrations/07-github,الريبوهات والمهارات على جيت هاب
+integrations-slack,integrations/08-slack,قنوات ورسائل الفريق على سلاك
+integrations-whatsapp,integrations/09-whatsapp,رسايل واتساب للعملاء — محتاج إعداد
+integrations-instagram,integrations/10-instagram,نشر وتحليل إنستجرام — يدوي
+integrations-facebook,integrations/11-facebook,صفحات وجروبات فيسبوك — يدوي
+integrations-linkedin,integrations/12-linkedin,محتوى لينكد إن — يدوي
+integrations-tiktok,integrations/13-tiktok,تيك توك — تجهيز ونشر يدوي
+integrations-canva,integrations/14-canva,تصميمات كانفا — تصدير يدوي
 legal-company-setup,legal/01-company-setup,تأسيس شركة عقارات (GAFI) — لما تبدأ تسجيل Aven
 legal-broker-register,legal/02-broker-register,القيد في سجل السماسرة العقاريين — أي وساطة عقارية بأجر
 legal-brokerage-contract,legal/03-brokerage-contract,عقد سمسرة (docx) — كل صفقة — العقد المكتوب بقى إلزامي
