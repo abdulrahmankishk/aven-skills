@@ -98,6 +98,18 @@ data-company-verify,data/03-company-verify,تأكيد شركة من السجل �
 data-email-verify,data/04-email-verify,تأكيد إيميلات قبل الإرسال — قبل أي إرسال جماعي
 data-excel-report,data/05-excel-report,إكسل منسّق من أي CSV — لما تحتاج تسلّم تقرير لعميل أو
 data-pdpl-guardrails,data/06-pdpl-guardrails,ضوابط قانون حماية البيانات — أي شغل فيه بيانات عملاء
+ecc-video-editing,ecc/01-video-editing,AI-assisted video editing workflows for cutting
+ecc-content-engine,ecc/02-content-engine,Create platform-native content systems for X
+ecc-crosspost,ecc/03-crosspost,Multi-platform content distribution across X
+ecc-brand-discovery,ecc/04-brand-discovery,>-
+ecc-brand-voice,ecc/05-brand-voice,Build a source-derived writing style profile from real
+ecc-market-research,ecc/06-market-research,"Conduct market research, competitive analysis"
+ecc-competitive-platform-analysis,ecc/07-competitive-platform-analysis,>-
+ecc-deep-research,ecc/08-deep-research,Multi-source deep research using firecrawl and exa
+ecc-strategic-compact,ecc/09-strategic-compact,Suggests manual context compaction at logical
+ecc-unified-memory,ecc/10-unified-memory,"Share durable, inspectable context and handoffs"
+ecc-article-writing,ecc/11-article-writing,"Write articles, guides, blog posts, tutorials"
+ecc-fal-ai-media,ecc/12-fal-ai-media,Unified media generation via fal.ai MCP — image
 economy-macro-dashboard,economy/01-macro-dashboard,لوحة مؤشرات الاقتصاد — لما تحتاج تتكلم بثقة عن الفايدة
 economy-interest-impact,economy/02-interest-impact,أثر الفايدة على السوق — لما عميل يسأل «أستنى لما
 economy-price-index,economy/03-price-index,مؤشر أسعار عقاري محلي — لما تعايز تتابع تغيّر الأسعار
@@ -242,48 +254,3 @@ video-yt-seo,video/18-yt-seo,وصف الفيديو والتاجز والكلما
 video-yt-channel-tools,video/19-yt-channel-tools,أدوات القناة (ريتنشن · كومنتات · أوديت · فيرال)
 video-yt-script-writer,video/20-yt-script-writer,سكريبت يوتيوب طويل — قالب تاني (تغليف → كولد أوبن
 video-video-use,video/22-video-use,video-use — مونتاج بالمحادثة (قص، ألوان، ترجمة
-ad-director,vidmoat/skills,Direct short video ads and hooks
-ad-promo,vidmoat/skills,Edit promo and launch videos
-audio-cleanup,vidmoat/skills,Clean noise and polish voice audio
-audio-ducking,vidmoat/skills,Duck music smoothly under speech
-beat-sync,vidmoat/skills,Sync video cuts to music beats
-brand-guardian,vidmoat/skills,Keep visual brand consistency
-camera-motion,vidmoat/skills,Plan camera movement and zoom
-caption-styling,vidmoat/skills,Style high-contrast captions
-captions,vidmoat/skills,Add timed social video captions
-colour-grade,vidmoat/skills,Color grade clips cleanly
-colourist,vidmoat/skills,Match exposure and color mood
-dead-air-cleanup,vidmoat/skills,Cut silence pauses and filler
-film-editor,vidmoat/skills,Structure narrative film cuts
-general-edit,vidmoat/skills,General video editing workflow
-highlight-reel,vidmoat/skills,Build tight highlight reels
-j-l-cuts,vidmoat/skills,Use smooth J-cuts and L-cuts
-long-to-shorts,vidmoat/skills,Cut long videos into Reels
-motion-graphics,vidmoat/skills,Design video motion graphics
-music-bed,vidmoat/skills,Pick and mix background music
-music-montage,vidmoat/skills,Edit fast music-driven montages
-pacing,vidmoat/skills,Control video rhythm and pacing
-production-motion,vidmoat/skills,Production-ready motion polish
-real-estate-editor,vidmoat/skills,Edit real estate showcase videos
-reframing,vidmoat/skills,Reframe 16:9 clips to 9:16
-retention-editor,vidmoat/skills,Edit for high watch retention
-seamless-loop,vidmoat/skills,Create seamless looping Reels
-shortform-strategist,vidmoat/skills,Plan viral Reels and TikToks
-slideshow-voiceover,vidmoat/skills,Turn photos into voiced tours
-sound-designer,vidmoat/skills,Add SFX risers and transitions
-speed-ramps,vidmoat/skills,Apply smooth speed ramps
-split-screen,vidmoat/skills,Edit before/after split screens
-talking-head,vidmoat/skills,Edit crisp talking-head videos
-text-led-video,vidmoat/skills,Build kinetic text-led videos
-titles,vidmoat/skills,Design titles and lower-thirds
-ugc-creator,vidmoat/skills,Edit authentic UGC Reels
-walkthrough-tour,vidmoat/skills,Edit property walkthrough tours
-ffmpeg-skill,kajisho5/ffmpeg-skill,Local FFmpeg editing workflow
-video-editing-skill,social-media-skills/video-editing-skill,Python FFmpeg caption editor
-remotion-motion-graphics,haidrrrry/claude-remotion-skill,Remotion motion graphics skill
-visual-video-director,smixs/visual-skills,Film direction and shot craft
-visual-image-director,smixs/visual-skills,Visual image direction skill
-realestate-video-montage,aven-custom/video,Real estate Reel & B-roll edit
-ffmpeg-whatsapp-subtitles,aven-custom/video,FFmpeg 9:16 & WhatsApp recipes
-remotion-property-video,aven-custom/video,Property cards & RTL overlays
-real-estate-montage-styles,aven-custom/instagram-github-2026,Instagram & GitHub real estate Reel editing styles
