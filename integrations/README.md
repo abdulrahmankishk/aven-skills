@@ -4,19 +4,19 @@
 
 | التكامل | الحالة | المهارة |
 |---|---|---|
-| جيميل | ✅ شغال (abdulrahmankishkk@gmail.com) | `integration-gmail` |
-| تقويم جوجل | ✅ شغال | `integration-google-calendar` |
-| جوجل درايف | ✅ شغال | `integration-google-drive` |
-| جوجل شيتس | ✅ شغال | `integration-google-sheets` |
-| نوشن | ✅ شغال | `integration-notion` |
-| لينير | ✅ شغال | `integration-linear` |
-| جيت هاب | ✅ قراءة + issues/PRs | `integration-github` |
-| سلاك | ❌ مش متصل | `integration-slack` |
-| واتساب | ⚠️ محتاج إعداد (Cloud API / ManyChat) | `integration-whatsapp` |
-| إنستجرام | ⚠️ مفيش تكامل — يدوي | `integration-instagram` |
-| فيسبوك | ⚠️ مفيش تكامل — يدوي | `integration-facebook` |
-| لينكد إن | ⚠️ مفيش تكامل — يدوي | `integration-linkedin` |
-| تيك توك | ⚠️ مفيش تكامل — يدوي | `integration-tiktok` |
-| كانفا | ⚠️ مفيش تكامل — يدوي | `integration-canva` |
+| جيميل | ✅ شغال (abdulrahmankishkk@gmail.com) | `integrations-gmail` |
+| تقويم جوجل | ✅ شغال | `integrations-google-calendar` |
+| جوجل درايف | ✅ شغال | `integrations-google-drive` |
+| جوجل شيتس | ✅ شغال | `integrations-google-sheets` |
+| نوشن | ✅ شغال | `integrations-notion` |
+| لينير | ✅ شغال | `integrations-linear` |
+| جيت هاب | ✅ قراءة + issues/PRs | `integrations-github` |
+| سلاك | ❌ مش متصل | `integrations-slack` |
+| واتساب | ⚠️ محتاج إعداد (Cloud API / ManyChat) | `integrations-whatsapp` |
+| إنستجرام | ⚠️ مفيش تكامل — يدوي | `integrations-instagram` |
+| فيسبوك | ⚠️ مفيش تكامل — يدوي | `integrations-facebook` |
+| لينكد إن | ⚠️ مفيش تكامل — يدوي | `integrations-linkedin` |
+| تيك توك | ⚠️ مفيش تكامل — يدوي | `integrations-tiktok` |
+| كانفا | ⚠️ مفيش تكامل — يدوي | `integrations-canva` |
 
 **قواعد ثابتة:** ممنوع أتمتة واتساب على رقم المالك الشخصي · ممنوع سكرابينج لينكد إن · ممنوع أتمتة إنستجرام/فيسبوك · أي رسالة لشخص = موافقة المالك على النص والمستقبل.
