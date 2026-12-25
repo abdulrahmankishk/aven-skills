@@ -11,7 +11,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Rebuild .agents/skills from the zip
+      - name: Rebuild .agents/skills and tools from the zip
         run: |
           ZIP=$(ls -1 *.zip 2>/dev/null | head -1)
           echo "using zip: $ZIP"
@@ -21,14 +21,15 @@ jobs:
           rm -rf .agents/skills
           mkdir -p .agents/skills
           cp -R /tmp/unpacked/aven-claude-code/skills/. .agents/skills/
+          if [ -d /tmp/unpacked/aven-claude-code/tools ]; then rm -rf tools; cp -R /tmp/unpacked/aven-claude-code/tools ./tools; fi
           find .agents/skills -name .git -type d -prune -exec rm -rf {} +
           cp /tmp/unpacked/aven-claude-code/skills-index.csv skills-index.csv
           cp /tmp/unpacked/aven-claude-code/README.md README-claude-code-installer.md
           rm -f *.zip
-          echo "dirs copied: $(ls -1 .agents/skills | wc -l)"
+          echo "skills: $(ls -1 .agents/skills | wc -l)"
           git config user.name "aven-skills-bot"
           git config user.email "actions@github.com"
           rm -f .git/index
           git add -A
-          git commit -m "Unpack skills into .agents/skills [skip ci]" || true
+          git commit -m "Unpack skills and tools into the repo [skip ci]" || true
           git push
