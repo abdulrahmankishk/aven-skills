@@ -18,13 +18,36 @@ jobs:
           rm -rf /tmp/unpacked
           mkdir -p /tmp/unpacked
           unzip -q "$ZIP" -d /tmp/unpacked
-          rm -rf .agents/skills
           mkdir -p .agents/skills
           cp -R /tmp/unpacked/aven-claude-code/skills/. .agents/skills/
-          if [ -d /tmp/unpacked/aven-claude-code/tools ]; then rm -rf tools; cp -R /tmp/unpacked/aven-claude-code/tools ./tools; fi
-          if [ -d /tmp/unpacked/aven-claude-code/integrations ]; then rm -rf integrations; cp -R /tmp/unpacked/aven-claude-code/integrations ./integrations; fi
+          if [ -d /tmp/unpacked/aven-claude-code/tools ]; then mkdir -p tools; cp -R /tmp/unpacked/aven-claude-code/tools/. ./tools/; fi
+          if [ -d /tmp/unpacked/aven-claude-code/integrations ]; then mkdir -p integrations; cp -R /tmp/unpacked/aven-claude-code/integrations/. ./integrations/; fi
           find .agents/skills -name .git -type d -prune -exec rm -rf {} +
-          cp /tmp/unpacked/aven-claude-code/skills-index.csv skills-index.csv
+          python3 - <<'PY'
+          import csv, os
+          existing = {}
+          header = ["name", "source", "description"]
+          if os.path.exists("skills-index.csv"):
+              with open("skills-index.csv", "r", encoding="utf-8-sig", newline="") as f:
+                  r = csv.reader(f)
+                  header = next(r, header)
+                  for row in r:
+                      if row:
+                          existing[row[0]] = row
+          incoming_path = "/tmp/unpacked/aven-claude-code/skills-index.csv"
+          if os.path.exists(incoming_path):
+              with open(incoming_path, "r", encoding="utf-8-sig", newline="") as f:
+                  r = csv.reader(f)
+                  next(r, None)
+                  for row in r:
+                      if row:
+                          existing[row[0]] = row
+          with open("skills-index.csv", "w", encoding="utf-8", newline="") as f:
+              w = csv.writer(f)
+              w.writerow(header)
+              for row in existing.values():
+                  w.writerow(row)
+          PY
           cp /tmp/unpacked/aven-claude-code/README.md README-claude-code-installer.md
           rm -f *.zip
           echo "skills: $(ls -1 .agents/skills | wc -l)"

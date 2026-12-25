@@ -11,7 +11,7 @@
 - **قاعدة التواصل:** صراحة في العيوب قبل المزايا، أرقام سوق حقيقية مش أسعار إعلانات، خطوة تالية واحدة واضحة، وبدون خصم العمولة (توضيح القيمة أولاً).
 
 ## 2) استخدام المهارات تلقائيًا (`.agents/skills/`)
-يوجد في هذا الريبو **288 مجلد مهارة** داخل `.agents/skills/` (وكل القائمة الكاملة في `skills-index.csv` و`INDEX.md`). عند أي طلب، اقرأ `SKILL.md` الخاص بالمهارة المناسبة قبل التنفيذ:
+يوجد في هذا الريبو **317 مجلد مهارة** داخل `.agents/skills/` (وكل القائمة الكاملة في `skills-index.csv` و`INDEX.md`). عند أي طلب، اقرأ `SKILL.md` الخاص بالمهارة المناسبة قبل التنفيذ:
 
 - **المونتاج والفيديو والـ Reels:**
   - `real-estate-montage-styles` · `realestate-video-montage` · `real-estate-editor` · `walkthrough-tour` · `motion-talking-head-b-roll` · `talking-head`

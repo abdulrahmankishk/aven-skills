@@ -1,6 +1,6 @@
 # Aven Properties — فهرس مكتبة المهارات (`INDEX.md`)
 
-**إجمالي مجلدات المهارات:** **288 مجلد مهارة** داخل `.agents/skills/`  
+**إجمالي مجلدات المهارات:** **317 مجلد مهارة** داخل `.agents/skills/`  
 **الفهرس التفصيلي الكامل:** [skills-index.csv](skills-index.csv)  
 **تعليمات الشات الدائمة والبايو:** [AGENTS.md](AGENTS.md)
 
@@ -26,4 +26,4 @@
 - `remotion-motion-graphics` — موشن جرافيك باستخدام Remotion
 - `motion-graphics` · `production-motion` · `camera-motion` · `brand-guardian`
 
-*(مضافًا إلى المهارات الـ 243 الأصلية في `aven-skills` للوساطة العقارية، المبيعات، السيكولوجي، التسويق، والموشن جرافيك — راجع [skills-index.csv](skills-index.csv).)*
+*(مضافًا إلى المهارات الـ 317 الأصلية في `aven-skills` للوساطة العقارية، المبيعات، السيكولوجي، التسويق، والموشن جرافيك — راجع [skills-index.csv](skills-index.csv).)*
