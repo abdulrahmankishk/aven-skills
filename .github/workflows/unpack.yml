@@ -22,6 +22,7 @@ jobs:
           mkdir -p .agents/skills
           cp -R /tmp/unpacked/aven-claude-code/skills/. .agents/skills/
           if [ -d /tmp/unpacked/aven-claude-code/tools ]; then rm -rf tools; cp -R /tmp/unpacked/aven-claude-code/tools ./tools; fi
+          if [ -d /tmp/unpacked/aven-claude-code/integrations ]; then rm -rf integrations; cp -R /tmp/unpacked/aven-claude-code/integrations ./integrations; fi
           find .agents/skills -name .git -type d -prune -exec rm -rf {} +
           cp /tmp/unpacked/aven-claude-code/skills-index.csv skills-index.csv
           cp /tmp/unpacked/aven-claude-code/README.md README-claude-code-installer.md
