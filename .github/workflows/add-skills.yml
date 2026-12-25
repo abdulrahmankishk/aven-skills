@@ -1,4 +1,4 @@
-name: unpack-skills
+name: add-skills
 on:
   push:
     paths:
@@ -7,11 +7,11 @@ on:
 permissions:
   contents: write
 jobs:
-  unpack:
+  add:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Rebuild .agents/skills and tools from the zip
+      - name: Add skills from the bundle (additive only, never deletes)
         run: |
           ZIP=$(ls -1 *.zip 2>/dev/null | head -1)
           echo "using zip: $ZIP"
@@ -50,10 +50,9 @@ jobs:
           PY
           cp /tmp/unpacked/aven-claude-code/README.md README-claude-code-installer.md
           rm -f *.zip
-          echo "skills: $(ls -1 .agents/skills | wc -l)"
+          echo "skills now: $(ls -1 .agents/skills | wc -l)"
           git config user.name "aven-skills-bot"
           git config user.email "actions@github.com"
-          rm -f .git/index
           git add -A
-          git commit -m "Unpack skills and tools into the repo [skip ci]" || true
+          git commit -m "Add skills from bundle [skip ci]" || true
           git push
