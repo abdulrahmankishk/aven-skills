@@ -1,6 +1,6 @@
 ---
-name: film-editor
-description: Structure narrative film cuts
+name: montage-film-editor
+description: 'Structure narrative film cuts'
 ---
 
 # Film Editor

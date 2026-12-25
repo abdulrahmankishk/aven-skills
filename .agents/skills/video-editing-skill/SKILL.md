@@ -1,6 +1,6 @@
 ---
-name: video-editing-skill
-description: Python FFmpeg caption editor
+name: montage-video-editing-skill
+description: 'Python FFmpeg caption editor'
 ---
 
 # Video Editing Skill

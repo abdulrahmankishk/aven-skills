@@ -1,6 +1,6 @@
 ---
-name: music-montage
-description: Edit fast music-driven montages
+name: montage-music-montage
+description: 'Edit fast music-driven montages'
 ---
 
 # Music montage

@@ -1,6 +1,6 @@
 ---
-name: production-motion
-description: Production-ready motion polish
+name: montage-production-motion
+description: 'Production-ready motion polish'
 ---
 
 # Production motion

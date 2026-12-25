@@ -1,6 +1,6 @@
 ---
-name: j-l-cuts
-description: Use smooth J-cuts and L-cuts
+name: montage-j-l-cuts
+description: 'Use smooth J-cuts and L-cuts'
 ---
 
 # J and L cuts

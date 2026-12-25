@@ -1,6 +1,6 @@
 ---
-name: seamless-loop
-description: Create seamless looping Reels
+name: montage-seamless-loop
+description: 'Create seamless looping Reels'
 ---
 
 # Seamless loop

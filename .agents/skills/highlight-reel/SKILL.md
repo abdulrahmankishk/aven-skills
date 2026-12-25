@@ -1,6 +1,6 @@
 ---
-name: highlight-reel
-description: Build tight highlight reels
+name: montage-highlight-reel
+description: 'Build tight highlight reels'
 ---
 
 # Highlight reel

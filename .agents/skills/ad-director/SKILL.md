@@ -1,6 +1,6 @@
 ---
-name: ad-director
-description: Direct short video ads and hooks
+name: montage-ad-director
+description: 'Direct short video ads and hooks'
 ---
 
 # Ad Creative Director

@@ -1,6 +1,6 @@
 ---
-name: talking-head
-description: Edit crisp talking-head videos
+name: montage-talking-head
+description: 'Edit crisp talking-head videos'
 ---
 
 # Talking head

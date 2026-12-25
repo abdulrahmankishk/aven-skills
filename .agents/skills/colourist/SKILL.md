@@ -1,6 +1,6 @@
 ---
-name: colourist
-description: Match exposure and color mood
+name: montage-colourist
+description: 'Match exposure and color mood'
 ---
 
 # Colourist

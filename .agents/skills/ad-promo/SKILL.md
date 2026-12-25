@@ -1,6 +1,6 @@
 ---
-name: ad-promo
-description: Edit promo and launch videos
+name: montage-ad-promo
+description: 'Edit promo and launch videos'
 ---
 
 # Ad and promo

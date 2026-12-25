@@ -1,6 +1,6 @@
 ---
-name: visual-image-director
-description: Visual image direction skill
+name: montage-visual-image-director
+description: 'Visual image direction skill'
 ---
 
 # Image Prompting — Nano Banana & GPT Image

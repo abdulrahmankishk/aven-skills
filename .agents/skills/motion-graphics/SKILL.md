@@ -1,6 +1,6 @@
 ---
-name: motion-graphics
-description: Design video motion graphics
+name: montage-motion-graphics
+description: 'Design video motion graphics'
 ---
 
 # Motion graphics

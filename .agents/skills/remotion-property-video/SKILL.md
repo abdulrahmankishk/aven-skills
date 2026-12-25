@@ -1,6 +1,6 @@
 ---
-name: remotion-property-video
-description: Property cards & RTL overlays
+name: montage-remotion-property-video
+description: 'Property cards & RTL overlays'
 ---
 
 # Programmatic Property Video & Chart Animation

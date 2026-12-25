@@ -1,6 +1,6 @@
 ---
-name: titles
-description: Design titles and lower-thirds
+name: montage-titles
+description: 'Design titles and lower-thirds'
 ---
 
 # Titles and on-screen text

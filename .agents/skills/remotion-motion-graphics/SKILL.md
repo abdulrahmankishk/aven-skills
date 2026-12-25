@@ -1,6 +1,6 @@
 ---
-name: remotion-motion-graphics
-description: Remotion motion graphics skill
+name: montage-remotion-motion-graphics
+description: 'Remotion motion graphics skill'
 ---
 
 # Remotion Motion Graphics

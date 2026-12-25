@@ -1,6 +1,6 @@
 ---
-name: audio-cleanup
-description: Clean noise and polish voice audio
+name: montage-audio-cleanup
+description: 'Clean noise and polish voice audio'
 ---
 
 # Audio cleanup

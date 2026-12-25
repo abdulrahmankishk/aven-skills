@@ -1,6 +1,6 @@
 ---
-name: general-edit
-description: General video editing workflow
+name: montage-general-edit
+description: 'General video editing workflow'
 ---
 
 # General edit

@@ -1,6 +1,6 @@
 ---
-name: beat-sync
-description: Sync video cuts to music beats
+name: montage-beat-sync
+description: 'Sync video cuts to music beats'
 ---
 
 # Beat sync

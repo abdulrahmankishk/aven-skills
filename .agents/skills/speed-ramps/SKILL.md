@@ -1,6 +1,6 @@
 ---
-name: speed-ramps
-description: Apply smooth speed ramps
+name: montage-speed-ramps
+description: 'Apply smooth speed ramps'
 ---
 
 # Speed ramps
