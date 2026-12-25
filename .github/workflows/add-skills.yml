@@ -1,0 +1,32 @@
+name: add-skills
+on:
+  push:
+    paths:
+      - '*.zip'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  add:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Add skills from the bundle (additive only, never deletes)
+        run: |
+          ZIP=$(ls -1 *.zip 2>/dev/null | head -1)
+          echo "using zip: $ZIP"
+          rm -rf /tmp/unpacked
+          mkdir -p /tmp/unpacked
+          unzip -q "$ZIP" -d /tmp/unpacked
+          mkdir -p .agents/skills
+          cp -R /tmp/unpacked/aven-claude-code/skills/. .agents/skills/
+          if [ -d /tmp/unpacked/aven-claude-code/tools ]; then mkdir -p tools; cp -R /tmp/unpacked/aven-claude-code/tools/. tools/; fi
+          if [ -d /tmp/unpacked/aven-claude-code/integrations ]; then mkdir -p integrations; cp -R /tmp/unpacked/aven-claude-code/integrations/. integrations/; fi
+          find .agents/skills -name .git -type d -prune -exec rm -rf {} +
+          rm -f *.zip
+          echo "skills now: $(ls -1 .agents/skills | wc -l)"
+          git config user.name "aven-skills-bot"
+          git config user.email "actions@github.com"
+          git add -A
+          git commit -m "Add skills from bundle [skip ci]" || true
+          git push
