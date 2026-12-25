@@ -11,15 +11,17 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Unpack zip into .agents/skills
+      - name: Rebuild .agents/skills from the zip
         run: |
           ZIP=$(ls -1 *.zip 2>/dev/null | head -1)
           echo "using zip: $ZIP"
           rm -rf /tmp/unpacked
           mkdir -p /tmp/unpacked
           unzip -q "$ZIP" -d /tmp/unpacked
+          rm -rf .agents/skills
           mkdir -p .agents/skills
           cp -R /tmp/unpacked/aven-claude-code/skills/. .agents/skills/
+          find .agents/skills -name .git -type d -prune -exec rm -rf {} +
           cp /tmp/unpacked/aven-claude-code/skills-index.csv skills-index.csv
           cp /tmp/unpacked/aven-claude-code/README.md README-claude-code-installer.md
           rm -f *.zip
