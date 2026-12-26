@@ -1,320 +1,320 @@
 name,source,description
-antigravity-superpowers,antigravity/01-superpowers,Superpowers
-antigravity-get-shit-done,antigravity/02-get-shit-done,Get Shit Done
-antigravity-webapp-testing,antigravity/03-webapp-testing,Webapp Testing
-antigravity-playwright,antigravity/04-playwright,Playwright Skill
-antigravity-mcp-builder,antigravity/05-mcp-builder,MCP Builder
-antigravity-expo-skills,antigravity/06-expo-skills,Expo Skills
-antigravity-skill-creator,antigravity/07-skill-creator,Skill Creator
-antigravity-ios-simulator,antigravity/08-ios-simulator,iOS Simulator
-antigravity-frontend-design,antigravity/09-frontend-design,Frontend Design
-antigravity-canvas-design,antigravity/10-canvas-design,Canvas Design
-antigravity-ui-ux-pro-max,antigravity/11-ui-ux-pro-max,UI/UX Pro Max
-antigravity-web-asset-generator,antigravity/12-web-asset-generator,Web Asset Generator
-antigravity-shadcn-ui,antigravity/13-shadcn-ui,shadcn/ui
-antigravity-ui-animation,antigravity/14-ui-animation,UI Animation
-antigravity-web-artifacts-builder,antigravity/15-web-artifacts-builder,Web Artifacts Builder
-antigravity-frontend-slides,antigravity/16-frontend-slides,Frontend Slides
-antigravity-static-analysis,antigravity/17-static-analysis,Static Analysis
-antigravity-sharp-edges,antigravity/18-sharp-edges,Sharp Edges
-antigravity-differential-review,antigravity/19-differential-review,Differential Review
-antigravity-ffuf-web-fuzzing,antigravity/20-ffuf-web-fuzzing,ffuf Web Fuzzing
-antigravity-variant-analysis,antigravity/21-variant-analysis,Variant Analysis
-antigravity-fp-check,antigravity/22-fp-check,FP Check
-antigravity-supply-chain-auditor,antigravity/23-supply-chain-auditor,Supply Chain Auditor
-antigravity-insecure-defaults,antigravity/24-insecure-defaults,Insecure Defaults
-antigravity-copywriting,antigravity/25-copywriting,Copywriting
-antigravity-content-strategy,antigravity/26-content-strategy,Content Strategy
-antigravity-seo-audit,antigravity/27-seo-audit,SEO Audit
-antigravity-marketing-psychology,antigravity/28-marketing-psychology,Marketing Psychology
-antigravity-ai-seo,antigravity/29-ai-seo,AI SEO
-antigravity-pricing-strategy,antigravity/30-pricing-strategy,Pricing Strategy
-antigravity-programmatic-seo,antigravity/31-programmatic-seo,Programmatic SEO
-antigravity-ab-testing,antigravity/32-ab-testing,A/B Testing
-antigravity-remotion,antigravity/33-remotion,Remotion
-antigravity-ffmpeg,antigravity/34-ffmpeg,FFmpeg Skill
-antigravity-remotion-captions,antigravity/35-remotion-captions,Remotion Captions
-antigravity-slack-gif-creator,antigravity/36-slack-gif-creator,Slack GIF Creator
-antigravity-hyperframes,antigravity/37-hyperframes,HyperFrames
-antigravity-remotion-maps,antigravity/38-remotion-maps,Remotion Maps
-antigravity-video-use,antigravity/39-video-use,video-use
-antigravity-openmontage,antigravity/40-openmontage,Video Edit (OpenMontage)
-antigravity-n8n-official,antigravity/41-n8n-official,n8n Official Skills
-antigravity-n8n-workflow-pack,antigravity/42-n8n-workflow-pack,n8n Workflow Pack
-antigravity-docker,antigravity/43-docker,Docker Skills
-antigravity-supabase,antigravity/44-supabase,Supabase
-antigravity-postgres-best-practices,antigravity/45-postgres-best-practices,Postgres Best Practices
-antigravity-cloudflare-workers,antigravity/46-cloudflare-workers,Cloudflare Workers
-antigravity-react-next-perf,antigravity/47-react-next-perf,React & Next.js Perf
-antigravity-browser-use,antigravity/48-browser-use,Browser Use CLI
-automation-n8n-recipes,automation/01-n8n-recipes,أتمتة بـn8n (self-hosted مجاني) — لما تلاقي نفسك بتعمل
-automation-local-cron,automation/02-local-cron,جدولة محلية بدون سيرفر — لما تحتاج حاجة تتكرر كل يوم
-automation-whatsapp-cloud-api,automation/03-whatsapp-cloud-api,واتساب رسمي (Cloud API) — لو احتاج أتمتة رسائل واتساب
-automation-sheets-sync,automation/04-sheets-sync,مزامنة جوجل شيت — لما تحب البيانات تبقى في شيت يتشارك
-automation-aven-10-systems,automation/05-aven-10-systems,العشرة سيستمات بتاعة Aven (من دليل «10 AI Systems for
-automation-manychat-claude-replies,automation/06-manychat-claude-replies,رد آلي على العملاء بشخصيتك (دليل ندى عودة — الدرس ٨
-automation-free-ai-stack,automation/07-free-ai-stack,ستاك الأدوات المجانية — إيه اللي بنستخدمه بدل إيه
-automation-brand-claim,automation/08-brand-claim,توثيق براند Aven جوه ChatGPT (لو احتاجناه بعدين)
-automation-build-with-ai-method,automation/09-build-with-ai-method,منهج «ابنِ بالذكاء الاصطناعي» — من سلمان الفارس
-automation-free-api-tiers,automation/10-free-api-tiers,مفاتيح API: إيه اللي ببلاش وإيه اللي بفلوس — السبب
-automation-gemini-free,automation/11-gemini-free,Gemini المجاني — المفتاح شغّال (اتأكد ١٣ ديسمبر ٢٠٢٦)
-automation-tool-alternatives,automation/12-tool-alternatives,بدائل وشبيهات كل أداة بعتها كشك (١٣ ديسمبر ٢٠٢٦)
-automation-agentic-patterns,automation/13-agentic-patterns,بناء وكيل شغّال: الأنماط الأربعة + الاختبار وتحليل
-automation-fastsh,automation/14-fastsh,fastsh — مسرّع أوامر للوكلاء على **ويندوز** (MIT)
-automation-fastsh-tools,automation/15-fastsh-tools,٣ أدوات من fastsh — منفّذة عندنا وشغّالة (مش أفكار)
-automation-skillspector,automation/16-skillspector,SkillSpector — فحص أمان أي سكيل قبل تثبيته
-automation-skill-creator,automation/17-skill-creator,Skill Creator — منهجية بناء وتقييم السكيلز (مش متثبت)
-automation-markitdown,automation/18-markitdown,MarkItDown — تحويل PDF وWord وExcel لـMarkdown
-claude-skills-humanizer,claude-skills/01-humanizer,Humanizer
-claude-skills-copywriting,claude-skills/02-copywriting,Copywriting
-claude-skills-social,claude-skills/03-social,Social
-claude-skills-content-strategy,claude-skills/04-content-strategy,Content Strategy
-claude-skills-marketing-psychology,claude-skills/05-marketing-psychology,Marketing Psychology
-claude-skills-remotion,claude-skills/06-remotion,Remotion
-claude-skills-canvas-design,claude-skills/07-canvas-design,Canvas Design
-claude-skills-theme-factory,claude-skills/08-theme-factory,Theme Factory
-claude-skills-frontend-design,claude-skills/09-frontend-design,Frontend Design
-claude-skills-skill-creator,claude-skills/10-skill-creator,Skill Creator
-claude-skills-agency-director,claude-skills/11-agency-director,Agency Director
-claude-skills-reels-testing-system,claude-skills/12-reels-testing-system,Reels Testing System
-claude-skills-ponytail,claude-skills/13-ponytail,Ponytail
-claude-skills-skillspector-skill,claude-skills/14-skillspector-skill,SkillSpector (مهارة الفحص)
-claude-skills-claude-code-five-tools,claude-skills/15-claude-code-five-tools,٥ أدوات مجانية مع Claude Code من ريل bassemosama
-content-why-people-like,content/01-why-people-like,ليه الناس بتحب حاجة؟ ٦ أسباب قابلة للاستخدام
-content-shareable-content,content/02-shareable-content,إيه اللي بيخلّي المحتوى يتشارك ويتحفظ
-content-trust-broker,content/03-trust-broker,إيه اللي بيخلّي حد يثق في وسيط ويبعتله رقمه
-content-persona-tone,content/04-persona-tone,تبقى «شخص معروف» مش «صفحة إعلانات»
-content-posting-rhythm,content/05-posting-rhythm,إيقاع النشر و٥ أنواع محتوى متكررة
-content-what-repels,content/06-what-repels,اللي بيكرّه الناس — وكسر السمعة
-content-weekly-plan,content/07-weekly-plan,خطة أسبوع محتوى على قد الوقت اللي موجود فعلًا — الخطة
-context-head-chef,context/01-head-chef,Head Chef
-context-token-saver,context/02-token-saver,Token Saver
-context-token-optimizer-fast-path,context/03-token-optimizer-fast-path,Token Optimizer — Fast Path
-context-token-optimizer-ultimate,context/04-token-optimizer-ultimate,Token Optimizer — Ultimate
-context-agentic-harness-patterns,context/05-agentic-harness-patterns,Agentic Harness Patterns
-context-context7-docs,context/06-context7-docs,Context7 Docs
-data-lead-list-builder,data/01-lead-list-builder,بناء قايمة ليدز من مصادر عامة — لما تجمع أسماء شركات
-data-csv-clean,data/02-csv-clean,تنظيف أي CSV — لما يوصلك ملف من حد أو تصدير من منصة
-data-company-verify,data/03-company-verify,تأكيد شركة من السجل التجاري — قبل أي تعامل أو إرسال
-data-email-verify,data/04-email-verify,تأكيد إيميلات قبل الإرسال — قبل أي إرسال جماعي
-data-excel-report,data/05-excel-report,إكسل منسّق من أي CSV — لما تحتاج تسلّم تقرير لعميل أو
-data-pdpl-guardrails,data/06-pdpl-guardrails,ضوابط قانون حماية البيانات — أي شغل فيه بيانات عملاء
-ecc-video-editing,ecc/01-video-editing,AI-assisted video editing workflows for cutting
-ecc-content-engine,ecc/02-content-engine,Create platform-native content systems for X
-ecc-crosspost,ecc/03-crosspost,Multi-platform content distribution across X
-ecc-brand-discovery,ecc/04-brand-discovery,>-
-ecc-brand-voice,ecc/05-brand-voice,Build a source-derived writing style profile from real
-ecc-market-research,ecc/06-market-research,"Conduct market research, competitive analysis"
-ecc-competitive-platform-analysis,ecc/07-competitive-platform-analysis,>-
-ecc-deep-research,ecc/08-deep-research,Multi-source deep research using firecrawl and exa
-ecc-strategic-compact,ecc/09-strategic-compact,Suggests manual context compaction at logical
-ecc-unified-memory,ecc/10-unified-memory,"Share durable, inspectable context and handoffs"
-ecc-article-writing,ecc/11-article-writing,"Write articles, guides, blog posts, tutorials"
-ecc-fal-ai-media,ecc/12-fal-ai-media,Unified media generation via fal.ai MCP — image
-economy-macro-dashboard,economy/01-macro-dashboard,لوحة مؤشرات الاقتصاد — لما تحتاج تتكلم بثقة عن الفايدة
-economy-interest-impact,economy/02-interest-impact,أثر الفايدة على السوق — لما عميل يسأل «أستنى لما
-economy-price-index,economy/03-price-index,مؤشر أسعار عقاري محلي — لما تعايز تتابع تغيّر الأسعار
-economy-mortgage-finance,economy/04-mortgage-finance,التمويل العقاري والتضخم — الحساب اللي بيقنع — لما
-integrations-gmail,integrations/01-gmail,قراءة وكتابة إيميل من حساب Gmail
-integrations-google-calendar,integrations/02-google-calendar,مواعيد المعاينة والاجتماعات على تقويم جوجل
-integrations-google-drive,integrations/03-google-drive,ملفات العقارات والعروض على درايف
-integrations-google-sheets,integrations/04-google-sheets,شيتات العملاء والأسعار والمتابعة
-integrations-notion,integrations/05-notion,صفحات وقواعد معرفة المشروع
-integrations-linear,integrations/06-linear,مهام وتذاكر الفريق
-integrations-github,integrations/07-github,الريبوهات والمهارات على جيت هاب
-integrations-slack,integrations/08-slack,قنوات ورسائل الفريق على سلاك
-integrations-whatsapp,integrations/09-whatsapp,رسايل واتساب للعملاء — محتاج إعداد
-integrations-instagram,integrations/10-instagram,نشر وتحليل إنستجرام — يدوي
-integrations-facebook,integrations/11-facebook,صفحات وجروبات فيسبوك — يدوي
-integrations-linkedin,integrations/12-linkedin,محتوى لينكد إن — يدوي
-integrations-tiktok,integrations/13-tiktok,تيك توك — تجهيز ونشر يدوي
-integrations-canva,integrations/14-canva,تصميمات كانفا — تصدير يدوي
-legal-company-setup,legal/01-company-setup,تأسيس شركة عقارات (GAFI) — لما تبدأ تسجيل Aven
-legal-broker-register,legal/02-broker-register,القيد في سجل السماسرة العقاريين — أي وساطة عقارية بأجر
-legal-brokerage-contract,legal/03-brokerage-contract,عقد سمسرة (docx) — كل صفقة — العقد المكتوب بقى إلزامي
-legal-tax-obligations,legal/04-tax-obligations,الالتزامات الضريبية — من أول يوم فيه إيراد عمولة
-legal-pdpl,legal/05-pdpl,حماية البيانات في التشغيل — لما تخزّن بيانات عملاء أو
-marketing-carousel-instagram,marketing/01-carousel-instagram,كاروسيل إنستجرام لعقار — لما تعرض عقار على
-marketing-listing-card,marketing/02-listing-card,كارت عقار واحد + QR واتساب — لما تحتاج صورة واحدة
-marketing-caption-arabic,marketing/03-caption-arabic,كابشن عربي بستايل Aven — لكل بوست أو ريل محتاج كابشن
-marketing-reel-script,marketing/04-reel-script,سكريبت ريل ٣٠ ثانية — لما تعمل ريل عن عقار أو نصيحة
-marketing-content-calendar,marketing/05-content-calendar,تقويم محتوى ٣٠ يوم — لما تحتاج خطة محتوى شهرية بدل ما
-marketing-brand-kit,marketing/06-brand-kit,هوية Aven: ألوان وخط ونبرة — أي حاجة بتتصمم للمكتب
-marketing-whatsapp-broadcast,marketing/07-whatsapp-broadcast,برودكاست واتساب بالضوابط — لما تنزل عقار جديد وتعرضه
-marketing-facebook-groups,marketing/08-facebook-groups,نشر في جروبات فيسبوك — لما تنزل عقار في جروبات
-marketing-seo-local,marketing/09-seo-local,ظهور المكتب في البحث المحلي — لما حد يدوّر «وسيط عقاري
-marketing-positioning-aven,marketing/10-positioning-aven,Positioning (Obviously Awesome) — مطبّق على Aven
-marketing-offer-building,marketing/11-offer-building,بناء عرض (Grand Slam Offer) — $100M Offers
-marketing-wondel-library,marketing/12-wondel-library,مكتبة Wondel — ٥١ إطار عمل كسكيلز مجانية
-marketing-carousel-system,marketing/13-carousel-system,سيستم كاروسيل Aven (براند نوت + ديزاين سيستم + تخطيط)
-marketing-meta-ads-table,marketing/14-meta-ads-table,تقرير إعلانات ميتا (جدول عربي + توصيات) — تخترع رقم أو
-marketing-before-you-pay,marketing/15-before-you-pay,قبل ما تدفع — تشيك ليست اشتراك أو أداة
-marketing-marketing-audit-team,marketing/16-marketing-audit-team,فريق تسويق كامل: تدقيق ١٢ مرحلة + خطة ٣٠ يوم (من دليل
-marketing-aven-brand-guidelines,marketing/17-aven-brand-guidelines,هوية Aven — الدليل اللي أي مخرج بيتقيد بيه — قاعدة
-marketing-content-system-method,marketing/18-content-system-method,سيستم المحتوى اليومي — المنهج (من gwk لمحمد خلف الله)
-marketing-humanizer-arabic,marketing/19-humanizer-arabic,Humanizer عربي — تنضيف بصمة الكتابة الآلية
-marketing-ad-copy-framework,marketing/20-ad-copy-framework,كتابة إعلان عقاري بيبيع (فرايموركس) — تكتب إعلان «واعي
-marketing-storytelling-ads,marketing/21-storytelling-ads,ستوريتيلنج للإعلان والفيديو (٣٠ ثانية)
-marketing-hooks-copywriting,marketing/22-hooks-copywriting,الهوكس — أول ٣ ثواني
-marketing-fb-ads-geo,marketing/23-fb-ads-geo,إعلانات فيسبوك للعقارات — استهداف المناطق
-marketing-obviously-awesome-positioning,marketing/24-obviously-awesome-positioning,استخدمها عشان تحدد Aven بتخدم مين وإيه اللي العميل
-marketing-storybrand-messaging,marketing/25-storybrand-messaging,استخدمها لما عايز تعريف Aven في البايو أو مقدمة مكالمة
-marketing-contagious,marketing/26-contagious,استخدمها لعمل فكرة ريل أو صورة واتساب تستاهل تتبعت، من
-marketing-made-to-stick,marketing/27-made-to-stick,استخدمها لمراجعة بيان، هوك لريل أو افتتاحية مكالمة من
-marketing-predictable-revenue,marketing/28-predictable-revenue,استخدمها لتقسيم وقت جلب الليدز عن التأهيل والمعاينات
-marketing-marketing-council,marketing/29-marketing-council,مجلس التسويق — ١٢ خبير بيتخانقوا على قرارك
-marketing-social-playbook,marketing/30-social-playbook,بلايبوك السوشيال — المنصات والقوالب والحدود
-marketing-marketingskills,marketing/31-marketingskills,حزمة marketingskills — ٥٣ مهارة تسويق (Corey Haines)
-motion-remotion-lower-third,motion/01-remotion-lower-third,لوور ثيرد بالكود (Remotion) — لما تحتاج اسم
-motion-price-ticker,motion/02-price-ticker,موشن أسعار/أرقام — لما تعرض تغيّر سعر أو إحصائية (سعر
-motion-logo-sting,motion/03-logo-sting,انترو لوجو ٢ ثانية — بداية كل ريل — بصمة بصرية بتخلي
-motion-floorplan-3d,motion/04-floorplan-3d,من مخطط لمجسم/جولة — لما المطور يديك مخطط وانت عايز
-motion-spatial-code-hud,motion/05-spatial-code-hud,ستايل SPATIAL CODE HUD (ستايل ٣ من ٣٠
-motion-html-to-video,motion/06-html-to-video,HTML/CSS → فيديو (Chrome headless) — لما تحتاج موشن
-motion-hyperframes-vs-alternatives,motion/07-hyperframes-vs-alternatives,HyperFrames والبدائل — مقارنة عملية — | | HyperFrames
-motion-arabic-motion-prompts,motion/08-arabic-motion-prompts,برومبتات موشن معرّبة (من Claude Motion Pack) — كل مرة
-motion-goal-motion-analysis,motion/09-goal-motion-analysis,Turn a football goal clip into a broadcast-style
-motion-remotion-templates,motion/10-remotion-templates,٥٠ قالب Remotion مجاني (MIT) — مكسب سريع
-motion-reanimate,motion/11-reanimate,Reanimate — تفكيك حركة من مرجع ومطابقتها بالأرقام
-motion-remotion-video,motion/12-remotion-video,فيديو بالكود بـRemotion — أي فيديو متكرر أو متولّد من
-motion-explainer-video,motion/13-explainer-video,فيديو شرح ٣٠–٩٠ ثانية — شرح «إزاي بتشتري في التجمع» أو
-motion-animated-infographic,motion/14-animated-infographic,إنفوجرافيك متحرك — مقارنة منطقتين أو مشروعين بأرقام
-motion-chart-animation,motion/15-chart-animation,تحريك أرقام ورسوم بيانية — أسعار المتر في التجمع عبر
-motion-talking-head-b-roll,motion/16-talking-head-b-roll,B-roll على فيديو كلام — أي فيديو معاينة أو كلام لكشك
-motion-lower-thirds,motion/17-lower-thirds,شرائط الأسماء والزوايا (lower thirds) — اسم المشروع
-motion-motion-art-direction,motion/18-motion-art-direction,إدارة فنية للحركة — قبل أي فيديو: يحدد «إحساس Aven»
-motion-animation-principles,motion/19-animation-principles,مبادئ الحركة (ليه الحركة بتبان رخيصة) — لما حركة تطلع
-motion-javascript-animation,motion/20-javascript-animation,أنيميشن بالكود من غير أصول — لما ميبقاش فيه صور للعقار
-ops-weekly-report,ops/01-weekly-report,تقرير أسبوعي — كل أحد — تعرف كم ليد جديد، كم معاينة
-ops-file-naming,ops/02-file-naming,تسمية الملفات — عشان تلاقي أي ملف بعد ٣ شهور. الفوضى
-ops-backup,ops/03-backup,نسخة احتياطية — أي شغل مهم على الجهاز — المكتبة
-ops-invoice,ops/04-invoice,فاتورة عمولة — لما صفقة تتم — فاتورة فورية بمعادلات
-ops-meeting-notes,ops/05-meeting-notes,مستند اجتماع: قرارات + مهام + مواعيد
-ops-writing-plans,ops/06-writing-plans,كتابة خطة تنفيذ قبل أي شغل متعدد الخطوات
-ops-verification-before-done,ops/07-verification-before-done,التحقق قبل ما تقول «خلص»
-ops-decision-thinking,ops/08-decision-thinking,تفكير القرار — ٤ أدوات تمنع قرارات غبية
-ops-critical-thinking,ops/09-critical-thinking,تفكير نقدي — إزاي تفحص أي ادعاء
-ops-appflowy,ops/10-appflowy,AppFlowy — ملاحظات وخطط محتوى (أداة موثقة، مش متثبتة)
-ops-chatwoot,ops/11-chatwoot,Chatwoot — صندوق رسائل موحّد (أداة موثقة، مش متثبتة)
-ops-cal-diy,ops/12-cal-diy,Cal.diy — حجوزات سيلف-هوست (أداة موثقة — ومش منصوح
-ops-openproject,ops/13-openproject,OpenProject — إدارة مشاريع (أداة موثقة، مش متثبتة)
-ops-task-observer,ops/14-task-observer,Task Observer — سكيل بيتعلم من تصليحاتك (مراجَع، مش
-ops-master-directive,ops/15-master-directive,البروتوكول الدائم (v2) — نسخة عمل من MASTER SYSTEM
-psychology-influence,psychology/01-influence,التأثير — ٧ مبادئ Cialdini في البيع العقاري
-psychology-pre-suasion,psychology/02-pre-suasion,Pre-Suasion — جهّز ذهن العميل قبل ما تعرض — قبل عرض
-realestate-listing-format,realestate/01-listing-format,فورم البيان بتاعه — الفورم اللي هو معروف بيه (النقطة
-realestate-photo-shotlist,realestate/02-photo-shotlist,قائمة كادرات تصوير عقار — قبل أي تصوير — التصوير
-realestate-valuation-comps,realestate/03-valuation-comps,تسعير بالمقارنة — لما مالك يقولك «أنا عايز ١٠ مليون»
-realestate-buyer-matching,realestate/04-buyer-matching,مطابقة طلب/عرض — لما حد ينشر «مطلوب شقة في التجمع ١٥٠
-realestate-owner-hunting,realestate/05-owner-hunting,إيجاد ملاك مباشر — لما تعايز عقار لعميل ومفيش في
-realestate-listing-flyer-pdf,realestate/06-listing-flyer-pdf,بروشور PDF للعقار — لما تحتاج حاجة تُطبع أو تتبعت على
-realestate-design-benchmark,realestate/07-design-benchmark,سحب نظام تصميم أي موقع منافس (SkillUI) — ومقارنته
-realestate-owner-listing-deck,realestate/08-owner-listing-deck,عرض تقديمي للمالك (Listing Presentation)
-research-price-report,research/01-price-report,تقرير أسعار المناطق — لما تحتاج تعرف سعر المتر الحقيقي
-research-competitor-scan,research/02-competitor-scan,مسح منافسين — لما تعرف مين أقوى ٥ مكاتب في منطقته
-research-market-digest,research/03-market-digest,نشرة أخبار السوق (RSS) — نشرة أسبوعية مجانية للعملاء
-research-developer-dossier,research/04-developer-dossier,ملف مطور عقاري — قبل ما تتعامل مع مطور أو تعرض مشروعه
-research-social-trends,research/05-social-trends,ترندات سوشيال لآخر ٣٠ يوم — لما تحتاج أفكار محتوى
-research-property-due-diligence,research/06-property-due-diligence,فحص عقار قبل البيع — قبل ما تعرض عقار أو تاخد عمولة
-research-egypt-market,research/07-egypt-market,السوق العقاري المصري — إيه اللي بيحرّك السعر — قبل أي
-research-neighborhood-compare,research/08-neighborhood-compare,مقارنة أحياء/مناطق بمصفوفة قرار
-sales-lead-qualification,sales/01-lead-qualification,تأهيل المشتري في أول مكالمة — أول تواصل مع أي حد سأل
-sales-follow-up-sequence,sales/02-follow-up-sequence,تسلسل متابعة ٥ رسائل — لما حد ياخد تفاصيل عقار ويسكت
-sales-objection-handling,sales/03-objection-handling,الرد على الاعتراضات — «غالي» · «السوق واقف» · «هستنى»
-sales-viewing-checklist,sales/04-viewing-checklist,تشيك ليست المعاينة — قبل وأثناء وبعد أي معاينة — عشان
-sales-offer-negotiation,sales/05-offer-negotiation,التفاوض على العرض — لما العميل يقول رقم أقل من السعر
-sales-crm-excel,sales/06-crm-excel,CRM إكسل جاهز — لما تحس إنك بتنسى مين كلّمته. ٣ شيتات
-sales-spin-discovery,sales/07-spin-discovery,مكالمة أولى بمنهج SPIN — سكريبت بالعامية — أول مكالمة
-sales-gap-selling,sales/08-gap-selling,Gap Selling — تبيع الفرق بين حاله اللي عايزه وحاله
-sales-price-objection,sales/09-price-objection,الرد على «غالي» و«هستشير» و«هبعتلك» — تنزل في السعر
-sales-whatsapp-first-contact,sales/10-whatsapp-first-contact,أول رسالة واتساب + متابعة ٣ أيام
-sales-challenger,sales/11-challenger,Challenger — علّم العميل حاجة ميعرفهاش — مع عميل واعي
-sales-negotiation-batna,sales/12-negotiation-batna,التفاوض — BATNA وZOPA بدون حرق السعر
-sales-owner-commission,sales/13-owner-commission,التفاوض على العمولة مع المالك
-sales-developer-discount,sales/14-developer-discount,طلب خصم من المطوّر (بدون ما تحرق العميل)
-sales-crm-relationship,sales/15-crm-relationship,إدارة العلاقة والـCRM — من أول رسالة لصفقة
-sales-reactivation,sales/16-reactivation,إعادة تنشيط ليدز قديمة
-sales-referrals,sales/17-referrals,طلب الإحالة — أحسن مصدر ليدز
-sales-scorecard-readiness,sales/18-scorecard-readiness,استخدمها عشان ترتب متابعة العملاء بمقياس واضح بدل ما
-sales-hundred-million-offers,sales/19-hundred-million-offers,استخدمها لو العميل مش شايف قيمة خدمة الوساطة أو بيركز
-social-trend-radar,social/01-trend-radar,رادار الترند اليومي (١٠ دقايق) — السؤال اللي بيتكرر
-social-google-trends,social/02-google-trends,جوجل ترندز بالكود (pytrends) — لما تحتاج تعرف الطلب
-social-tiktok-creative-center,social/03-tiktok-creative-center,مركز إبداع تيك توك (مجاني) — أهم مصدر مجاني لمعرفة
-social-competitor-audit,social/04-competitor-audit,تحليل حساب منافس — لما تعايز تعرف ليه مكتب تاني في
-social-hashtags-arabic,social/05-hashtags-arabic,هاشتاجات عربية للعقارات — كل بوست محتاج هاشتاجات — بس
-social-viral-teardown,social/06-viral-teardown,تفكيك فيديو ناجح — لما تلاقي ريل شغال في العقارات
-social-facebook-ad-library,social/07-facebook-ad-library,مكتبة إعلانات ميتا (مجاني) — لما تعايز تعرف المطورين
-social-best-time-posting,social/08-best-time-posting,أفضل وقت للنشر — لما تنشر ومحدش يشوف — التوقيت بيفرق
-social-instagram-audit,social/09-instagram-audit,تحليل حساب إنستجرام وخطة محتوى (من دليل ندى عودة
-social-linkedin-agent,social/10-linkedin-agent,وكيل لينكد إن — ١١ مهارة (MIT، مجانية بالكامل)
-social-instagram-content,social/11-instagram-content,محتوى إنستجرام — ١٣ مهارة (كتابة، مش أتمتة) — كلها
-video-vertical-9x16,video/01-vertical-9x16,تحويل فيديو أفقي لريلز — أي فيديو اتصلح ١٦:٩ وعايز
-video-ken-burns,video/02-ken-burns,حركة كاميرا من صورة — لما يكون عندك صور حلوة بس مفيش
-video-before-after,video/03-before-after,قبل/بعد بمسحة — لتجديد أو تشطيب أو ستاجينج — أقوى شكل
-video-watermark,video/04-watermark,ووترمارك Aven — أي فيديو بيطلع من المكتب — عشان لو حد
-video-audio-ducking,video/05-audio-ducking,خفض الموسيقى تحت الكلام — لما تحط موسيقى على فيديو فيه
-video-subtitles,video/06-subtitles,سبتايتل عربي محروق — الريلز بتتشاف بدون صوت كتير
-video-photo-fix,video/07-photo-fix,تحسين صور العقارات — قبل أي بوست: صور الموبايل بتبقى
-video-compress-whatsapp,video/08-compress-whatsapp,ضغط فيديو للواتساب — لما الفيديو كبير ومش بيتبعت على
-video-photo-slideshow,video/09-photo-slideshow,سلايدشو صور بموسيقى — عرض سريع لـ٣-٦ عقارات في فيديو
-video-voiceover-tts,video/10-voiceover-tts,تعليق صوتي عربي مجاني — لما تحتاج صوت يشرح العقار أو
-video-reel-studio,video/11-reel-studio,Reel Studio — استوديو ريلز وكيلي (Remotion) — متثبت
-video-reel-editor,video/12-reel-editor,مونتاج ريل ومراجعته قبل النشر (من دليل Claude Video
-video-yt-script,video/13-yt-script,سكريبت فيديو من فكرة + تقييم الهوك
-video-yt-package,video/14-yt-package,العنوان والثمبنيل كوحدة واحدة + فحص قبل النشر
-video-yt-edit,video/15-yt-edit,قائمة قص من الترانسكريبت (هواء ميت + حشو مصري) — مش
-video-yt-shorts,video/16-yt-shorts,الشورتس المخبية جوه فيديو طويل — رتّب المرشحين واعرض
-video-yt-chapters,video/17-yt-chapters,فصول الفيديو (توقيتات) متوافقة مع قواعد يوتيوب
-video-yt-seo,video/18-yt-seo,وصف الفيديو والتاجز والكلمات اللي بتجيب مشاهدات
-video-yt-channel-tools,video/19-yt-channel-tools,أدوات القناة (ريتنشن · كومنتات · أوديت · فيرال)
-video-yt-script-writer,video/20-yt-script-writer,سكريبت يوتيوب طويل — قالب تاني (تغليف → كولد أوبن
-video-video-use,video/22-video-use,video-use — مونتاج بالمحادثة (قص، ألوان، ترجمة
-ad-director,vidmoat/skills,Direct short video ads and hooks
-ad-promo,vidmoat/skills,Edit promo and launch videos
-audio-cleanup,vidmoat/skills,Clean noise and polish voice audio
-audio-ducking,vidmoat/skills,Duck music smoothly under speech
-beat-sync,vidmoat/skills,Sync video cuts to music beats
-brand-guardian,vidmoat/skills,Keep visual brand consistency
-camera-motion,vidmoat/skills,Plan camera movement and zoom
-caption-styling,vidmoat/skills,Style high-contrast captions
-captions,vidmoat/skills,Add timed social video captions
-colour-grade,vidmoat/skills,Color grade clips cleanly
-colourist,vidmoat/skills,Match exposure and color mood
-dead-air-cleanup,vidmoat/skills,Cut silence pauses and filler
-film-editor,vidmoat/skills,Structure narrative film cuts
-general-edit,vidmoat/skills,General video editing workflow
-highlight-reel,vidmoat/skills,Build tight highlight reels
-j-l-cuts,vidmoat/skills,Use smooth J-cuts and L-cuts
-long-to-shorts,vidmoat/skills,Cut long videos into Reels
-motion-graphics,vidmoat/skills,Design video motion graphics
-music-bed,vidmoat/skills,Pick and mix background music
-music-montage,vidmoat/skills,Edit fast music-driven montages
-pacing,vidmoat/skills,Control video rhythm and pacing
-production-motion,vidmoat/skills,Production-ready motion polish
-real-estate-editor,vidmoat/skills,Edit real estate showcase videos
-reframing,vidmoat/skills,Reframe 16:9 clips to 9:16
-retention-editor,vidmoat/skills,Edit for high watch retention
-seamless-loop,vidmoat/skills,Create seamless looping Reels
-shortform-strategist,vidmoat/skills,Plan viral Reels and TikToks
-slideshow-voiceover,vidmoat/skills,Turn photos into voiced tours
-sound-designer,vidmoat/skills,Add SFX risers and transitions
-speed-ramps,vidmoat/skills,Apply smooth speed ramps
-split-screen,vidmoat/skills,Edit before/after split screens
-talking-head,vidmoat/skills,Edit crisp talking-head videos
-text-led-video,vidmoat/skills,Build kinetic text-led videos
-titles,vidmoat/skills,Design titles and lower-thirds
-ugc-creator,vidmoat/skills,Edit authentic UGC Reels
-walkthrough-tour,vidmoat/skills,Edit property walkthrough tours
-ffmpeg-skill,kajisho5/ffmpeg-skill,Local FFmpeg editing workflow
-video-editing-skill,social-media-skills/video-editing-skill,Python FFmpeg caption editor
-remotion-motion-graphics,haidrrrry/claude-remotion-skill,Remotion motion graphics skill
-visual-video-director,smixs/visual-skills,Film direction and shot craft
-visual-image-director,smixs/visual-skills,Visual image direction skill
-realestate-video-montage,aven-custom/video,Real estate Reel & B-roll edit
-ffmpeg-whatsapp-subtitles,aven-custom/video,FFmpeg 9:16 & WhatsApp recipes
-remotion-property-video,aven-custom/video,Property cards & RTL overlays
-real-estate-montage-styles,aven-custom/instagram-github-2026,Instagram & GitHub real estate Reel editing styles
-marketing-marketing-plugins-5,marketing/32-marketing-plugins-5,٥ بلجنز تسويق بديل فريق كامل من ريل محمد العدلي
+antigravity-superpowers,aven-skills,Superpowers
+antigravity-get-shit-done,aven-skills,Get Shit Done
+antigravity-webapp-testing,aven-skills,يختبر واجهة الويب بـPlaywright.
+antigravity-playwright,aven-skills,يشغّل براوزر ويتعامل مع صفحة زي مستخدم حقيقي.
+antigravity-mcp-builder,aven-skills,يبني سيرفر MCP يربط الوكيل بأي API.
+antigravity-expo-skills,aven-skills,بناء تطبيقات موبايل بـReact Native/Expo.
+antigravity-skill-creator,aven-skills,بناء مهارات جديدة وقياس أدائها.
+antigravity-ios-simulator,aven-skills,يشغّل ويختبر تطبيقات iOS في المحاكي.
+antigravity-frontend-design,aven-skills,تصميم واجهات من غير «شكل الـAI العام».
+antigravity-canvas-design,aven-skills,بوسترات وفن كـPNG أو PDF.
+antigravity-ui-ux-pro-max,aven-skills,ستايلات وپاليتات وخطوط لأي ستاك.
+antigravity-web-asset-generator,aven-skills,يولّد فاﭬيكون وأيقونات وصور OG.
+antigravity-shadcn-ui,aven-skills,مكتبة مكونات واجهة.
+antigravity-ui-animation,aven-skills,حركة ناعمة للواجهة.
+antigravity-web-artifacts-builder,aven-skills,يبني تطبيقات صغيرة React+Tailwind.
+antigravity-frontend-slides,aven-skills,سلايدات HTML متحركة.
+antigravity-static-analysis,aven-skills,فحص كود بـCodeQL وSemgrep.
+antigravity-sharp-edges,aven-skills,ينبّه على APIs خطرة وأخطاء شائعة.
+antigravity-differential-review,aven-skills,مراجعة أمنية لكل تغيير كود.
+antigravity-ffuf-web-fuzzing,aven-skills,يلاقي endpoints مخفية في تطبيقك.
+antigravity-variant-analysis,aven-skills,يدوّر على أخطاء شبيهة باللي اتصلّح.
+antigravity-fp-check,aven-skills,يتأكد إن الثغرة حقيقية مش إنذار كاذب.
+antigravity-supply-chain-auditor,aven-skills,يفحص التبعيات من ناحية سلسلة التوريد.
+antigravity-insecure-defaults,aven-skills,يلقط الإعدادات الافتراضية غير الآمنة.
+antigravity-copywriting,aven-skills,كتابة وإعادة كتابة كوبي الصفحة والإعلان.
+antigravity-content-strategy,aven-skills,تخطيط المحتوى: إيه الموضوع اللي يستاهل الأول.
+antigravity-seo-audit,aven-skills,SEO Audit
+antigravity-marketing-psychology,aven-skills,ليه المشتري بيفكّر كده وبيقيّم الحاجة كده.
+antigravity-ai-seo,aven-skills,إن اسمك يتذكر في إجابات ChatGPT وPerplexity.
+antigravity-pricing-strategy,aven-skills,التسعير والباكدجات وطبقات الخدمة.
+antigravity-programmatic-seo,aven-skills,مئات صفحات SEO من قالب وداتا.
+antigravity-ab-testing,aven-skills,A/B Testing
+antigravity-remotion,aven-skills,فيديوهات بكود React.
+antigravity-ffmpeg,aven-skills,قص وترجمة وتصدير للريلز والشورتس بـffmpeg.
+antigravity-remotion-captions,aven-skills,ترجمة متحركة على الفيديو.
+antigravity-slack-gif-creator,aven-skills,GIF صغيرة محسّنة.
+antigravity-hyperframes,aven-skills,HTML → موشن جرافيك وMP4.
+antigravity-remotion-maps,aven-skills,تحريك مسارات وخرايط.
+antigravity-video-use,aven-skills,مونتاج بالمحادثة + قواعد صحّة إنتاج صارمة.
+antigravity-openmontage,aven-skills,نظام إنتاج فيديو بالـAI agents.
+antigravity-n8n-official,aven-skills,بناء وتصحيح ووركفلو n8n عبر MCP.
+antigravity-n8n-workflow-pack,aven-skills,أنماط n8n للإنتاج والسيلف-هوستنج.
+antigravity-docker,aven-skills,بناء واختبار وتحسين الحاويات.
+antigravity-supabase,aven-skills,Auth وEdge Functions وmigrations وRLS.
+antigravity-postgres-best-practices,aven-skills,تحسين استعلامات SQL والفهارس والـpooling.
+antigravity-cloudflare-workers,aven-skills,Workers وD1 وR2 والتراسينج.
+antigravity-react-next-perf,aven-skills,React & Next.js Perf
+antigravity-browser-use,aven-skills,يشغّل Chrome عبر CDP للسكرابينج والـQA.
+automation-n8n-recipes,aven-skills,أتمتة بـn8n (self-hosted مجاني)
+automation-local-cron,aven-skills,جدولة محلية بدون سيرفر
+automation-whatsapp-cloud-api,aven-skills,واتساب رسمي (Cloud API)
+automation-sheets-sync,aven-skills,مزامنة جوجل شيت
+automation-aven-10-systems,aven-skills,العشرة سيستمات بتاعة Aven (من دليل «10 AI…
+automation-manychat-claude-replies,aven-skills,رد آلي على العملاء بشخصيتك (دليل ندى عودة…
+automation-free-ai-stack,aven-skills,ستاك الأدوات المجانية — إيه اللي بنستخدمه…
+automation-brand-claim,aven-skills,توثيق براند Aven جوه ChatGPT (لو احتاجناه…
+automation-build-with-ai-method,aven-skills,منهج «ابنِ بالذكاء الاصطناعي» — من سلمان…
+automation-free-api-tiers,aven-skills,مفاتيح API: إيه اللي ببلاش وإيه اللي بفلوس
+automation-gemini-free,aven-skills,Gemini المجاني — المفتاح شغّال (اتأكد ١٣…
+automation-tool-alternatives,aven-skills,بدائل وشبيهات كل أداة بعتها كشك (١٣ ديسمبر…
+automation-agentic-patterns,aven-skills,بناء وكيل شغّال: الأنماط الأربعة + الاختبار…
+automation-fastsh,aven-skills,مسرّع أوامر Claude Code على ويندوز (MIT)
+automation-fastsh-tools,aven-skills,أدوات fastsh السريعة
+automation-skillspector,aven-skills,SkillSpector — فحص أمان أي سكيل قبل تثبيته
+automation-skill-creator,aven-skills,Skill Creator — منهجية بناء وتقييم السكيلز…
+automation-markitdown,aven-skills,MarkItDown — تحويل PDF وWord وExcel…
+claude-skills-humanizer,aven-skills,بتعيد كتابة النص اللي شكله AI ليبدو أسلوبك
+claude-skills-copywriting,aven-skills,كتابة الكوبي اللي بيبيع: هوكات وبايو وصفحات
+claude-skills-social,aven-skills,فكرة واحدة → بوست أصلي لكل منصة
+claude-skills-content-strategy,aven-skills,هدف → خطة نشر بمواضيع وأشكال وتقويم
+claude-skills-marketing-psychology,aven-skills,مبادئ الإقناع: ليه الناس بتحفظ وبتشير
+claude-skills-remotion,aven-skills,«اعمل ريل» → كود أنيميشن React بيطلع MP4
+claude-skills-canvas-design,aven-skills,بوسترات وجرافيك PNG/PDF بتصميم متماسك
+claude-skills-theme-factory,aven-skills,شكل واحد متماسك على السلايدات والملفات
+claude-skills-frontend-design,aven-skills,صفحات مش شبه قوالب الـAI
+claude-skills-skill-creator,aven-skills,تحويل طريقة شغلك لمهارة قابلة للتكرار
+claude-skills-agency-director,aven-skills,Agency Director
+claude-skills-reels-testing-system,aven-skills,Reels Testing System
+claude-skills-ponytail,aven-skills,Ponytail
+claude-skills-skillspector-skill,aven-skills,SkillSpector (مهارة الفحص)
+claude-skills-claude-code-five-tools,aven-skills,٥ أدوات مجانية مع Claude Code
+content-why-people-like,aven-skills,ليه الناس بتحب حاجة؟ ٦ أسباب قابلة للاستخدام
+content-shareable-content,aven-skills,- الجداول (أسعار/مقارنات) بتتحفظ للرجوع.
+content-trust-broker,aven-skills,إيه اللي بيخلّي حد يثق في وسيط ويبعتله رقمه
+content-persona-tone,aven-skills,تبقى «شخص معروف» مش «صفحة إعلانات»
+content-posting-rhythm,aven-skills,إيقاع النشر و٥ أنواع محتوى متكررة
+content-what-repels,aven-skills,اللي بيكرّه الناس — وكسر السمعة
+content-weekly-plan,aven-skills,خطة أسبوع محتوى على قد الوقت اللي موجود فعلًا
+context-head-chef,aven-skills,Head Chef
+context-token-saver,aven-skills,Token Saver
+context-token-optimizer-fast-path,aven-skills,Token Optimizer — Fast Path
+context-token-optimizer-ultimate,aven-skills,وضع «صفر كلام»: كل المخرجات JSON مصغّر
+context-agentic-harness-patterns,aven-skills,Agentic Harness Patterns
+context-context7-docs,aven-skills,Context7 Docs
+data-lead-list-builder,aven-skills,بناء قايمة ليدز من مصادر عامة
+data-csv-clean,aven-skills,تنظيف أي CSV
+data-company-verify,aven-skills,تأكيد شركة من السجل التجاري
+data-email-verify,aven-skills,تأكيد إيميلات قبل الإرسال
+data-excel-report,aven-skills,إكسل منسّق من أي CSV
+data-pdpl-guardrails,aven-skills,ضوابط قانون حماية البيانات
+ecc-video-editing,aven-skills,Video Editing
+ecc-content-engine,aven-skills,Content Engine
+ecc-crosspost,aven-skills,Crosspost
+ecc-brand-discovery,aven-skills,Brand Discovery
+ecc-brand-voice,aven-skills,Brand Voice
+ecc-market-research,aven-skills,Market Research
+ecc-competitive-platform-analysis,aven-skills,Competitive Platform Analysis
+ecc-deep-research,aven-skills,Deep Research
+ecc-strategic-compact,aven-skills,Strategic Compact Skill
+ecc-unified-memory,aven-skills,Unified Memory
+ecc-article-writing,aven-skills,Article Writing
+ecc-fal-ai-media,aven-skills,fal.ai Media Generation
+economy-macro-dashboard,aven-skills,لوحة مؤشرات الاقتصاد
+economy-interest-impact,aven-skills,أثر الفايدة على السوق
+economy-price-index,aven-skills,مؤشر أسعار عقاري محلي
+economy-mortgage-finance,aven-skills,mortgage finance
+integrations-gmail,aven-skills,قراءة وكتابة إيميل من حساب Gmail
+integrations-google-calendar,aven-skills,مواعيد المعاينة والاجتماعات على تقويم جوجل
+integrations-google-drive,aven-skills,ملفات العقارات والعروض على درايف
+integrations-google-sheets,aven-skills,شيتات العملاء والأسعار والمتابعة
+integrations-notion,aven-skills,صفحات وقواعد معرفة المشروع
+integrations-linear,aven-skills,مهام وتذاكر الفريق
+integrations-github,aven-skills,الريبوهات والمهارات على جيت هاب
+integrations-slack,aven-skills,قنوات ورسائل الفريق على سلاك
+integrations-whatsapp,aven-skills,رسايل واتساب للعملاء — محتاج إعداد
+integrations-instagram,aven-skills,نشر وتحليل إنستجرام — يدوي
+integrations-facebook,aven-skills,صفحات وجروبات فيسبوك — يدوي
+integrations-linkedin,aven-skills,محتوى لينكد إن — يدوي
+integrations-tiktok,aven-skills,تيك توك — تجهيز ونشر يدوي
+integrations-canva,aven-skills,تصميمات كانفا — تصدير يدوي
+legal-company-setup,aven-skills,لما تبدأ تسجيل Aven Properties رسميًا.
+legal-broker-register,aven-skills,القيد في سجل السماسرة العقاريين
+legal-brokerage-contract,aven-skills,عقد سمسرة (docx)
+legal-tax-obligations,aven-skills,الالتزامات الضريبية
+legal-pdpl,aven-skills,حماية البيانات في التشغيل
+marketing-carousel-instagram,aven-skills,كاروسيل إنستجرام لعقار
+marketing-listing-card,aven-skills,كارت عقار واحد + QR واتساب
+marketing-caption-arabic,aven-skills,كابشن عربي بستايل Aven
+marketing-reel-script,aven-skills,سكريبت ريل ٣٠ ثانية
+marketing-content-calendar,aven-skills,تقويم محتوى ٣٠ يوم
+marketing-brand-kit,aven-skills,هوية Aven: ألوان وخط ونبرة
+marketing-whatsapp-broadcast,aven-skills,برودكاست واتساب بالضوابط
+marketing-facebook-groups,aven-skills,نشر في جروبات فيسبوك
+marketing-seo-local,aven-skills,ظهور المكتب في البحث المحلي
+marketing-positioning-aven,aven-skills,Positioning (Obviously Awesome) — مطبّق على…
+marketing-offer-building,aven-skills,بناء عرض (Grand Slam Offer) — $100M Offers
+marketing-wondel-library,aven-skills,مكتبة Wondel — ٥١ إطار عمل كسكيلز مجانية
+marketing-carousel-system,aven-skills,سيستم كاروسيل Aven (براند نوت + ديزاين سيستم…
+marketing-meta-ads-table,aven-skills,تقرير إعلانات ميتا (جدول عربي + توصيات)
+marketing-before-you-pay,aven-skills,قبل ما تدفع — تشيك ليست اشتراك أو أداة
+marketing-marketing-audit-team,aven-skills,فريق تسويق كامل: تدقيق ١٢ مرحلة + خطة ٣٠ يوم…
+marketing-aven-brand-guidelines,aven-skills,هوية Aven — الدليل اللي أي مخرج بيتقيد بيه
+marketing-content-system-method,aven-skills,سيستم المحتوى اليومي — المنهج (من gwk لمحمد…
+marketing-humanizer-arabic,aven-skills,Humanizer عربي — تنضيف بصمة الكتابة الآلية
+marketing-ad-copy-framework,aven-skills,كتابة إعلان عقاري بيبيع (فرايموركس)
+marketing-storytelling-ads,aven-skills,ستوريتيلنج للإعلان والفيديو (٣٠ ثانية)
+marketing-hooks-copywriting,aven-skills,الهوكس — أول ٣ ثواني
+marketing-fb-ads-geo,aven-skills,إعلانات فيسبوك للعقارات — استهداف المناطق
+marketing-obviously-awesome-positioning,aven-skills,تمركز Aven Properties
+marketing-storybrand-messaging,aven-skills,رسالة Aven في جملة
+marketing-contagious,aven-skills,محتوى الناس تبعته لبعض
+marketing-made-to-stick,aven-skills,بيان عقار سهل يتفهم ويتحفظ
+marketing-predictable-revenue,aven-skills,متابعة الليدز بالموبايل والواتساب
+marketing-marketing-council,aven-skills,مجلس التسويق — ١٢ خبير بيتخانقوا على قرارك
+marketing-social-playbook,aven-skills,بلايبوك السوشيال — المنصات والقوالب والحدود
+marketing-marketingskills,aven-skills,حزمة marketingskills — ٥٣ مهارة تسويق (Corey…
+motion-remotion-lower-third,aven-skills,لوور ثيرد بالكود (Remotion)
+motion-price-ticker,aven-skills,موشن أسعار/أرقام
+motion-logo-sting,aven-skills,انترو لوجو ٢ ثانية
+motion-floorplan-3d,aven-skills,من مخطط لمجسم/جولة
+motion-spatial-code-hud,aven-skills,ستايل SPATIAL CODE HUD (ستايل ٣ من ٣٠…
+motion-html-to-video,aven-skills,HTML/CSS → فيديو (Chrome headless)
+motion-hyperframes-vs-alternatives,aven-skills,HyperFrames والبدائل — مقارنة عملية
+motion-arabic-motion-prompts,aven-skills,برومبتات موشن معرّبة (من Claude Motion Pack)
+motion-goal-motion-analysis,aven-skills,تحليل هدف بالموشن (بدون إيقاف الفيديو)
+motion-remotion-templates,aven-skills,٥٠ قالب Remotion مجاني (MIT) — مكسب سريع
+motion-reanimate,aven-skills,Reanimate — تفكيك حركة من مرجع ومطابقتها…
+motion-remotion-video,aven-skills,فيديو بالكود بـRemotion
+motion-explainer-video,aven-skills,فيديو شرح ٣٠–٩٠ ثانية
+motion-animated-infographic,aven-skills,إنفوجرافيك متحرك
+motion-chart-animation,aven-skills,تحريك أرقام ورسوم بيانية
+motion-talking-head-b-roll,aven-skills,B-roll على فيديو كلام
+motion-lower-thirds,aven-skills,شرائط الأسماء والزوايا (lower thirds)
+motion-motion-art-direction,aven-skills,إدارة فنية للحركة
+motion-animation-principles,aven-skills,مبادئ الحركة (ليه الحركة بتبان رخيصة)
+motion-javascript-animation,aven-skills,أنيميشن بالكود من غير أصول
+ops-weekly-report,aven-skills,تقرير أسبوعي
+ops-file-naming,aven-skills,تسمية الملفات
+ops-backup,aven-skills,نسخة احتياطية
+ops-invoice,aven-skills,فاتورة عمولة
+ops-meeting-notes,aven-skills,مستند اجتماع: قرارات + مهام + مواعيد
+ops-writing-plans,aven-skills,[نتيجة واحدة قابلة للقياس]
+ops-verification-before-done,aven-skills,التحقق قبل ما تقول «خلص»
+ops-decision-thinking,aven-skills,تفكير القرار — ٤ أدوات تمنع قرارات غبية
+ops-critical-thinking,aven-skills,1. مين قاله؟ (مصدر مستقل ولا البائع؟)
+ops-appflowy,aven-skills,AppFlowy — ملاحظات وخطط محتوى (أداة موثقة…
+ops-chatwoot,aven-skills,Chatwoot — صندوق رسائل موحّد (أداة موثقة، مش…
+ops-cal-diy,aven-skills,Cal.diy — حجوزات سيلف-هوست (أداة موثقة — ومش…
+ops-openproject,aven-skills,OpenProject — إدارة مشاريع (أداة موثقة، مش…
+ops-task-observer,aven-skills,Task Observer — سكيل بيتعلم من تصليحاتك…
+ops-master-directive,aven-skills,البروتوكول الدائم (v2) — نسخة عمل من MASTER…
+psychology-influence,aven-skills,influence
+psychology-pre-suasion,aven-skills,Pre-Suasion — جهّز ذهن العميل قبل ما تعرض
+realestate-listing-format,aven-skills,فورم البيان بتاعه
+realestate-photo-shotlist,aven-skills,قائمة كادرات تصوير عقار
+realestate-valuation-comps,aven-skills,تسعير بالمقارنة
+realestate-buyer-matching,aven-skills,مطابقة طلب/عرض
+realestate-owner-hunting,aven-skills,إيجاد ملاك مباشر
+realestate-listing-flyer-pdf,aven-skills,بروشور PDF للعقار
+realestate-design-benchmark,aven-skills,سحب نظام تصميم أي موقع منافس ومقارنته بـAven
+realestate-owner-listing-deck,aven-skills,عرض تقديمي للمالك (Listing Presentation)
+research-price-report,aven-skills,تقرير أسعار المناطق
+research-competitor-scan,aven-skills,مسح منافسين
+research-market-digest,aven-skills,نشرة أخبار السوق (RSS)
+research-developer-dossier,aven-skills,ملف مطور عقاري
+research-social-trends,aven-skills,ترندات سوشيال لآخر ٣٠ يوم
+research-property-due-diligence,aven-skills,فحص عقار قبل البيع
+research-egypt-market,aven-skills,السوق العقاري المصري — إيه اللي بيحرّك السعر
+research-neighborhood-compare,aven-skills,neighborhood compare
+sales-lead-qualification,aven-skills,تأهيل المشتري في أول مكالمة
+sales-follow-up-sequence,aven-skills,تسلسل متابعة ٥ رسائل
+sales-objection-handling,aven-skills,الرد على الاعتراضات
+sales-viewing-checklist,aven-skills,تشيك ليست المعاينة
+sales-offer-negotiation,aven-skills,التفاوض على العرض
+sales-crm-excel,aven-skills,CRM إكسل جاهز
+sales-spin-discovery,aven-skills,مكالمة أولى بمنهج SPIN — سكريبت بالعامية
+sales-gap-selling,aven-skills,Gap Selling — تبيع الفرق بين حاله اللي عايزه…
+sales-price-objection,aven-skills,الرد على «غالي» و«هستشير» و«هبعتلك»
+sales-whatsapp-first-contact,aven-skills,whatsapp first contact
+sales-challenger,aven-skills,Challenger — علّم العميل حاجة ميعرفهاش
+sales-negotiation-batna,aven-skills,التفاوض — BATNA وZOPA بدون حرق السعر
+sales-owner-commission,aven-skills,التفاوض على العمولة مع المالك
+sales-developer-discount,aven-skills,طلب خصم من المطوّر (بدون ما تحرق العميل)
+sales-crm-relationship,aven-skills,1. جديد — وصل استفسار، مفيش تواصل.
+sales-reactivation,aven-skills,إعادة تنشيط ليدز قديمة
+sales-referrals,aven-skills,طلب الإحالة — أحسن مصدر ليدز
+sales-scorecard-readiness,aven-skills,اختبار جاهزية للمعاينة
+sales-hundred-million-offers,aven-skills,عرض خدمة وساطة من غير خصم تلقائي
+social-trend-radar,aven-skills,رادار الترند اليومي (١٠ دقايق)
+social-google-trends,aven-skills,جوجل ترندز بالكود (pytrends)
+social-tiktok-creative-center,aven-skills,مركز إبداع تيك توك (مجاني)
+social-competitor-audit,aven-skills,تحليل حساب منافس
+social-hashtags-arabic,aven-skills,هاشتاجات عربية للعقارات
+social-viral-teardown,aven-skills,تفكيك فيديو ناجح
+social-facebook-ad-library,aven-skills,مكتبة إعلانات ميتا (مجاني)
+social-best-time-posting,aven-skills,أفضل وقت للنشر
+social-instagram-audit,aven-skills,تحليل حساب إنستجرام وخطة محتوى (من دليل ندى…
+social-linkedin-agent,aven-skills,وكيل لينكد إن — ١١ مهارة (MIT، مجانية…
+social-instagram-content,aven-skills,محتوى إنستجرام — ١٣ مهارة (كتابة، مش أتمتة)
+video-vertical-9x16,aven-skills,تحويل فيديو أفقي لريلز
+video-ken-burns,aven-skills,حركة كاميرا من صورة
+video-before-after,aven-skills,قبل/بعد بمسحة
+video-watermark,aven-skills,ووترمارك Aven
+video-audio-ducking,aven-skills,خفض الموسيقى تحت الكلام
+video-subtitles,aven-skills,سبتايتل عربي محروق
+video-photo-fix,aven-skills,تحسين صور العقارات
+video-compress-whatsapp,aven-skills,ضغط فيديو للواتساب
+video-photo-slideshow,aven-skills,سلايدشو صور بموسيقى
+video-voiceover-tts,aven-skills,تعليق صوتي عربي مجاني
+video-reel-studio,aven-skills,Reel Studio — استوديو ريلز وكيلي (Remotion)…
+video-reel-editor,aven-skills,مونتاج ريل ومراجعته قبل النشر (من دليل…
+video-yt-script,aven-skills,سكريبت فيديو من فكرة + تقييم الهوك
+video-yt-package,aven-skills,العنوان والثمبنيل كوحدة واحدة + فحص قبل النشر
+video-yt-edit,aven-skills,قائمة قص من الترانسكريبت (هواء ميت + حشو…
+video-yt-shorts,aven-skills,الشورتس المخبية جوه فيديو طويل
+video-yt-chapters,aven-skills,فصول الفيديو (توقيتات) متوافقة مع قواعد…
+video-yt-seo,aven-skills,وصف الفيديو والتاجز والكلمات اللي بتجيب…
+video-yt-channel-tools,aven-skills,أدوات القناة (ريتنشن · كومنتات · أوديت ·…
+video-yt-script-writer,aven-skills,سكريبت يوتيوب طويل — قالب تاني (تغليف → كولد…
+video-video-use,aven-skills,video-use — مونتاج بالمحادثة (قص، ألوان…
+ad-director,aven-skills,Direct short video ads and hooks
+ad-promo,aven-skills,Edit promo and launch videos
+audio-cleanup,aven-skills,Clean noise and polish voice audio
+audio-ducking,aven-skills,Duck music smoothly under speech
+beat-sync,aven-skills,Sync video cuts to music beats
+brand-guardian,aven-skills,Keep visual brand consistency
+camera-motion,aven-skills,Plan camera movement and zoom
+caption-styling,aven-skills,Style high-contrast captions
+captions,aven-skills,Add timed social video captions
+colour-grade,aven-skills,Color grade clips cleanly
+colourist,aven-skills,Match exposure and color mood
+dead-air-cleanup,aven-skills,Cut silence pauses and filler
+film-editor,aven-skills,Structure narrative film cuts
+general-edit,aven-skills,General video editing workflow
+highlight-reel,aven-skills,Build tight highlight reels
+j-l-cuts,aven-skills,Use smooth J-cuts and L-cuts
+long-to-shorts,aven-skills,Cut long videos into Reels
+motion-graphics,aven-skills,Design video motion graphics
+music-bed,aven-skills,Pick and mix background music
+music-montage,aven-skills,Edit fast music-driven montages
+pacing,aven-skills,Control video rhythm and pacing
+production-motion,aven-skills,Production-ready motion polish
+real-estate-editor,aven-skills,Edit real estate showcase videos
+reframing,aven-skills,Reframe 16:9 clips to 9:16
+retention-editor,aven-skills,Edit for high watch retention
+seamless-loop,aven-skills,Create seamless looping Reels
+shortform-strategist,aven-skills,Plan viral Reels and TikToks
+slideshow-voiceover,aven-skills,Turn photos into voiced tours
+sound-designer,aven-skills,Add SFX risers and transitions
+speed-ramps,aven-skills,Apply smooth speed ramps
+split-screen,aven-skills,Edit before/after split screens
+talking-head,aven-skills,Edit crisp talking-head videos
+text-led-video,aven-skills,Build kinetic text-led videos
+titles,aven-skills,Design titles and lower-thirds
+ugc-creator,aven-skills,Edit authentic UGC Reels
+walkthrough-tour,aven-skills,Edit property walkthrough tours
+ffmpeg-skill,aven-skills,Local FFmpeg editing workflow
+video-editing-skill,aven-skills,Python FFmpeg caption editor
+remotion-motion-graphics,aven-skills,Remotion motion graphics skill
+visual-video-director,aven-skills,Film direction and shot craft
+visual-image-director,aven-skills,Visual image direction skill
+realestate-video-montage,aven-skills,Real estate Reel & B-roll edit
+ffmpeg-whatsapp-subtitles,aven-skills,FFmpeg 9:16 & WhatsApp recipes
+remotion-property-video,aven-skills,Property cards & RTL overlays
+real-estate-montage-styles,aven-skills,Real Estate Montage & Motion Graphics Styles…
+marketing-marketing-plugins-5,aven-skills,٥ بلجنز تسويق بديل فريق كامل
 montage-ad-director,montage/01-ad-director,Direct short video ads and hooks
 montage-ad-promo,montage/02-ad-promo,Edit promo and launch videos
 montage-audio-cleanup,montage/03-audio-cleanup,Clean noise and polish voice audio
@@ -360,4 +360,190 @@ montage-video-editing-skill,montage/42-video-editing-skill,Python FFmpeg caption
 montage-visual-image-director,montage/43-visual-image-director,Visual image direction skill
 montage-visual-video-director,montage/44-visual-video-director,Film direction and shot craft
 montage-walkthrough-tour,montage/45-walkthrough-tour,Edit property walkthrough tours
-motion-claude-video-stack,motion/21-claude-video-stack,٧ مهارات مونتاج لـClaude من ريل thisisfoto_
+motion-claude-video-stack,aven-skills,٧ مهارات مونتاج لـClaude من ريل thisisfoto_
+arcads-ads,aven-skills,"Arcads Ads — understand the goal, research…"
+arcads-amazon-listing-system,aven-skills,Arcads Amazon Listing System
+arcads-animated-ad,aven-skills,"Arcads Animated Ad Skill (Vox-style, Arcads…"
+arcads-cinematic-ads,aven-skills,Cinematic Ads for E-com
+arcads-clone-hook,aven-skills,Arcads Clone Hook
+arcads-clone-static-ad,aven-skills,Static Ad Cloner
+arcads-collage-motion,aven-skills,Arcads Collage Motion
+arcads-fpv-drone-path,aven-skills,FPV World Tour — Drone Path Prompt
+arcads-image-to-motion,aven-skills,Image → Motion Graphic
+arcads-media-router,aven-skills,Arcads Media Router
+arcads-omniflash-restyle,aven-skills,Arcads Omni Flash Restyle
+arcads-pixar-ad,aven-skills,Arcads Pixar Ad
+arcads-song-ad,aven-skills,Song ad (AI music ads)
+arcads-spy-competitor-ads,aven-skills,Spy Competitor Ads — Find & Download
+arcads-static-to-motion,aven-skills,Static to Motion
+arcads-tsunami-soundstage,aven-skills,Tsunami Soundstage — Video Prompt
+arcads-viral-clone,aven-skills,Arcads Viral Clone (product swap)
+claude-skills-doctor-prompt-audit,aven-skills,/doctor prompt-audit — مراجعة تعليماتك…
+content-ai-ugc-video-method,aven-skills,طريقة فيديو AI بالكامل — الـUGC اللي بيتصورش…
+content-storytelling-reel-format,aven-skills,فورمات الستوري تيلينج للريلز — «مستحيل →…
+context-animation-repos-14,aven-skills,١٤ ريبو أنيميشن للفيديو والويب
+context-caveman,aven-skills,Caveman — ردود أقصر ومخرجات أدوات أصغر
+context-claude-code-router,aven-skills,Claude Code Router — توجيه الطلبات لموديلات…
+context-compact-and-clear,aven-skills,/compact و auto-compact و /clear — إدارة…
+context-docling,aven-skills,تحويل مستندات معقدة لصيغة تفهمها الموديلات
+context-effort-levels,aven-skills,/effort — مستويات الجهد (تفكير أقل = توكنز…
+context-github-skill-bundles,aven-skills,اصطياد باكدجات مهارات على GitHub وتسطيبها…
+context-graphify,aven-skills,خريطة معرفية للمشروع توفر توكنز كل سيشن
+context-headroom,aven-skills,Headroom — ضغط مخرجات الأدوات قبل ما توصل…
+context-markitdown,aven-skills,تحويل PDF وملفات Office لـMarkdown برخص
+context-omniroute,aven-skills,OmniRoute — استكمال الشغل على موديل تاني لما…
+context-opusplan,aven-skills,opusplan — موديل قوي للتخطيط ورخيص للتنفيذ…
+context-output-styles-concise,aven-skills,Output Styles — خلي الرد مختصر من غير ما…
+context-ponytail-note,aven-skills,Ponytail — أقل كود وأقل كلام (موجود عندنا)
+context-repomix,aven-skills,يجمّع الريبو كله في ملف واحد للموديل
+context-rtk,aven-skills,RTK — بروكسي بيقلل توكنز الأوامر 60-90%
+context-six-token-habits,aven-skills,6 عادات بتوفّر توكنز في Claude (من ريل…
+context-subagents-model-routing,aven-skills,Subagents بموديل أرخص — توجيه الشغل الصغير…
+marketing-ad-copy-generator,aven-skills,Ad Copy Generator
+marketing-affiliate-program-planner,aven-skills,Affiliate Program Planner
+marketing-backlink-optimizer,aven-skills,Backlink Optimizer
+marketing-blog-writer,aven-skills,Blog Writer
+marketing-brand-voice-guide,aven-skills,Brand Voice Guide
+marketing-campaign-planner,aven-skills,Campaign Planner
+marketing-campaign-roi-calculator,aven-skills,Campaign ROI Calculator
+marketing-case-study-writer,aven-skills,Case Study Writer
+marketing-caveman,aven-skills,"Terse ""caveman"" replies: strip filler..."
+marketing-commit-message,aven-skills,Commit Message Generator
+marketing-community-growth-planner,aven-skills,Community Growth Planner
+marketing-competitor-messaging-analysis,aven-skills,Competitor Messaging Analysis
+marketing-content-calendar-planner,aven-skills,Content Calendar Planner
+marketing-content-optimizer,aven-skills,Content Optimizer
+marketing-conversion-rate-auditor,aven-skills,Conversion Rate Auditor
+marketing-creator-discovery,aven-skills,Creator Discovery
+marketing-creator-search,aven-skills,Creator Search
+marketing-creator-vetting,aven-skills,Creator Vetting
+marketing-crm-segmentation-planner,aven-skills,CRM Segmentation Planner
+marketing-customer-persona-builder,aven-skills,Customer Persona Builder
+marketing-email-campaign-writer,aven-skills,Email Campaign Writer
+marketing-event-promotion-planner,aven-skills,Event Promotion Planner
+marketing-feature-announcement-writer,aven-skills,Feature Announcement Writer
+marketing-generative-engine-optimisation-geo,aven-skills,Generative Engine Optimisation (GEO)
+marketing-influencer-brief,aven-skills,Influencer Campaign Brief Generator
+marketing-internal-link-optimizer,aven-skills,Internal Link Optimizer
+marketing-keyword-cluster-builder,aven-skills,Keyword Cluster Builder
+marketing-landing-page-copywriter,aven-skills,Landing Page Copywriter
+marketing-lead-magnet-creator,aven-skills,Lead Magnet Creator
+marketing-local-seo-optimizer,aven-skills,Local SEO Optimizer
+marketing-market-research-synthesizer,aven-skills,Market Research Synthesizer
+marketing-marketing-funnel-mapper,aven-skills,Marketing Funnel Mapper
+marketing-marketing-kpi-dashboard-planner,aven-skills,Marketing KPI Dashboard Planner
+marketing-newsletter-strategy-builder,aven-skills,Newsletter Strategy Builder
+marketing-offer-positioning,aven-skills,Offer Positioning
+marketing-palmier-pro-shorts,aven-skills,Palmier Pro Shorts Editor — 9:16 Vertical
+marketing-partnership-outreach-writer,aven-skills,Partnership Outreach Writer
+marketing-press-release-writer,aven-skills,Press Release Writer
+marketing-pricing-page-copywriter,aven-skills,Pricing Page Copywriter
+marketing-product-launch-marketer,aven-skills,Product Launch Marketer
+marketing-referral-program-designer,aven-skills,Referral Program Designer
+marketing-retention-marketing-planner,aven-skills,Retention Marketing Planner
+marketing-review-generation-strategy,aven-skills,Review Generation Strategy
+marketing-saas-demo-script-writer,aven-skills,SaaS Demo Script Writer
+marketing-sales-enablement-asset-writer,aven-skills,Sales Enablement Asset Writer
+marketing-seo-content-brief,aven-skills,SEO Content Brief
+marketing-seo-geo,aven-skills,SEO/GEO Optimization Skill
+marketing-social-campaign-planner,aven-skills,Social Campaign Planner
+marketing-survey-question-designer,aven-skills,Survey Question Designer
+marketing-testimonial-harvester,aven-skills,Testimonial Harvester
+marketing-ugc-brief-generator,aven-skills,UGC Brief Generator
+marketing-upsell-cross-sell-writer,aven-skills,Upsell Cross-Sell Writer
+marketing-user-experience,aven-skills,Apply UX thinking to product decisions...
+marketing-webinar-funnel-planner,aven-skills,Webinar Funnel Planner
+marketing-win-loss-analysis,aven-skills,Win Loss Analysis
+realestate-agent-reputation-benchmark,aven-skills,Compare your local reputation
+realestate-cma-generator,aven-skills,Build a seller pricing analysis
+realestate-cold-call-coach,aven-skills,Rehearse a seller call
+realestate-community-group-builder,aven-skills,Build a useful neighborhood group
+realestate-compliance-audit,aven-skills,Find missing paperwork early
+realestate-cutagent-real-estate-reel,aven-skills,Cut a feature-led listing film
+realestate-dealmachine,aven-skills,Check a property list before outreach
+realestate-fair-housing-overlay,aven-skills,Review who the ad appears to target
+realestate-investment-property-underwriter,aven-skills,Check a rental property’s costs
+realestate-lead-follow-up,aven-skills,Reply to a new property inquiry
+realestate-lead-magnet-builder,aven-skills,Create a seller preparation guide
+realestate-listing-description,aven-skills,Write accurate listing remarks
+realestate-listing-photo-grader,aven-skills,Correct inconsistent listing photos
+realestate-listing-presentation-builder,aven-skills,Prepare for a seller meeting
+realestate-listing-to-reel,aven-skills,Turn listing photos into a vertical reel
+realestate-market-report-generator,aven-skills,Send a useful monthly market update
+realestate-neighborhood-guide,aven-skills,Choose a neighborhood guide topic
+realestate-open-house-plan,aven-skills,Plan an open house
+realestate-production,aven-skills,Review photos and staging before release
+realestate-property-comparables-matrix,aven-skills,Check comparable properties
+realestate-property-listing-from-documents,aven-skills,Build a verified property fact sheet
+realestate-property-marketing-plan,aven-skills,Launch a new listing
+realestate-property-viewing-followup,aven-skills,Follow up after a viewing
+realestate-prospecting-research,aven-skills,Find properties worth researching
+realestate-real-estate-deal-negotiation-strategist,aven-skills,Prepare a counteroffer conversation
+realestate-real-estate-marketing,aven-skills,Adapt the listing for social media
+realestate-real-estate-post-sale-referral-engine,aven-skills,Ask for a referral at the right time
+realestate-real-estate-property-matching-engine,aven-skills,Shortlist the right homes
+realestate-real-estate-seo,aven-skills,Find the gaps in your local SEO
+realestate-real-estate-slideshow-maker,aven-skills,Make a room-by-room slideshow
+realestate-realestate-commercial,aven-skills,Prepare a commercial property review
+realestate-realestate-compare,aven-skills,Compare two finalists
+realestate-realestate-flip,aven-skills,Challenge a renovation estimate
+realestate-realestate-report-pdf,aven-skills,Package an investor briefing
+realestate-realestate-screen,aven-skills,Screen properties against a buyer brief
+realestate-realtor-real-estate,aven-skills,Show sellers their competition
+realestate-realtor-website-builder,aven-skills,Turn website visits into calls
+realestate-redfin-real-estate,aven-skills,Check how fast homes actually sell
+realestate-relocation-welcome-package,aven-skills,Help a relocating buyer settle in
+realestate-scope-of-work-generator,aven-skills,Explain what your fee covers
+realestate-skill-06,aven-skills,Set up buyer and seller pipelines
+realestate-skill-10,aven-skills,Give new clients a clear first week
+realestate-skill-25,aven-skills,Review a listing with no offers
+realestate-skill-41,aven-skills,Check each step before closing
+realestate-skill-44,aven-skills,Make key handover useful
+realestate-sphere-activation,aven-skills,Reconnect with past clients
+realestate-transaction-timeline-manager,aven-skills,Keep a transaction on schedule
+realestate-unsexy-01,aven-skills,Answers property questions on WhatsApp…
+realestate-unsexy-02,aven-skills,Turns raw property footage into reels with…
+realestate-unsexy-03,aven-skills,"Max, your AI team manager, coordinates 59…"
+realestate-unsexy-04,aven-skills,"Researches your target market, finds…"
+realestate-unsexy-05,aven-skills,Turns local market insights and buyer…
+realestate-unsexy-06,aven-skills,"Creates and tests property ad angles, writes…"
+realestate-unsexy-07,aven-skills,Builds property pages with verified details…
+realestate-unsexy-08,aven-skills,"Creates useful area guides, improves service…"
+realestate-unsexy-09,aven-skills,Turns inquiry notes into call briefs…
+realestate-unsexy-10,aven-skills,"Reconnects with past buyers, sellers and…"
+realestate-vidmoat,aven-skills,Plan a property walkthrough
+realestate-wassenger-real-estate,aven-skills,Handle WhatsApp viewing requests
+realestate-zillow-real-estate,aven-skills,Answer a homeowner’s rent question
+references-aymanzahran-guides,aven-skills,١٤ دليل عربي مجاني لأدوات Claude
+references-ihsanalapsi-store,aven-skills,متجر أدلة عربية — حمّلنا المجاني
+research-agent-reach,aven-skills,Agent-Reach — إنترنت للـAgent: يوتيوب ·…
+style-tech-dashboard-reel,aven-skills,ستايل ريل داشبورد تقني بثلاث مناطق
+trading-trader-alerts,aven-skills,trader-alerts
+trading-trader-analyst,aven-skills,trader-analyst
+trading-trader-broker,aven-skills,trader-broker
+trading-trader-budget,aven-skills,trader-budget
+trading-trader-entry,aven-skills,trader-entry
+trading-trader-exit,aven-skills,trader-exit
+trading-trader-news,aven-skills,trader-news
+trading-trader-pelosi,aven-skills,trader-pelosi
+trading-trader-risk,aven-skills,trader-risk
+trading-trader-scanner,aven-skills,trader-scanner
+trading-trader-timemachine,aven-skills,trader-timemachine
+video-before-after-reel,aven-skills,Before After
+video-clip-miner,aven-skills,Clip Miner
+video-dual-subs,aven-skills,Dual Subs
+video-finishing-pro,aven-skills,Finishing Pro
+video-hook-lab,aven-skills,Hook Lab
+video-kinetic-launch,aven-skills,Kinetic Launch
+video-localise-dub,aven-skills,Localise and Dub
+video-logo-sting,aven-skills,Logo Sting
+video-platform-pack,aven-skills,Platform Pack
+video-product-spotlight,aven-skills,Product Spotlight
+video-quote-card-reel,aven-skills,Quote Card Reel
+video-real-estate-tour,aven-skills,Real Estate Tour
+video-retention-reel,aven-skills,Retention Reel
+video-testimonial-card,aven-skills,Testimonial Card
+video-ugc-ad-kit,aven-skills,UGC Ad Kit
+video-ugc-ad-matrix,aven-skills,UGC Ad Matrix
+video-video-director,aven-skills,Video Director
+video-video-studio-core,aven-skills,Video Studio Core (v2)
