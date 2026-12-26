@@ -1,8 +1,3 @@
----
-name: antigravity-copywriting
-description: 'Copywriting'
----
-
 # Copywriting
 
 **الحالة:** ✅ · **الفئة:** Marketing · **المصدر:** coreyhaines31/marketingskills · **الرخصة:** MIT · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

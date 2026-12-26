@@ -1,6 +1,6 @@
 ---
-name: montage-music-bed
-description: 'Pick and mix background music'
+name: music-bed
+description: Pick and mix background music
 ---
 
 # Music bed and sound effects

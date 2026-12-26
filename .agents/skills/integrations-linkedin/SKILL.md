@@ -1,5 +1,5 @@
 ---
-name: integrations-linkedin
+name: integration-linkedin
 description: 'محتوى لينكد إن — يدوي'
 ---
 

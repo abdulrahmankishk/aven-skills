@@ -1,6 +1,10 @@
 ---
-name: marketing-obviously-awesome-positioning
-description: 'استخدمها عشان تحدد Aven بتخدم مين وإيه اللي العميل'
+name: 24-obviously-awesome-positioning
+description: استخدمها عشان تحدد Aven بتخدم مين وإيه اللي...
+license: MIT
+metadata:
+  version: '1.0.0'
+  upstream: https://github.com/wondelai/skills/tree/main/obviously-awesome
 ---
 
 # تمركز Aven Properties
@@ -32,3 +36,6 @@ description: 'استخدمها عشان تحدد Aven بتخدم مين وإيه
 ## المصدر
 
 تطبيق مستقل لشغل Aven Properties مستوحى من [مهارة Wondel](https://skills.wondel.ai/skills/obviously-awesome/). المصدر الأصلي منشور برخصة MIT، مرفقة في الحزمة.
+
+<!-- الوصف الكامل (الأصلي) -->
+استخدمها عشان تحدد Aven بتخدم مين وإيه اللي العميل ياخده منها ومش لاقيه بسهولة في البدائل.

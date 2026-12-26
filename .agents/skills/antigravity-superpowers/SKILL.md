@@ -1,8 +1,3 @@
----
-name: antigravity-superpowers
-description: 'Superpowers'
----
-
 # Superpowers
 
 **الحالة:** ✅ · **الفئة:** Vibe Coding · **المصدر:** obra/superpowers · **الرخصة:** MIT · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

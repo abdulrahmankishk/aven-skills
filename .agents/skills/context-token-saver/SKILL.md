@@ -1,8 +1,3 @@
----
-name: context-token-saver
-description: 'Token Saver'
----
-
 # Token Saver
 
 **الحالة:** ✅ جاهزة للرفع · **المصدر:** YunhaoDou/token-saver · **الرخصة:** MIT · **تاريخ:** ٢٥ ديسمبر ٢٠٢٦

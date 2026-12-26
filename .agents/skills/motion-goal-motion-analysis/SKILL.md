@@ -1,6 +1,7 @@
 ---
-name: motion-goal-motion-analysis
-description: 'Turn a football goal clip into a broadcast-style'
+**الحالة:** ✅ متثبتة ومختبرة · **المسار:** `motion/09-goal-motion-analysis` · **بيتطلب:** opencv-contrib 4.10 + ffmpeg
+name: "goal-motion-analysis-video"
+description: Turn a football goal clip into a...
 ---
 
 # تحليل هدف بالموشن (بدون إيقاف الفيديو)
@@ -114,3 +115,6 @@ json.dump(out,open(sys.argv[4],'w'))
 - `scripts/render.py` — دوال الرسم (الدواير، التاغات، الخطوط المتقطعة، البانرات، الشريط السفلي، env/ease) ودالة `render()` اللي ترسم المقطع وتضيف الصوت.
 - `scripts/segments_example.py` — مثال كامل من هدف فينيسيوس ضد ريال سوسيداد: مقاطع اللقطة الحية والإعادات والاحتفال. انسخه وغيّر الأوقات والأسماء والنصوص حسب الهدف الجديد.
 انسخ السكربتات لمجلد العمل جنب `input.mp4` وشغلها من هناك.
+
+<!-- الوصف الكامل (الأصلي) -->
+Turn a football goal clip into a broadcast-style tactical video with live motion graphics that track players (rings, distance lines, space boxes, phase banners) without freezing. Use for تحليل هدف بالموشن / موشن تكتيكي.

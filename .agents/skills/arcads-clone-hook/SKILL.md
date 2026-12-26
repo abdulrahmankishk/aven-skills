@@ -1,6 +1,6 @@
 ---
 name: clone-hook
-description: 'Identify a video ad''s hook and clone it for the user''s brand: one frame to approve, then one 720p take, with text and captions added at the edit. Invoke with /arcads:clone-hook or via another skill.'
+description: Identify a video ad''s hook and clone it for...
 ---
 
 # Arcads Clone Hook
@@ -406,3 +406,6 @@ Checklist:
 | `arcads_layer_videos` | Step 5f — layer the real logo or app screen over its beat |
 | `curl -o` (save only) + file links | Deliver the final videos |
 | `AskUserQuestion` | Steps 1, 3, 4, 5 — clarify source, decide to clone, collect brand info, approve the frames, revise or finish |
+
+<!-- الوصف الكامل (الأصلي) -->
+Identify a video ad''s hook and clone it for the user''s brand: one frame to approve, then one 720p take, with text and captions added at the edit. Invoke with /arcads:clone-hook or via another skill.

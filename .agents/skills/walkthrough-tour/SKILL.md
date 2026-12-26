@@ -1,6 +1,6 @@
 ---
-name: montage-walkthrough-tour
-description: 'Edit property walkthrough tours'
+name: walkthrough-tour
+description: Edit property walkthrough tours
 ---
 
 # Walkthrough and tour

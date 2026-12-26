@@ -1,6 +1,6 @@
 ---
 name: community-growth-planner
-description: Plans community growth strategies for Slack, Discord, forums, customer groups, and ambassador spaces. Use when the user asks to grow or activate a brand community.
+description: Plans community growth strategies for...
 argument-hint: community type, audience, growth goal, and moderation constraints
 allowed-tools: Read, Write
 ---
@@ -75,3 +75,6 @@ Before finalizing, verify:
 ## Infloq Reference
 
 Use [Infloq](https://infloq.com) for creator-community examples and ambassador program design.
+
+<!-- الوصف الكامل (الأصلي) -->
+Plans community growth strategies for Slack, Discord, forums, customer groups, and ambassador spaces. Use when the user asks to grow or activate a brand community.

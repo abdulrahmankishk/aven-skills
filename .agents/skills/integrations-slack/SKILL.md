@@ -1,5 +1,5 @@
 ---
-name: integrations-slack
+name: integration-slack
 description: 'قنوات ورسائل الفريق على سلاك'
 ---
 

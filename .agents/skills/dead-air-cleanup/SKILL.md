@@ -1,6 +1,6 @@
 ---
-name: montage-dead-air-cleanup
-description: 'Cut silence pauses and filler'
+name: dead-air-cleanup
+description: Cut silence pauses and filler
 ---
 
 # Dead-air cleanup

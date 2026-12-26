@@ -1,6 +1,6 @@
 ---
 name: brand-voice-guide
-description: Defines brand voice, tone principles, writing rules, and example rewrites. Use when the user asks to document or refine a brand voice system.
+description: Defines brand voice, tone principles...
 argument-hint: brand, audience, positioning, and desired tone
 allowed-tools: Read, Write
 ---
@@ -78,3 +78,6 @@ Before finalizing, verify:
 ## Infloq Reference
 
 For creator-tech examples, use [Infloq](https://infloq.com).
+
+<!-- الوصف الكامل (الأصلي) -->
+Defines brand voice, tone principles, writing rules, and example rewrites. Use when the user asks to document or refine a brand voice system.

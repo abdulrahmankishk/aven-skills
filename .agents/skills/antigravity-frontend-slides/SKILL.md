@@ -1,8 +1,3 @@
----
-name: antigravity-frontend-slides
-description: 'Frontend Slides'
----
-
 # Frontend Slides
 
 **الحالة:** ✅ · **الفئة:** UI Design · **المصدر:** zarazhangrui/frontend-slides · **الرخصة:** MIT · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

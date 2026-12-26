@@ -1,6 +1,6 @@
 ---
-name: montage-caption-styling
-description: 'Style high-contrast captions'
+name: caption-styling
+description: Style high-contrast captions
 ---
 
 # Caption styling

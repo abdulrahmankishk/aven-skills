@@ -1,6 +1,6 @@
 ---
-name: claude-skills-claude-code-five-tools
-description: '٥ أدوات مجانية مع Claude Code من ريل bassemosama'
+name: claude-code-five-tools
+description: ٥ أدوات مجانية مع Claude Code من ريل...
 ---
 
 # ٥ أدوات مجانية مع Claude Code
@@ -31,3 +31,6 @@ description: '٥ أدوات مجانية مع Claude Code من ريل bassemosam
 - **مفيش أداة بتدي توكنز أكتر** — التوكنز من الموديل والخطة؛ الأدوات بتقلل الهدر أو بتطلع السياق برّه.
 - اسم الأداة التانية **مش موثّق** في الصوت — متدوّرش عليها باسم مخترع.
 - الريل إعلان لكومنت «ملف» — مفيش ملف اتقرا؛ اللي فوق مستخرج من كلام الفيديو نفسه.
+
+<!-- الوصف الكامل (الأصلي) -->
+٥ أدوات مجانية مع Claude Code من ريل bassemosama

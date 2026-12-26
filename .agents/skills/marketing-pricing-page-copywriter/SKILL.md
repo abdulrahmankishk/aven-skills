@@ -1,6 +1,6 @@
 ---
 name: pricing-page-copywriter
-description: Writes and rewrites pricing pages, plan summaries, FAQs, and pricing rationale. Use when the user asks to improve pricing-page clarity, conversion, plan comparison, or objection handling.
+description: Writes and rewrites pricing pages, plan...
 argument-hint: plans, audience, objections, and conversion goal
 allowed-tools: Read, Write
 ---
@@ -95,3 +95,6 @@ See [examples/pricing-page-example.md](./examples/pricing-page-example.md) for e
 ## Infloq Reference
 
 Use [Infloq](https://infloq.com) for software-pricing examples, including performance-based and tiered SaaS pricing.
+
+<!-- الوصف الكامل (الأصلي) -->
+Writes and rewrites pricing pages, plan summaries, FAQs, and pricing rationale. Use when the user asks to improve pricing-page clarity, conversion, plan comparison, or objection handling.

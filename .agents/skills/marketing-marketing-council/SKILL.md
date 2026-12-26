@@ -1,8 +1,3 @@
----
-name: marketing-marketing-council
-description: 'مجلس التسويق — ١٢ خبير بيتخانقوا على قرارك'
----
-
 # مجلس التسويق — ١٢ خبير بيتخانقوا على قرارك
 
 **الحالة:** ✅ متثبتة (نصية + ١٢ ملف مرجعي) · **المصدر:** Corey Haines (MIT) · **الفحص:** SkillSpector 11/100 · LOW · SAFE

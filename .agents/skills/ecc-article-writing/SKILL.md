@@ -1,6 +1,7 @@
 ---
-name: ecc-article-writing
-description: 'Write articles, guides, blog posts, tutorials'
+name: article-writing
+description: Write articles, guides, blog posts...
+license: MIT
 ---
 
 **الحالة:** ✅ جاهزة · **المصدر:** affaan-m/ECC (MIT) · **تاريخ السحب:** ٢٥ ديسمبر ٢٠٢٦
@@ -78,3 +79,6 @@ Before delivering:
 - the voice matches the supplied examples or the agreed `VOICE PROFILE`
 - every section adds something new
 - formatting matches the intended medium
+
+<!-- الوصف الكامل (الأصلي) -->
+Write articles, guides, blog posts, tutorials, newsletter issues, and other long-form content in a distinctive voice derived from supplied examples or brand guidance. Use when the user wants polished written content longer than a paragraph, especially when voice consistency, structure, and credibility matter.

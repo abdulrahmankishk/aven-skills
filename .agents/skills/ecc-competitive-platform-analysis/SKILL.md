@@ -1,6 +1,7 @@
 ---
-name: ecc-competitive-platform-analysis
-description: '>-'
+name: competitive-platform-analysis
+description: Use when scoping a competitive landscape...
+license: MIT
 ---
 
 **الحالة:** ✅ جاهزة · **المصدر:** affaan-m/ECC (MIT) · **تاريخ السحب:** ٢٥ ديسمبر ٢٠٢٦
@@ -209,3 +210,6 @@ un-hireable" cautionary case to learn from.
 
 - `brand-discovery` — use first to establish the positioning brief and strategic tension that scopes the competitor set.
 - `benchmark-methodology` — the next step; takes the tiered set and scores each competitor across nine dimensions.
+
+<!-- الوصف الكامل (الأصلي) -->
+Use when scoping a competitive landscape — identifying, categorising, and score-filtering a competitor set before any benchmarking begins. Decides who counts as a competitor, which tier they belong to, and which sources to mine. First step in the three-skill competitive pipeline; precedes benchmark-methodology.

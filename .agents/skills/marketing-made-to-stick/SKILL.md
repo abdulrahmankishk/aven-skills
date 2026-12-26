@@ -1,6 +1,10 @@
 ---
-name: marketing-made-to-stick
-description: 'استخدمها لمراجعة بيان، هوك لريل أو افتتاحية مكالمة من'
+name: 27-made-to-stick
+description: استخدمها لمراجعة بيان، هوك لريل أو افتتاحية...
+license: MIT
+metadata:
+  version: '1.0.0'
+  upstream: https://github.com/wondelai/skills/tree/main/made-to-stick
 ---
 
 # بيان عقار سهل يتفهم ويتحفظ
@@ -35,3 +39,6 @@ description: 'استخدمها لمراجعة بيان، هوك لريل أو ا
 ## المصدر
 
 تطبيق مستقل لشغل Aven Properties مستوحى من [مهارة Wondel](https://skills.wondel.ai/skills/made-to-stick/). المصدر الأصلي منشور برخصة MIT، مرفقة في الحزمة.
+
+<!-- الوصف الكامل (الأصلي) -->
+استخدمها لمراجعة بيان، هوك لريل أو افتتاحية مكالمة من غير مبالغة.

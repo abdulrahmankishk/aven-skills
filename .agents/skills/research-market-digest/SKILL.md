@@ -1,8 +1,3 @@
----
-name: research-market-digest
-description: 'نشرة أخبار السوق (RSS) — نشرة أسبوعية مجانية للعملاء'
----
-
 # نشرة أخبار السوق (RSS)
 
 **الحالة:** ✅ متثبتة ومختبرة · **المسار:** `research/03-market-digest` · **بيتطلب:** python3 · feedparser

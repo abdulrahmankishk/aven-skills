@@ -1,8 +1,3 @@
----
-name: antigravity-shadcn-ui
-description: 'shadcn/ui'
----
-
 # shadcn/ui
 
 **الحالة:** 📄 · **الفئة:** UI Design · **المصدر:** shadcn-ui/ui · **الرخصة:** MIT · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

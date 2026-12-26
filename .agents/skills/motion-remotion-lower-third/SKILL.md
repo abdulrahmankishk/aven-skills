@@ -1,8 +1,3 @@
----
-name: motion-remotion-lower-third
-description: 'لوور ثيرد بالكود (Remotion) — لما تحتاج اسم'
----
-
 # لوور ثيرد بالكود (Remotion)
 
 **الحالة:** ⚙️ متثبتة في بيئة الإنتاج (مش هنا) · **المسار:** `motion/01-remotion-lower-third` · **بيتطلب:** Node 22 · Remotion 4.0.549

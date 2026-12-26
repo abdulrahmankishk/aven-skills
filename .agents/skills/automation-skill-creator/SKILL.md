@@ -1,8 +1,3 @@
----
-name: automation-skill-creator
-description: 'Skill Creator — منهجية بناء وتقييم السكيلز (مش متثبت)'
----
-
 # Skill Creator — منهجية بناء وتقييم السكيلز (مش متثبت)
 
 **الحالة:** 📄 موثقة — **مش متثبتة بقرار** · **المصدر:** Skill Creator pack · **الفحص:** SkillSpector **٨٤/١٠٠ · CRITICAL · DO_NOT_INSTALL**

@@ -1,5 +1,5 @@
 ---
-name: integrations-github
+name: integration-github
 description: 'الريبوهات والمهارات على جيت هاب'
 ---
 

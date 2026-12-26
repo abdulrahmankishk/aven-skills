@@ -1,5 +1,5 @@
 ---
-name: integrations-whatsapp
+name: integration-whatsapp
 description: 'رسايل واتساب للعملاء — محتاج إعداد'
 ---
 

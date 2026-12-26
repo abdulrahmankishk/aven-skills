@@ -1,6 +1,6 @@
 ---
-name: montage-ffmpeg-whatsapp-subtitles
-description: 'FFmpeg 9:16 & WhatsApp recipes'
+name: ffmpeg-whatsapp-subtitles
+description: FFmpeg 9:16 & WhatsApp recipes
 ---
 
 # FFmpeg Video Editing & WhatsApp Export Recipes

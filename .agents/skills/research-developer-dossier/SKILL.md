@@ -1,8 +1,3 @@
----
-name: research-developer-dossier
-description: 'ملف مطور عقاري — قبل ما تتعامل مع مطور أو تعرض مشروعه'
----
-
 # ملف مطور عقاري
 
 **الحالة:** 📄 موثقة · **المسار:** `research/04-developer-dossier` · **بيتطلب:** مصادر عامة

@@ -1,8 +1,3 @@
----
-name: antigravity-ffmpeg
-description: 'FFmpeg Skill'
----
-
 # FFmpeg Skill
 
 **الحالة:** ✅ · **الفئة:** Video Editing · **المصدر:** kajisho5/ffmpeg-skill · **الرخصة:** MIT · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

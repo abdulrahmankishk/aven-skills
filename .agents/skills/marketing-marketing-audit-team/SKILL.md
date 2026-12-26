@@ -1,8 +1,3 @@
----
-name: marketing-marketing-audit-team
-description: 'فريق تسويق كامل: تدقيق ١٢ مرحلة + خطة ٣٠ يوم (من دليل'
----
-
 # فريق تسويق كامل: تدقيق ١٢ مرحلة + خطة ٣٠ يوم (من دليل حمود السيف)
 
 **الحالة:** 📄 موثقة (منهج) · **المصدر:** `vendor/claude_marketing_agency_prompt.pdf` · **الأداة الأصلية بتطلب Meta Ads connector — مش عندنا؛ البديل تحت**

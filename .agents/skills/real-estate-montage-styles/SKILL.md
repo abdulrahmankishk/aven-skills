@@ -1,6 +1,6 @@
 ---
-name: montage-real-estate-montage-styles
-description: 'Instagram & GitHub real estate Reel editing styles'
+name: real-estate-montage-styles
+description: Instagram & GitHub real estate Reel editing...
 ---
 
 # Real Estate Montage & Motion Graphics Styles (Instagram + GitHub 2026)
@@ -72,3 +72,6 @@ Complete reference playbook of proven Instagram & GitHub editing styles for real
 - `browser-use/video-use` — audio-first conversational edit plan + confirm before render.
 - `vidmoat/skills` (`real-estate-editor`, `walkthrough-tour`, `speed-ramps`, `dead-air-cleanup`, `audio-ducking`, `colour-grade`, `captions`).
 - `haidrrrry/claude-remotion-skill` — Remotion kinetic typography & data cards.
+
+<!-- الوصف الكامل (الأصلي) -->
+Instagram & GitHub real estate Reel editing styles

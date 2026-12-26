@@ -1,5 +1,5 @@
 ---
-name: integrations-google-drive
+name: integration-google-drive
 description: 'ملفات العقارات والعروض على درايف'
 ---
 

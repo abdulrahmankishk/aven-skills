@@ -1,8 +1,3 @@
----
-name: claude-skills-skillspector-skill
-description: 'SkillSpector (مهارة الفحص)'
----
-
 # SkillSpector (مهارة الفحص)
 
 **الحالة:** ✅ جاهزة للرفع · **المصدر:** NVIDIA/skillspector · **الرخصة:** Apache-2.0 · **تاريخ:** ٢٥ ديسمبر ٢٠٢٦

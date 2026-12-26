@@ -1,13 +1,6 @@
 ---
 name: caveman
-description: >
-  Terse "caveman" replies: strip filler, articles, hedging; fragments and short
-  synonyms OK; technical terms and code blocks unchanged. Levels: lite (tight
-  sentences), full (classic caveman), ultra (max abbreviation), plus wenyan-lite,
-  wenyan-full, wenyan-ultra for classical Chinese compression. Switch with
-  /caveman lite|full|ultra (or wenyan-*). Pauses caveman for security warnings,
-  irreversible actions, risky multi-step order, or when user is confused; code,
-  commits, and PRs stay normal prose unless user asks otherwise.
+description: Terse "caveman" replies: strip filler...
 argument-hint: optional intensity (lite, full, ultra, wenyan-lite, wenyan-full, wenyan-ultra) or "stop caveman"
 allowed-tools: Read, Write
 ---
@@ -65,3 +58,6 @@ Example — destructive op:
 ## Boundaries
 
 Code/commits/PRs: write normal. "stop caveman" or "normal mode": revert. Level persist until changed or session end.
+
+<!-- الوصف الكامل (الأصلي) -->
+Terse "caveman" replies: strip filler, articles, hedging; fragments and short synonyms OK; technical terms and code blocks unchanged. Levels: lite (tight sentences), full (classic caveman), ultra (max abbreviation), plus wenyan-lite, wenyan-full, wenyan-ultra for classical Chinese compression. Switch with /caveman lite|full|ultra (or wenyan-*). Pauses caveman for security warnings, irreversible actions, risky multi-step order, or when user is confused; code, commits, and PRs stay normal prose unless user asks otherwise.

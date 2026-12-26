@@ -1,8 +1,3 @@
----
-name: antigravity-n8n-official
-description: 'n8n Official Skills'
----
-
 # n8n Official Skills
 
 **الحالة:** ✅ · **الفئة:** Automation & DevOps · **المصدر:** n8n-io/skills · **الرخصة:** Apache-2.0 · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

@@ -1,6 +1,10 @@
 ---
-name: marketing-contagious
-description: 'استخدمها لعمل فكرة ريل أو صورة واتساب تستاهل تتبعت، من'
+name: 26-contagious
+description: استخدمها لعمل فكرة ريل أو صورة واتساب تستاهل...
+license: MIT
+metadata:
+  version: '1.0.0'
+  upstream: https://github.com/wondelai/skills/tree/main/contagious
 ---
 
 # محتوى الناس تبعته لبعض
@@ -32,3 +36,6 @@ description: 'استخدمها لعمل فكرة ريل أو صورة واتسا
 ## المصدر
 
 تطبيق مستقل لشغل Aven Properties مستوحى من [مهارة Wondel](https://skills.wondel.ai/skills/contagious/). المصدر الأصلي منشور برخصة MIT، مرفقة في الحزمة.
+
+<!-- الوصف الكامل (الأصلي) -->
+استخدمها لعمل فكرة ريل أو صورة واتساب تستاهل تتبعت، من غير وعود بالانتشار.

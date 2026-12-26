@@ -1,8 +1,3 @@
----
-name: antigravity-ios-simulator
-description: 'iOS Simulator'
----
-
 # iOS Simulator
 
 **الحالة:** ✅ · **الفئة:** Vibe Coding · **المصدر:** conorluddy/ios-simulator-skill · **الرخصة:** MIT · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

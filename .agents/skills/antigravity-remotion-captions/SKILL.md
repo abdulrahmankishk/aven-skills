@@ -1,8 +1,3 @@
----
-name: antigravity-remotion-captions
-description: 'Remotion Captions'
----
-
 # Remotion Captions
 
 **الحالة:** 📄 · **الفئة:** Video Editing · **المصدر:** remotion-dev/skills · **الرخصة:** بلا رخصة · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

@@ -1,8 +1,3 @@
----
-name: motion-hyperframes-vs-alternatives
-description: 'HyperFrames والبدائل — مقارنة عملية — | | HyperFrames'
----
-
 # HyperFrames والبدائل — مقارنة عملية
 
 **الحالة:** 📄 مرجع · آخر تحقق: ١٣ ديسمبر ٢٠٢٦ (من صفحة المستودع والـREADME الرسمي)

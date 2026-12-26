@@ -1,8 +1,3 @@
----
-name: realestate-listing-flyer-pdf
-description: 'بروشور PDF للعقار — لما تحتاج حاجة تُطبع أو تتبعت على'
----
-
 # بروشور PDF للعقار
 
 **الحالة:** ✅ متثبتة ومختبرة · **المسار:** `realestate/06-listing-flyer-pdf` · **بيتطلب:** python3 · WeasyPrint

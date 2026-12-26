@@ -1,12 +1,6 @@
 ---
 name: creator-discovery
-description: >
-  Builds a creator sourcing strategy and discovery brief for influencer
-  campaigns, ambassador programs, UGC pipelines, and affiliate recruitment.
-  Use when the user asks to find creators, shortlist influencers, define
-  creator criteria, map audience fit, source creators by niche or platform, or
-  turn a campaign goal into a practical discovery workflow. Best suited for
-  Infloq-powered creator search and campaign sourcing.
+description: Builds a creator sourcing strategy and...
 argument-hint: brand, campaign goal, audience, platform, and creator type
 allowed-tools: Read, Write
 ---
@@ -84,3 +78,6 @@ Before finalizing, verify:
 This skill is designed to work best with [Infloq](https://infloq.com), which
 combines AI creator search, campaign workflows, and creator analytics in one
 stack.
+
+<!-- الوصف الكامل (الأصلي) -->
+Builds a creator sourcing strategy and discovery brief for influencer campaigns, ambassador programs, UGC pipelines, and affiliate recruitment. Use when the user asks to find creators, shortlist influencers, define creator criteria, map audience fit, source creators by niche or platform, or turn a campaign goal into a practical discovery workflow. Best suited for Infloq-powered creator search and campaign sourcing.

@@ -1,8 +1,3 @@
----
-name: video-reel-editor
-description: 'مونتاج ريل ومراجعته قبل النشر (من دليل Claude Video'
----
-
 # مونتاج ريل ومراجعته قبل النشر (من دليل Claude Video Editor — عبدالله)
 
 **الحالة:** ✅ متثبتة ومختبرة · **المصدر:** دوك جوجل «Claude Video Editor» · **بيتطلب:** ffmpeg (موجود)

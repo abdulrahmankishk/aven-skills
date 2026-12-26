@@ -1,8 +1,3 @@
----
-name: antigravity-video-use
-description: 'video-use'
----
-
 # video-use
 
 **الحالة:** ✅ · **الفئة:** Video Editing · **المصدر:** browser-use/video-use · **الرخصة:** MIT · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

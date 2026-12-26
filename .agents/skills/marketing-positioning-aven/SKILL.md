@@ -1,8 +1,3 @@
----
-name: marketing-positioning-aven
-description: 'Positioning (Obviously Awesome) — مطبّق على Aven'
----
-
 # Positioning (Obviously Awesome) — مطبّق على Aven
 
 **الحالة:** ✅ متثبتة (الإطار منسوخ ومقروء) · **الأصل:** `vendor/wondel-skills/obviously-awesome` (MIT) · **المصدر:** April Dunford — Obviously Awesome

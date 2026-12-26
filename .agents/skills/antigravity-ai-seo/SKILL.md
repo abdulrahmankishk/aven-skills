@@ -1,8 +1,3 @@
----
-name: antigravity-ai-seo
-description: 'AI SEO'
----
-
 # AI SEO
 
 **الحالة:** ✅ · **الفئة:** Marketing · **المصدر:** coreyhaines31/marketingskills · **الرخصة:** MIT · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

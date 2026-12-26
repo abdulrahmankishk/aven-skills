@@ -1,5 +1,5 @@
 ---
-name: integrations-gmail
+name: integration-gmail
 description: 'قراءة وكتابة إيميل من حساب Gmail'
 ---
 

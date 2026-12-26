@@ -1,8 +1,3 @@
----
-name: motion-price-ticker
-description: 'موشن أسعار/أرقام — لما تعرض تغيّر سعر أو إحصائية (سعر'
----
-
 # موشن أسعار/أرقام
 
 **الحالة:** 📄 موثقة (كود) · **المسار:** `motion/02-price-ticker` · **بيتطلب:** Remotion أو ffmpeg drawtext

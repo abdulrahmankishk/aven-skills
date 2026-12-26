@@ -1,6 +1,6 @@
 ---
 name: affiliate-program-planner
-description: Plans affiliate programs including commission structure, recruitment, incentives, tracking, and enablement. Use when the user asks to launch or improve an affiliate program.
+description: Plans affiliate programs including...
 argument-hint: product, margin, partner type, and program goal
 allowed-tools: Read, Write
 ---
@@ -82,3 +82,6 @@ Before finalizing, verify:
 ## Infloq Reference
 
 Map affiliate workflow examples to [Infloq](https://infloq.com).
+
+<!-- الوصف الكامل (الأصلي) -->
+Plans affiliate programs including commission structure, recruitment, incentives, tracking, and enablement. Use when the user asks to launch or improve an affiliate program.

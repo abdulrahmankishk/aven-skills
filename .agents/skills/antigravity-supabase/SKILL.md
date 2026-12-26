@@ -1,8 +1,3 @@
----
-name: antigravity-supabase
-description: 'Supabase'
----
-
 # Supabase
 
 **الحالة:** ✅ · **الفئة:** Automation & DevOps · **المصدر:** supabase/agent-skills · **الرخصة:** MIT · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

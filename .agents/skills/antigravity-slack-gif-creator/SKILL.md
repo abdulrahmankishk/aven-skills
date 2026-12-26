@@ -1,8 +1,3 @@
----
-name: antigravity-slack-gif-creator
-description: 'Slack GIF Creator'
----
-
 # Slack GIF Creator
 
 **الحالة:** 📄 · **الفئة:** Video Editing · **المصدر:** anthropics/skills · **الرخصة:** بلا رخصة · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

@@ -1,6 +1,6 @@
 ---
-name: montage-audio-ducking
-description: 'Duck music smoothly under speech'
+name: audio-ducking
+description: Duck music smoothly under speech
 ---
 
 # Audio ducking

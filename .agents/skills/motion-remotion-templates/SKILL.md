@@ -1,8 +1,3 @@
----
-name: motion-remotion-templates
-description: '٥٠ قالب Remotion مجاني (MIT) — مكسب سريع'
----
-
 # ٥٠ قالب Remotion مجاني (MIT) — مكسب سريع
 
 **الحالة:** ⚙️ محتاجة إعداد (npm install) · **المصدر:** https://github.com/RenderComp/free-remotion-templates (MIT) · **نسخة محلية:** `vendor/remotion-templates/`

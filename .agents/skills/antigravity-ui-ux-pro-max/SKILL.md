@@ -1,8 +1,3 @@
----
-name: antigravity-ui-ux-pro-max
-description: 'UI/UX Pro Max'
----
-
 # UI/UX Pro Max
 
 **الحالة:** ✅ · **الفئة:** UI Design · **المصدر:** nextlevelbuilder/ui-ux-pro-max-skill · **الرخصة:** MIT · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

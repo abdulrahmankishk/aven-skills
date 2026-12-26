@@ -1,6 +1,6 @@
 ---
-name: montage-colour-grade
-description: 'Color grade clips cleanly'
+name: colour-grade
+description: Color grade clips cleanly
 ---
 
 # Colour grade

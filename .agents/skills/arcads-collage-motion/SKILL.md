@@ -1,6 +1,6 @@
 ---
 name: collage-motion
-description: End-to-end Arcads-native pipeline for halftone paper-collage and stop-motion-graphic ads. Decodes a reference image into a field-editable JSON spec, generates on-brand stills with nano-banana-2, then animates them into assemble-from-empty motion with Seedance 2.0, all on the Arcads MCP connector. Trigger whenever the user pastes a reference to decode, replicate, or make "similar"; asks for a halftone, paper-cut, paper-collage, editorial-collage, or stop-motion-graphic look; wants a still or product turned into an animated ad, explainer, or motion graphic on Arcads; or says "analyze this", "break this down", "reverse-engineer this look", "animate this", "assemble it in", "make a collage ad", or "Seedance this". Use even when the user does not say "skill" or "Arcads" but the visual is clearly the halftone-collage look or the request is decode-then-animate on Arcads. Default image nano-banana-2, default video Seedance 2.0; never use arcads_add_text_overlay.
+description: End-to-end Arcads-native pipeline for...
 ---
 
 # Arcads Collage Motion
@@ -191,3 +191,6 @@ Lock the look once (color field, halftone and cut convention, label treatment), 
 ## Reference files
 
 - `references/collage-dimensions.md`: vocabulary and taxonomies for halftone, cut and edge, drop shadow, color field, paper grain, composition, label treatment, and named collage looks, plus one fully worked decode-and-spec example. Consult it when decoding a reference or calibrating a spec.
+
+<!-- الوصف الكامل (الأصلي) -->
+End-to-end Arcads-native pipeline for halftone paper-collage and stop-motion-graphic ads. Decodes a reference image into a field-editable JSON spec, generates on-brand stills with nano-banana-2, then animates them into assemble-from-empty motion with Seedance 2.0, all on the Arcads MCP connector. Trigger whenever the user pastes a reference to decode, replicate, or make "similar"; asks for a halftone, paper-cut, paper-collage, editorial-collage, or stop-motion-graphic look; wants a still or product turned into an animated ad, explainer, or motion graphic on Arcads; or says "analyze this", "break this down", "reverse-engineer this look", "animate this", "assemble it in", "make a collage ad", or "Seedance this". Use even when the user does not say "skill" or "Arcads" but the visual is clearly the halftone-collage look or the request is decode-then-animate on Arcads. Default image nano-banana-2, default video Seedance 2.0; never use arcads_add_text_overlay.

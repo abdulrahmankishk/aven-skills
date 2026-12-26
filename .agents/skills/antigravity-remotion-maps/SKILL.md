@@ -1,8 +1,3 @@
----
-name: antigravity-remotion-maps
-description: 'Remotion Maps'
----
-
 # Remotion Maps
 
 **الحالة:** 📄 · **الفئة:** Video Editing · **المصدر:** remotion-dev/skills · **الرخصة:** بلا رخصة · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

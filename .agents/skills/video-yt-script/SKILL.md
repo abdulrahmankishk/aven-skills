@@ -1,8 +1,3 @@
----
-name: video-yt-script
-description: 'سكريبت فيديو من فكرة + تقييم الهوك'
----
-
 # سكريبت فيديو من فكرة + تقييم الهوك
 
 **الحالة:** ✅ متثبتة (الأداة شغالة) · **المصدر:** youtube-agent-skill — Jake Schincariol · MIT · `hookscore.py` + `hooks.json` (٢١ صيغة هوك)

@@ -1,8 +1,3 @@
----
-name: antigravity-supply-chain-auditor
-description: 'Supply Chain Auditor'
----
-
 # Supply Chain Auditor
 
 **الحالة:** ✅ · **الفئة:** Security · **المصدر:** trailofbits/skills · **الرخصة:** CC-BY-SA-4.0 · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

@@ -1,6 +1,7 @@
 ---
-name: ecc-unified-memory
-description: 'Share durable, inspectable context and handoffs'
+name: unified-memory
+description: Share durable, inspectable context and...
+license: MIT
 ---
 
 **الحالة:** ✅ جاهزة · **المصدر:** affaan-m/ECC (MIT) · **تاريخ السحب:** ٢٥ ديسمبر ٢٠٢٦
@@ -197,3 +198,6 @@ It exposes only:
 
 The MCP surface deliberately has no review, promotion, overwrite, transcript
 import, or shell-execution tool.
+
+<!-- الوصف الكامل (الأصلي) -->
+Share durable, inspectable context and handoffs between Claude, Codex, Hermes, Cursor, OpenCode, and other agents through the local ECC Memory Vault. Use when an agent must save work state, transfer context, resume another agent's task, or search shared project knowledge.

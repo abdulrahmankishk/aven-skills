@@ -1,8 +1,3 @@
----
-name: sales-viewing-checklist
-description: 'تشيك ليست المعاينة — قبل وأثناء وبعد أي معاينة — عشان'
----
-
 # تشيك ليست المعاينة
 
 **الحالة:** ✅ متثبتة ومختبرة · **المسار:** `sales/04-viewing-checklist` · **بيتطلب:** WeasyPrint

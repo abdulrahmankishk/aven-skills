@@ -1,8 +1,3 @@
----
-name: antigravity-postgres-best-practices
-description: 'Postgres Best Practices'
----
-
 # Postgres Best Practices
 
 **الحالة:** ✅ · **الفئة:** Automation & DevOps · **المصدر:** supabase/agent-skills · **الرخصة:** MIT · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

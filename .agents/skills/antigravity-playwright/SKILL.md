@@ -1,8 +1,3 @@
----
-name: antigravity-playwright
-description: 'Playwright Skill'
----
-
 # Playwright Skill
 
 **الحالة:** ✅ · **الفئة:** Vibe Coding · **المصدر:** lackeyjb/playwright-skill · **الرخصة:** MIT · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

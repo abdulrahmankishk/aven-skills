@@ -1,8 +1,3 @@
----
-name: sales-negotiation-batna
-description: 'التفاوض — BATNA وZOPA بدون حرق السعر'
----
-
 # التفاوض — BATNA وZOPA بدون حرق السعر
 
 **الحالة:** ✅ جاهزة · **المصادر:** Fisher & Ury *Getting to Yes* (BATNA) · Chris Voss *Never Split the Difference* (التعاطف التكتيكي والتسمية).

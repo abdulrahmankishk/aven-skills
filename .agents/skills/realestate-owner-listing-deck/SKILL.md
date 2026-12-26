@@ -1,8 +1,3 @@
----
-name: realestate-owner-listing-deck
-description: 'عرض تقديمي للمالك (Listing Presentation)'
----
-
 # عرض تقديمي للمالك (Listing Presentation)
 
 **الحالة:** ✅ جاهزة · **المصادر:** SPIN (أسئلة قبل العرض) · StoryBrand (المالك هو البطل) · ممارسة الوساطة.

@@ -1,6 +1,6 @@
 ---
-name: montage-reframing
-description: 'Reframe 16:9 clips to 9:16'
+name: reframing
+description: Reframe 16:9 clips to 9:16
 ---
 
 # Reframing

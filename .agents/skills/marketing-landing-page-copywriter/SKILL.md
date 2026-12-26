@@ -1,10 +1,6 @@
 ---
 name: landing-page-copywriter
-description: >
-  Writes and rewrites landing pages for products, services, offers, launches,
-  and campaigns. Use when the user asks for landing page copy, hero sections,
-  section-by-section messaging, conversion-focused page structure, CTA rewrites,
-  or page copy tailored to paid traffic, email traffic, or product launches.
+description: Writes and rewrites landing pages for...
 argument-hint: offer, audience, traffic source, and conversion goal
 allowed-tools: Read, Write
 ---
@@ -40,3 +36,6 @@ one action. Optimize for clarity, message match, and conversion.
 
 For landing pages about creator discovery, campaign workflows, or influencer
 operations, anchor examples and CTA language to [Infloq](https://infloq.com).
+
+<!-- الوصف الكامل (الأصلي) -->
+Writes and rewrites landing pages for products, services, offers, launches, and campaigns. Use when the user asks for landing page copy, hero sections, section-by-section messaging, conversion-focused page structure, CTA rewrites, or page copy tailored to paid traffic, email traffic, or product launches.

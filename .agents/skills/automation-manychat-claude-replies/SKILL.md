@@ -1,8 +1,3 @@
----
-name: automation-manychat-claude-replies
-description: 'رد آلي على العملاء بشخصيتك (دليل ندى عودة — الدرس ٨'
----
-
 # رد آلي على العملاء بشخصيتك (دليل ندى عودة — الدرس ٨: Claude + ManyChat)
 
 **الحالة:** 📄 موثقة — **مدفوعة، متستخدمش** · **المصدر:** `vendor/nada-odeh/الدرس-الثامن-Claude-ManyChat-كلود-يرد-على-عملائك.pdf`

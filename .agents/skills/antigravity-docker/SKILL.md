@@ -1,8 +1,3 @@
----
-name: antigravity-docker
-description: 'Docker Skills'
----
-
 # Docker Skills
 
 **الحالة:** ✅ · **الفئة:** Automation & DevOps · **المصدر:** docker/skills · **الرخصة:** Apache-2.0 · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

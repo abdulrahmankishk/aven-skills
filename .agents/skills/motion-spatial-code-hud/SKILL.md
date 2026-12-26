@@ -1,8 +1,3 @@
----
-name: motion-spatial-code-hud
-description: 'ستايل SPATIAL CODE HUD (ستايل ٣ من ٣٠'
----
-
 # ستايل SPATIAL CODE HUD (ستايل ٣ من ٣٠ — @mahmoud.diido)
 
 **الحالة:** ✅ النواة متثبتة ومختبرة (الكلام المتفكك) · ⚙️ باقي الستايل محتاج Blender على جهازه · **المصدر:** دليل PDF (١١ صفحة) في `/downloads/file-cca3eb73.pdf`

@@ -1,5 +1,5 @@
 ---
-name: motion-claude-video-stack
+name: claude-video-stack
 description: '٧ مهارات مونتاج لـClaude من ريل thisisfoto_'
 ---
 

@@ -1,8 +1,3 @@
----
-name: antigravity-expo-skills
-description: 'Expo Skills'
----
-
 # Expo Skills
 
 **الحالة:** ✅ · **الفئة:** Vibe Coding · **المصدر:** expo/skills · **الرخصة:** MIT · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

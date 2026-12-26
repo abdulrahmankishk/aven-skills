@@ -1,6 +1,7 @@
 ---
-name: ecc-content-engine
-description: 'Create platform-native content systems for X'
+name: content-engine
+description: Create platform-native content systems for...
+license: MIT
 ---
 
 **الحالة:** ✅ جاهزة · **المصدر:** affaan-m/ECC (MIT) · **تاريخ السحب:** ٢٥ ديسمبر ٢٠٢٦
@@ -130,3 +131,6 @@ Before delivering:
 - `brand-voice` for source-derived voice profiles
 - `crosspost` for platform-specific distribution
 - `x-api` for sourcing recent posts and publishing approved X output
+
+<!-- الوصف الكامل (الأصلي) -->
+Create platform-native content systems for X, LinkedIn, TikTok, YouTube, newsletters, and repurposed multi-platform campaigns. Use when the user wants social posts, threads, scripts, content calendars, or one source asset adapted cleanly across platforms.

@@ -1,8 +1,3 @@
----
-name: antigravity-web-asset-generator
-description: 'Web Asset Generator'
----
-
 # Web Asset Generator
 
 **الحالة:** 📄 · **الفئة:** UI Design · **المصدر:** — · **الرخصة:** غير معروف · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

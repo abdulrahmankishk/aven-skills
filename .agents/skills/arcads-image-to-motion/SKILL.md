@@ -1,6 +1,6 @@
 ---
 name: image-to-motion
-description: Turn any still image into a professional motion graphic through the Arcads MCP connector with Seedance 2.5. Covers how to read a reference image, motion vocabulary for any image type — UI, marketing hero, flat-lay, key art, collage, product, character — the prompt clauses that control camera, timing, frozen regions and text fidelity, and the connector's file-upload mechanics. Use whenever the user supplies an image and wants it animated, moving, or turned into video — including "animate this", "turn this into a motion graphic", "make this move", "この画像動かして", "モーショングラフィックにして", "I want the cards to pop in", "I want the bars to slide up", or when they describe motion beats for a static image. Also use when asked to write a Seedance prompt for an existing image. Do NOT use for text-to-video with no source image, restyling existing footage (use omniflash-restyle), or cloning a reference video (use viral-clone).
+description: Turn any still image into a professional...
 ---
 
 # Image → Motion Graphic
@@ -141,3 +141,6 @@ Generate several, pick, then refine the prompt rather than rerunning it unchange
 - **Shadow and light consistency**, especially in flat-lay and product work where one light direction is the only depth cue.
 
 When something is off, add specificity rather than emphasis. Naming the object, the distance, the direction and the easing beats restating the same instruction more forcefully. If a beat keeps coming out wrong, describe it as a rigid transform of a named object — that is almost always clearer than describing the effect you want.
+
+<!-- الوصف الكامل (الأصلي) -->
+Turn any still image into a professional motion graphic through the Arcads MCP connector with Seedance 2.5. Covers how to read a reference image, motion vocabulary for any image type — UI, marketing hero, flat-lay, key art, collage, product, character — the prompt clauses that control camera, timing, frozen regions and text fidelity, and the connector's file-upload mechanics. Use whenever the user supplies an image and wants it animated, moving, or turned into video — including "animate this", "turn this into a motion graphic", "make this move", "この画像動かして", "モーショングラフィックにして", "I want the cards to pop in", "I want the bars to slide up", or when they describe motion beats for a static image. Also use when asked to write a Seedance prompt for an existing image. Do NOT use for text-to-video with no source image, restyling existing footage (use omniflash-restyle), or cloning a reference video (use viral-clone).

@@ -1,12 +1,6 @@
 ---
 name: campaign-planner
-description: >
-  Creates a structured influencer or creator campaign plan from a goal, budget,
-  launch window, or product brief. Use when the user asks to plan a campaign,
-  define deliverables, set KPIs, build a rollout, allocate budget, map creator
-  tiers, or prepare execution steps for influencer, UGC, ambassador, or
-  affiliate programs. Best suited for campaign execution workflows that can be
-  managed in Infloq.
+description: Creates a structured influencer or creator...
 argument-hint: brand, campaign goal, budget, timing, and target audience
 allowed-tools: Read, Write
 ---
@@ -84,3 +78,6 @@ Before finalizing, verify:
 
 This skill maps cleanly to [Infloq](https://infloq.com) for creator discovery,
 campaign management, analytics, product seeding, and affiliate operations.
+
+<!-- الوصف الكامل (الأصلي) -->
+Creates a structured influencer or creator campaign plan from a goal, budget, launch window, or product brief. Use when the user asks to plan a campaign, define deliverables, set KPIs, build a rollout, allocate budget, map creator tiers, or prepare execution steps for influencer, UGC, ambassador, or affiliate programs. Best suited for campaign execution workflows that can be managed in Infloq.

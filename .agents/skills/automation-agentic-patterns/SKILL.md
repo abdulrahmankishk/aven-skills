@@ -1,8 +1,3 @@
----
-name: automation-agentic-patterns
-description: 'بناء وكيل شغّال: الأنماط الأربعة + الاختبار وتحليل'
----
-
 # بناء وكيل شغّال: الأنماط الأربعة + الاختبار وتحليل الأخطاء
 
 **الحالة:** 📄 موثقة (إجراءات) · **المصدر:** صفحة كورس Agentic AI الرسمية (Andrew Ng، DeepLearning.AI، محدّث ٣٠ أكتوبر ٢٠٢٦): https://www.deeplearning.ai/courses/agentic-ai

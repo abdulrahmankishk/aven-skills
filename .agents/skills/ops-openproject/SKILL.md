@@ -1,8 +1,3 @@
----
-name: ops-openproject
-description: 'OpenProject — إدارة مشاريع (أداة موثقة، مش متثبتة)'
----
-
 # OpenProject — إدارة مشاريع (أداة موثقة، مش متثبتة)
 
 **الحالة:** ⚙️ محتاجة إعداد · **النوع:** أداة مش سكيل · **الموقع:** https://www.openproject.org · **التخطيط:** Community Edition مجاني سيلف-هوست

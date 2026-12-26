@@ -1,8 +1,3 @@
----
-name: ops-task-observer
-description: 'Task Observer — سكيل بيتعلم من تصليحاتك (مراجَع، مش'
----
-
 # Task Observer — سكيل بيتعلم من تصليحاتك (مراجَع، مش متثبت)
 
 **الحالة:** 📄 موثقة — **مش متثبتة بقرار** · **المصدر:** rebelytics/one-skill-to-rule-them-all · CC-BY-4.0 · **تاريخ:** ٢٥ ديسمبر ٢٠٢٦

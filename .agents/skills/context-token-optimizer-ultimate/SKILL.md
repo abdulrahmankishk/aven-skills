@@ -1,8 +1,3 @@
----
-name: context-token-optimizer-ultimate
-description: 'Token Optimizer — Ultimate'
----
-
 # Token Optimizer — Ultimate
 
 **الحالة:** ✅ جاهزة للرفع · **المصدر:** KINGSTAR-OMEGA/claude-token-optimizer · **الرخصة:** MIT · **تاريخ:** ٢٥ ديسمبر ٢٠٢٦

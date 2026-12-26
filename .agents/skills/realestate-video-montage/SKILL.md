@@ -1,6 +1,6 @@
 ---
-name: montage-realestate-video-montage
-description: 'Real estate Reel & B-roll edit'
+name: realestate-video-montage
+description: Real estate Reel & B-roll edit
 ---
 
 # Real Estate Video Montage & Talking-Head + B-Roll

@@ -1,8 +1,3 @@
----
-name: motion-lower-thirds
-description: 'شرائط الأسماء والزوايا (lower thirds) — اسم المشروع'
----
-
 # شرائط الأسماء والزوايا (lower thirds)
 
 **الحالة:** ✅ متثبتة (محتوى كامل + مراجع + سكربتات) · **المصدر:** iart-ai/motion-skills (MIT) · **تاريخ السحب:** ٢٥ ديسمبر ٢٠٢٦

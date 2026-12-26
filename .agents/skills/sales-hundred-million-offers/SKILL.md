@@ -1,6 +1,10 @@
 ---
-name: sales-hundred-million-offers
-description: 'استخدمها لو العميل مش شايف قيمة خدمة الوساطة أو بيركز'
+name: 19-hundred-million-offers
+description: استخدمها لو العميل مش شايف قيمة خدمة الوساطة...
+license: MIT
+metadata:
+  version: '1.0.0'
+  upstream: https://github.com/wondelai/skills/tree/main/hundred-million-offers
 ---
 
 # عرض خدمة وساطة من غير خصم تلقائي
@@ -32,3 +36,6 @@ description: 'استخدمها لو العميل مش شايف قيمة خدمة
 ## المصدر
 
 تطبيق مستقل لشغل Aven Properties مستوحى من [مهارة Wondel](https://skills.wondel.ai/skills/hundred-million-offers/). المصدر الأصلي منشور برخصة MIT، مرفقة في الحزمة.
+
+<!-- الوصف الكامل (الأصلي) -->
+استخدمها لو العميل مش شايف قيمة خدمة الوساطة أو بيركز على السعر بس.

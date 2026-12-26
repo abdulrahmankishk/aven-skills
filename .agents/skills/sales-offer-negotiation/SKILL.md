@@ -1,8 +1,3 @@
----
-name: sales-offer-negotiation
-description: 'التفاوض على العرض — لما العميل يقول رقم أقل من السعر'
----
-
 # التفاوض على العرض
 
 **الحالة:** ✅ متثبتة ومختبرة · **المسار:** `sales/05-offer-negotiation`

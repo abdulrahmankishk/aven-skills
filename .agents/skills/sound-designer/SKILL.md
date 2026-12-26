@@ -1,6 +1,6 @@
 ---
-name: montage-sound-designer
-description: 'Add SFX risers and transitions'
+name: sound-designer
+description: Add SFX risers and transitions
 ---
 
 # Sound Designer

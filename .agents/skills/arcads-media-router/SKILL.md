@@ -1,18 +1,6 @@
 ---
 name: media-router
-description: >
-  Smart router for any "generate" or "edit/modify/repurpose" request on an image or
-  video. Introspects connected MCP servers, locates the Arcads MCP, reads its live tool
-  list, picks the best-matching tool for the user's intent, and runs it end-to-end
-  (upload, call, poll, deliver). Use when the user asks to "generate an
-  image", "make a picture of…", "generate a video", "create a video of…", "edit this
-  image", "remove the background", "extend this video", "add captions", "add a
-  voice-over", "translate this ad", "upscale this", "change the background", "repurpose
-  this video", "make a version with…", "add a logo", "swap the product", or any phrasing
-  implying media creation, modification, repurposing, captioning, voice work,
-  translation, or enhancement — text-only, image, or video input. Defers to specialized
-  skills (arcads:clone-hook, arcads:clone-static-ad, arcads:spy-competitor-ads) when
-  they match. Do not trigger for read-only/analytical queries.
+description: Smart router for any "generate" or...
 ---
 
 # Arcads Media Router
@@ -212,3 +200,6 @@ Stop there. Don't append a paragraph of suggestions.
 | `arcads_get_asset` | Step 6 — poll and fetch the signed `downloadUrl` |
 | `AskUserQuestion` | Steps 3, 4, 5, 7 — disambiguate intent, pick between top tool candidates, collect missing params, offer follow-ups |
 | `curl -o` (save only) + file link | Step 6 — deliver the result |
+
+<!-- الوصف الكامل (الأصلي) -->
+Smart router for any "generate" or "edit/modify/repurpose" request on an image or video. Introspects connected MCP servers, locates the Arcads MCP, reads its live tool list, picks the best-matching tool for the user's intent, and runs it end-to-end (upload, call, poll, deliver). Use when the user asks to "generate an image", "make a picture of…", "generate a video", "create a video of…", "edit this image", "remove the background", "extend this video", "add captions", "add a voice-over", "translate this ad", "upscale this", "change the background", "repurpose this video", "make a version with…", "add a logo", "swap the product", or any phrasing implying media creation, modification, repurposing, captioning, voice work, translation, or enhancement — text-only, image, or video input. Defers to specialized skills (arcads:clone-hook, arcads:clone-static-ad, arcads:spy-competitor-ads) when they match. Do not trigger for read-only/analytical queries.

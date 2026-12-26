@@ -1,8 +1,3 @@
----
-name: marketing-hooks-copywriting
-description: 'الهوكس — أول ٣ ثواني'
----
-
 # الهوكس — أول ٣ ثواني
 
 **الحالة:** ✅ جاهزة · **المصادر:** Eugene Schwartz (الوعي) · Hormozi (القيمة الواضحة) · Alex Cattoni/Dickie Bush (كوبي رايتنج مباشر).

@@ -1,6 +1,6 @@
 ---
-name: montage-retention-editor
-description: 'Edit for high watch retention'
+name: retention-editor
+description: Edit for high watch retention
 ---
 
 # Retention Editor

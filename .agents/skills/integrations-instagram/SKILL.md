@@ -1,5 +1,5 @@
 ---
-name: integrations-instagram
+name: integration-instagram
 description: 'نشر وتحليل إنستجرام — يدوي'
 ---
 

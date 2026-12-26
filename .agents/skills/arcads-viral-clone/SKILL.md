@@ -1,6 +1,6 @@
 ---
 name: viral-clone
-description: 'Clone any viral video ad frame by frame with a different product swapped in, on the Arcads MCP connector plus local ffmpeg. Inputs: one reference video plus 1 to 3 product images. Output preserves the reference''s shots, cuts, camera, hands, set, lighting, captions, and pacing, with only the product and its packaging replaced. Primary engine: arcads_generate_video_omni_flash in edit mode with a source-as-truth product-lock prompt; fallback: per-shot rebuild (nano-banana-2 stills plus Seedance or Kling image-to-video, stitched). Trigger whenever the user uploads a reference ad and says anything like "copy this ad with my product", "recreate this with my product", "clone this viral video", "same video but swap the product", "この広告をうちの商品でパクって", "product swap", or uploads a viral clip plus product photos with intent to reproduce it. Do NOT use for restyling the user''s own raw footage (omniflash-restyle) or from-scratch ads with no reference (arcads ad skills).'
+description: Clone any viral video ad frame by frame with...
 ---
 
 # Arcads Viral Clone (product swap)
@@ -132,3 +132,6 @@ Chunk at detected cut boundaries into 6 to 10s segments so stitch seams hide ins
 - **Scene composition drifts (new objects, moved hands):** the preservation list was too thin; enumerate the held elements explicitly and reroll.
 - **Extra hands, third products, autonomous objects, reversion ghosts of the original product:** stochastic, prompt clauses reduce but do not eliminate. The fix is architectural: Phase D2 shot QC plus a one-generation fix window.
 - **Stale download URL (tiny file, "moov atom not found"):** signed URLs expire; call arcads_get_asset again for a fresh URL.
+
+<!-- الوصف الكامل (الأصلي) -->
+Clone any viral video ad frame by frame with a different product swapped in, on the Arcads MCP connector plus local ffmpeg. Inputs: one reference video plus 1 to 3 product images. Output preserves the reference''s shots, cuts, camera, hands, set, lighting, captions, and pacing, with only the product and its packaging replaced. Primary engine: arcads_generate_video_omni_flash in edit mode with a source-as-truth product-lock prompt; fallback: per-shot rebuild (nano-banana-2 stills plus Seedance or Kling image-to-video, stitched). Trigger whenever the user uploads a reference ad and says anything like "copy this ad with my product", "recreate this with my product", "clone this viral video", "same video but swap the product", "この広告をうちの商品でパクって", "product swap", or uploads a viral clip plus product photos with intent to reproduce it. Do NOT use for restyling the user''s own raw footage (omniflash-restyle) or from-scratch ads with no reference (arcads ad skills).

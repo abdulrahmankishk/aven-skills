@@ -1,8 +1,3 @@
----
-name: antigravity-webapp-testing
-description: 'Webapp Testing'
----
-
 # Webapp Testing
 
 **الحالة:** 📄 · **الفئة:** Vibe Coding · **المصدر:** anthropics/skills · **الرخصة:** بلا رخصة · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

@@ -1,8 +1,3 @@
----
-name: antigravity-ui-animation
-description: 'UI Animation'
----
-
 # UI Animation
 
 **الحالة:** 📄 · **الفئة:** UI Design · **المصدر:** — · **الرخصة:** غير معروف · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

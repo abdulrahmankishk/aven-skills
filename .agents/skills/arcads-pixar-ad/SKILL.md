@@ -1,6 +1,6 @@
 ---
 name: pixar-ad
-description: 'Turn a product (URL and/or product image) into a finished 15-second Pixar-style 3D animated ad in ONE Seedance 2.0 call, with the voice-over and in-scene dialogue generated natively. Produces a researched product read, a character sheet, a composition key frame, a professional dual-track script (narrator plus character dialogue), and the exact generation call. Trigger whenever the user wants a Pixar-style, Disney-style, 3D animated, or animated-film-look ad: "make a Pixar style ad for this", "3D animated ad", "make it look like an animated movie", "cute 3D character ad", or pastes a product URL or photo asking for an emotional animated spot. Also trigger on "15 second animated ad" or a request for an animated ad script with scene-by-scene prompts. Do NOT use for the Vox paper-collage look (use animated-ad), brick or stop-motion looks, cloning a reference video (viral-clone), or restyling existing footage (omniflash-restyle).'
+description: Turn a product (URL and/or product image)...
 ---
 
 # Arcads Pixar Ad
@@ -267,3 +267,6 @@ instructions.
 - On-screen text is short words and numbers only, never sentences.
 - Do not generate before the operator approves the spend.
 - If a fact cannot be verified from the source given, leave it out and say so.
+
+<!-- الوصف الكامل (الأصلي) -->
+Turn a product (URL and/or product image) into a finished 15-second Pixar-style 3D animated ad in ONE Seedance 2.0 call, with the voice-over and in-scene dialogue generated natively. Produces a researched product read, a character sheet, a composition key frame, a professional dual-track script (narrator plus character dialogue), and the exact generation call. Trigger whenever the user wants a Pixar-style, Disney-style, 3D animated, or animated-film-look ad: "make a Pixar style ad for this", "3D animated ad", "make it look like an animated movie", "cute 3D character ad", or pastes a product URL or photo asking for an emotional animated spot. Also trigger on "15 second animated ad" or a request for an animated ad script with scene-by-scene prompts. Do NOT use for the Vox paper-collage look (use animated-ad), brick or stop-motion looks, cloning a reference video (viral-clone), or restyling existing footage (omniflash-restyle).

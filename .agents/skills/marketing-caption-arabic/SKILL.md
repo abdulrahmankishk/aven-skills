@@ -1,8 +1,3 @@
----
-name: marketing-caption-arabic
-description: 'كابشن عربي بستايل Aven — لكل بوست أو ريل محتاج كابشن'
----
-
 # كابشن عربي بستايل Aven
 
 **الحالة:** ✅ متثبتة ومختبرة · **المسار:** `marketing/03-caption-arabic` · **بيتطلب:** مفيش — شغل كتابة

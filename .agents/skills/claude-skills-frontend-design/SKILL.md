@@ -1,8 +1,3 @@
----
-name: claude-skills-frontend-design
-description: 'Frontend Design'
----
-
 # Frontend Design
 
 **الحالة:** ✅ جاهزة للرفع على Claude · **المصدر:** anthropics/skills · **الرخصة:** Apache-2.0 · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

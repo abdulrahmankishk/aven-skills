@@ -1,8 +1,3 @@
----
-name: data-lead-list-builder
-description: 'بناء قايمة ليدز من مصادر عامة — لما تجمع أسماء شركات'
----
-
 # بناء قايمة ليدز من مصادر عامة
 
 **الحالة:** ✅ متثبتة ومختبرة · **المسار:** `data/01-lead-list-builder` · **بيتطلب:** python3 · pandas · openpyxl

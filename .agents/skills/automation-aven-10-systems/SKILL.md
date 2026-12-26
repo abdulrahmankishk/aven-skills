@@ -1,8 +1,3 @@
----
-name: automation-aven-10-systems
-description: 'العشرة سيستمات بتاعة Aven (من دليل «10 AI Systems for'
----
-
 # العشرة سيستمات بتاعة Aven (من دليل «10 AI Systems for Real Estate»)
 
 **الحالة:** ✅ متثبتة ومختبرة · **المسار:** `automation/05-aven-10-systems` · **بيتطلب:** جيميل + كالندر + الدرييف (موصولين)

@@ -1,5 +1,5 @@
 ---
-name: integrations-google-sheets
+name: integration-google-sheets
 description: 'شيتات العملاء والأسعار والمتابعة'
 ---
 

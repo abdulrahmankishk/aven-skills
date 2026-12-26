@@ -1,8 +1,3 @@
----
-name: realestate-listing-format
-description: 'فورم البيان بتاعه — الفورم اللي هو معروف بيه (النقطة'
----
-
 # فورم البيان بتاعه
 
 **الحالة:** 📄 مرجع · **المسار:** `realestate/01-listing-format` · **بيتطلب:** مفيش

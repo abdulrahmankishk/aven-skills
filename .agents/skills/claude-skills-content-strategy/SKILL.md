@@ -1,8 +1,3 @@
----
-name: claude-skills-content-strategy
-description: 'Content Strategy'
----
-
 # Content Strategy
 
 **الحالة:** ✅ جاهزة للرفع على Claude · **المصدر:** coreyhaines31/marketingskills · **الرخصة:** MIT · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

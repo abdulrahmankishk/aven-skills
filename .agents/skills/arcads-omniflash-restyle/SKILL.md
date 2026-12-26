@@ -1,6 +1,6 @@
 ---
 name: omniflash-restyle
-description: 'Restyle a raw talking-head video into the look of a reference edit using Arcads Omni Flash (arcads_generate_video_omni_flash). Required inputs: RAW footage, reference video or screenshots, and script (script governs on-screen text spelling, transcript governs timing). Copies the full editing grammar: backgrounds, typography, overlays, zoom in/out, punch-ins, and cut density (many cuts in the reference means many cuts in the output). Locks the person''s identity so the face never changes. Omni Flash runs multiple timed scene changes in ONE call via a timestamped prompt (1 to 2s switches are fine); hard limits are 3 to 10s input/output per call. 10s or less is one call; longer footage is chunked, stitched, and the original voice relaid for lip sync. Never trust Omni Flash audio. All outputs in English. Trigger on: ''edit my video like this'', ''restyle this'', ''make it look like this reel'', ''Omni Flash edit'', a talking-head clip plus a style reference, or a viral AI-editing tutorial to replicate on Arcads.'
+description: Restyle a raw talking-head video into the...
 ---
 
 # Arcads Omni Flash Restyle
@@ -184,3 +184,6 @@ Fix cheap before rerolling expensive. Omni Flash is edit-native, so a flawed out
 - **Competing transforms in one beat, one silently dropped:** expected. Split into two beats or accept the dominant edit.
 - **Duration mismatch:** conform by trim, never stretch.
 - **Clip looks like a new generation, not an edit:** the source was probably not passed in referenceVideos or the asset path failed to resolve; verify before blaming the model.
+
+<!-- الوصف الكامل (الأصلي) -->
+Restyle a raw talking-head video into the look of a reference edit using Arcads Omni Flash (arcads_generate_video_omni_flash). Required inputs: RAW footage, reference video or screenshots, and script (script governs on-screen text spelling, transcript governs timing). Copies the full editing grammar: backgrounds, typography, overlays, zoom in/out, punch-ins, and cut density (many cuts in the reference means many cuts in the output). Locks the person''s identity so the face never changes. Omni Flash runs multiple timed scene changes in ONE call via a timestamped prompt (1 to 2s switches are fine); hard limits are 3 to 10s input/output per call. 10s or less is one call; longer footage is chunked, stitched, and the original voice relaid for lip sync. Never trust Omni Flash audio. All outputs in English. Trigger on: ''edit my video like this'', ''restyle this'', ''make it look like this reel'', ''Omni Flash edit'', a talking-head clip plus a style reference, or a viral AI-editing tutorial to replicate on Arcads.

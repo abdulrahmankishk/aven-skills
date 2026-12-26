@@ -1,6 +1,7 @@
 ---
-name: ecc-brand-discovery
-description: '>-'
+name: brand-discovery
+description: Use when a brand needs to discover or...
+license: MIT
 ---
 
 **الحالة:** ✅ جاهزة · **المصدر:** affaan-m/ECC (MIT) · **تاريخ السحب:** ٢٥ ديسمبر ٢٠٢٦
@@ -140,3 +141,6 @@ the module file, flag "productive tensions" for the group alignment workshop.
 
 - `competitive-platform-analysis` — after brand-discovery establishes the positioning brief, use this to scope and categorise the competitor set.
 - `brand-voice` (ECC) — if the brand-discovery voice-and-tone module needs a separate, source-derived writing-style profile.
+
+<!-- الوصف الكامل (الأصلي) -->
+Use when a brand needs to discover or articulate its identity through structured multi-session interviews. Covers purpose, positioning, audience, personality, voice, narrative, and founder-brand tension across 8 modules using laddering, 5 Whys, and projective techniques. Produces a resumable session with disk-persisted state and a master brandbook (90_SYNTHESIS.md).

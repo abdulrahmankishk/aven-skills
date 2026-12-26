@@ -1,6 +1,6 @@
 ---
-name: montage-shortform-strategist
-description: 'Plan viral Reels and TikToks'
+name: shortform-strategist
+description: Plan viral Reels and TikToks
 ---
 
 # Short-Form Strategist

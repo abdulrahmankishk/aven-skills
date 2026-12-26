@@ -1,8 +1,3 @@
----
-name: video-watermark
-description: 'ووترمارك Aven — أي فيديو بيطلع من المكتب — عشان لو حد'
----
-
 # ووترمارك Aven
 
 **الحالة:** ✅ متثبتة ومختبرة · **المسار:** `video/04-watermark` · **بيتطلب:** ffmpeg

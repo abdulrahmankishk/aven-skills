@@ -1,6 +1,6 @@
 ---
 name: commit-message
-description: Generates conventional commit messages by analysing staged git
+description: Generates conventional commit messages by...
   changes. Use when the user asks to commit, write a commit message, or
   mentions git commits.
 disable-model-invocation: true
@@ -22,3 +22,6 @@ Analyse the current staged changes and generate a conventional commit message.
 ## Output Format
 Output the commit message as plain text, ready to paste into git commit -m.
 Never wrap in a code block.
+
+<!-- الوصف الكامل (الأصلي) -->
+Generates conventional commit messages by analysing staged git

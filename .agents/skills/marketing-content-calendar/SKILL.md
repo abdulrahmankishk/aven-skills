@@ -1,8 +1,3 @@
----
-name: marketing-content-calendar
-description: 'تقويم محتوى ٣٠ يوم — لما تحتاج خطة محتوى شهرية بدل ما'
----
-
 # تقويم محتوى ٣٠ يوم
 
 **الحالة:** ✅ متثبتة ومختبرة · **المسار:** `marketing/05-content-calendar` · **بيتطلب:** python3 · openpyxl

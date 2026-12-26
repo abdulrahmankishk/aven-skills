@@ -1,8 +1,3 @@
----
-name: research-property-due-diligence
-description: 'فحص عقار قبل البيع — قبل ما تعرض عقار أو تاخد عمولة'
----
-
 # فحص عقار قبل البيع
 
 **الحالة:** 📄 موثقة (تشيك ليست) · **المسار:** `research/06-property-due-diligence` · **بيتطلب:** مصادر رسمية

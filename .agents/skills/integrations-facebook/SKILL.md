@@ -1,5 +1,5 @@
 ---
-name: integrations-facebook
+name: integration-facebook
 description: 'صفحات وجروبات فيسبوك — يدوي'
 ---
 

@@ -1,6 +1,6 @@
 ---
-name: montage-slideshow-voiceover
-description: 'Turn photos into voiced tours'
+name: slideshow-voiceover
+description: Turn photos into voiced tours
 ---
 
 # Slideshow with voiceover

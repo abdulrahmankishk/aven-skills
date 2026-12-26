@@ -1,8 +1,3 @@
----
-name: social-instagram-content
-description: 'محتوى إنستجرام — ١٣ مهارة (كتابة، مش أتمتة) — كلها'
----
-
 # محتوى إنستجرام — ١٣ مهارة (كتابة، مش أتمتة)
 
 **الحالة:** ✅ متثبتة ومختبرة على عربي · **المصدر:** Jake Schincariol (MIT) · **الفحص:** SkillSpector 9/100 · LOW · SAFE

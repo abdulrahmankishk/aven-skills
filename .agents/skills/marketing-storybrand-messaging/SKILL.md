@@ -1,6 +1,10 @@
 ---
-name: marketing-storybrand-messaging
-description: 'استخدمها لما عايز تعريف Aven في البايو أو مقدمة مكالمة'
+name: 25-storybrand-messaging
+description: استخدمها لما عايز تعريف Aven في البايو أو...
+license: MIT
+metadata:
+  version: '1.0.0'
+  upstream: https://github.com/wondelai/skills/tree/main/storybrand-messaging
 ---
 
 # رسالة Aven في جملة
@@ -32,3 +36,6 @@ description: 'استخدمها لما عايز تعريف Aven في البايو
 ## المصدر
 
 تطبيق مستقل لشغل Aven Properties مستوحى من [مهارة Wondel](https://skills.wondel.ai/skills/storybrand-messaging/). المصدر الأصلي منشور برخصة MIT، مرفقة في الحزمة.
+
+<!-- الوصف الكامل (الأصلي) -->
+استخدمها لما عايز تعريف Aven في البايو أو مقدمة مكالمة أو واتساب من غير ما تبدأ بتاريخ الشركة.

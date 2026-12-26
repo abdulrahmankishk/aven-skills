@@ -1,8 +1,3 @@
----
-name: motion-reanimate
-description: 'Reanimate — تفكيك حركة من مرجع ومطابقتها بالأرقام'
----
-
 # Reanimate — تفكيك حركة من مرجع ومطابقتها بالأرقام
 
 **الحالة:** ✅ متثبتة ومختبرة بالكامل على البوكس · **المصدر:** Niaz Morshed · MIT · **الفحص:** SkillSpector ٤٨/١٠٠ · MEDIUM · CAUTION (٦ ملاحظات — مشروحة تحت)

@@ -1,6 +1,6 @@
 ---
 name: ads
-description: 'Arcads ads skill — understand the user''s marketing goal, research their brand, and produce ad creatives through the Arcads MCP server: static image ads, AI video ads, actor-led UGC formats, app demos, unboxings, try-ons, plus post-production (subtitles, overlays, hook variants, translation). Use when the user says "make ads", "make a creative", "recreate this ad/post", "turn this into a video", references a viral format, mentions creative fatigue or rising CPMs, or wants existing creatives edited, localized, or re-hooked. Generation runs on the Arcads backend — the inline widget shows progress and final media; credits are billed server-side.'
+description: Arcads ads skill — understand the user''s...
 category: ads
 version: 2.0.0
 author: Arcads
@@ -203,3 +203,6 @@ Never end on a bare "done." End every delivery with three things:
   long ETAs up front (~8–18 min for presets).
 - **One great creative, then variations** — approve the base before multiplying
   hooks, languages, actors, or ratios.
+
+<!-- الوصف الكامل (الأصلي) -->
+Arcads ads skill — understand the user''s marketing goal, research their brand, and produce ad creatives through the Arcads MCP server: static image ads, AI video ads, actor-led UGC formats, app demos, unboxings, try-ons, plus post-production (subtitles, overlays, hook variants, translation). Use when the user says "make ads", "make a creative", "recreate this ad/post", "turn this into a video", references a viral format, mentions creative fatigue or rising CPMs, or wants existing creatives edited, localized, or re-hooked. Generation runs on the Arcads backend — the inline widget shows progress and final media; credits are billed server-side.

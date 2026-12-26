@@ -1,8 +1,3 @@
----
-name: marketing-content-system-method
-description: 'سيستم المحتوى اليومي — المنهج (من gwk لمحمد خلف الله)'
----
-
 # سيستم المحتوى اليومي — المنهج (من gwk لمحمد خلف الله)
 
 **الحالة:** 📄 موثقة (منهج) · **المصدر:** https://github.com/mohamedkhalafalla/gwk-claude-content-system (MIT، ٢٠٢٦-١٢-٠٦) + `vendor/more-links-audit-2026-12-13.md`

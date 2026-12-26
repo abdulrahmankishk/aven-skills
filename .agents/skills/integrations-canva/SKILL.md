@@ -1,5 +1,5 @@
 ---
-name: integrations-canva
+name: integration-canva
 description: 'تصميمات كانفا — تصدير يدوي'
 ---
 

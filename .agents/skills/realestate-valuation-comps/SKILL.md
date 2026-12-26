@@ -1,8 +1,3 @@
----
-name: realestate-valuation-comps
-description: 'تسعير بالمقارنة — لما مالك يقولك «أنا عايز ١٠ مليون»'
----
-
 # تسعير بالمقارنة
 
 **الحالة:** ✅ متثبتة ومختبرة · **المسار:** `realestate/03-valuation-comps` · **بيتطلب:** python3 · pandas

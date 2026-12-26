@@ -1,8 +1,3 @@
----
-name: marketing-carousel-system
-description: 'سيستم كاروسيل Aven (براند نوت + ديزاين سيستم + تخطيط)'
----
-
 # سيستم كاروسيل Aven (براند نوت + ديزاين سيستم + تخطيط)
 
 **الحالة:** ✅ متثبتة ومختبرة · **المسار:** `marketing/13-carousel-system` · **بيتطلب:** Pillow + خط Cairo (متثبتين)

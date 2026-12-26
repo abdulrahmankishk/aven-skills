@@ -1,8 +1,3 @@
----
-name: antigravity-marketing-psychology
-description: 'Marketing Psychology'
----
-
 # Marketing Psychology
 
 **الحالة:** ✅ · **الفئة:** Marketing · **المصدر:** coreyhaines31/marketingskills · **الرخصة:** MIT · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

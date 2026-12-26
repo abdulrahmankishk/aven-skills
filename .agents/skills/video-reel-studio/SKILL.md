@@ -1,8 +1,3 @@
----
-name: video-reel-studio
-description: 'Reel Studio — استوديو ريلز وكيلي (Remotion) — متثبت'
----
-
 # Reel Studio — استوديو ريلز وكيلي (Remotion) — متثبت ومختبر
 
 **الحالة:** ✅ متثبت ومختبر على لينكس (اتصلّح ٣ حاجات) · **المصدر:** github.com/mohamedabdou-ai/reel-studio · **الرخصة:** Apache-2.0 · ★140 · آخر تحديث نوفمبر ٢٠٢٦

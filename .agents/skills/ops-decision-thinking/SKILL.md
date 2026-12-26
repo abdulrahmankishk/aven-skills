@@ -1,8 +1,3 @@
----
-name: ops-decision-thinking
-description: 'تفكير القرار — ٤ أدوات تمنع قرارات غبية'
----
-
 # تفكير القرار — ٤ أدوات تمنع قرارات غبية
 
 **الحالة:** ✅ جاهزة · **المصادر:** Kahneman *Thinking Fast and Slow* · Dan Ariely *Predictably Irrational* · Munger (أنماط الخطأ).

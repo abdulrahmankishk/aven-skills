@@ -1,6 +1,6 @@
 ---
 name: user-experience
-description: Apply UX thinking to product decisions, flows, and copy. Use this skill when the user asks to improve user experience, review flows, write UX copy, reduce friction, simplify onboarding, audit confusing UI patterns, or think through what a user sees vs. what happens behind the scenes. The core principle: users care about outcomes, not implementation.
+description: Apply UX thinking to product decisions...
 license: Complete terms in LICENSE.txt
 ---
 
@@ -97,3 +97,6 @@ UX and UI are complementary. The [[frontend-design]] skill handles how things lo
 - `user-experience` makes it make sense
 
 When conflicts arise — always side with clarity over aesthetics. A stunning interface that confuses the user has failed.
+
+<!-- الوصف الكامل (الأصلي) -->
+Apply UX thinking to product decisions, flows, and copy. Use this skill when the user asks to improve user experience, review flows, write UX copy, reduce friction, simplify onboarding, audit confusing UI patterns, or think through what a user sees vs. what happens behind the scenes. The core principle: users care about outcomes, not implementation.

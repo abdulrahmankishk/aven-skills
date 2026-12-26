@@ -1,8 +1,3 @@
----
-name: antigravity-programmatic-seo
-description: 'Programmatic SEO'
----
-
 # Programmatic SEO
 
 **الحالة:** ✅ · **الفئة:** Marketing · **المصدر:** coreyhaines31/marketingskills · **الرخصة:** MIT · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

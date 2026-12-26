@@ -1,5 +1,5 @@
 ---
-name: integrations-notion
+name: integration-notion
 description: 'صفحات وقواعد معرفة المشروع'
 ---
 

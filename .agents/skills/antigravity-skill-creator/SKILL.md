@@ -1,8 +1,3 @@
----
-name: antigravity-skill-creator
-description: 'Skill Creator'
----
-
 # Skill Creator
 
 **الحالة:** 📄 · **الفئة:** Vibe Coding · **المصدر:** anthropics/skills · **الرخصة:** بلا رخصة · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

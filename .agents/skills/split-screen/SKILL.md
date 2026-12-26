@@ -1,6 +1,6 @@
 ---
-name: montage-split-screen
-description: 'Edit before/after split screens'
+name: split-screen
+description: Edit before/after split screens
 ---
 
 # Split screen and picture in picture

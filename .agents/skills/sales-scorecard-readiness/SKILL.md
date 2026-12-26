@@ -1,6 +1,10 @@
 ---
-name: sales-scorecard-readiness
-description: 'استخدمها عشان ترتب متابعة العملاء بمقياس واضح بدل ما'
+name: 18-scorecard-readiness
+description: استخدمها عشان ترتب متابعة العملاء بمقياس...
+license: MIT
+metadata:
+  version: '1.0.0'
+  upstream: https://github.com/wondelai/skills/tree/main/scorecard-marketing
 ---
 
 # اختبار جاهزية للمعاينة
@@ -31,3 +35,6 @@ description: 'استخدمها عشان ترتب متابعة العملاء ب�
 ## المصدر
 
 تطبيق مستقل لشغل Aven Properties مستوحى من [مهارة Wondel](https://skills.wondel.ai/skills/scorecard-marketing/). المصدر الأصلي منشور برخصة MIT، مرفقة في الحزمة.
+
+<!-- الوصف الكامل (الأصلي) -->
+استخدمها عشان ترتب متابعة العملاء بمقياس واضح بدل ما تبدأ كل مكالمة من الصفر.

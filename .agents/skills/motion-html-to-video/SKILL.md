@@ -1,8 +1,3 @@
----
-name: motion-html-to-video
-description: 'HTML/CSS → فيديو (Chrome headless) — لما تحتاج موشن'
----
-
 # HTML/CSS → فيديو (Chrome headless)
 
 **الحالة:** ✅ متثبتة ومختبرة · **المسار:** `motion/06-html-to-video` · **بيتطلب:** google-chrome 159 + ffmpeg

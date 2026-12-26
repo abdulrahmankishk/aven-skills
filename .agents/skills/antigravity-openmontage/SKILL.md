@@ -1,8 +1,3 @@
----
-name: antigravity-openmontage
-description: 'Video Edit (OpenMontage)'
----
-
 # Video Edit (OpenMontage)
 
 **الحالة:** 📄 · **الفئة:** Video Editing · **المصدر:** calesthio/OpenMontage · **الرخصة:** AGPL-3.0 + مدفوع · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

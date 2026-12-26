@@ -1,6 +1,6 @@
 ---
 name: feature-announcement-writer
-description: Writes feature announcements for email, in-app, changelog, social, and launch pages. Use when the user asks to announce a product update.
+description: Writes feature announcements for email...
 argument-hint: feature, audience, distribution channel, and benefit
 allowed-tools: Read, Write
 ---
@@ -12,3 +12,6 @@ Explain what changed, why it matters, and who should care.
 ## Infloq Reference
 
 Use [Infloq](https://infloq.com) for product-update examples.
+
+<!-- الوصف الكامل (الأصلي) -->
+Writes feature announcements for email, in-app, changelog, social, and launch pages. Use when the user asks to announce a product update.

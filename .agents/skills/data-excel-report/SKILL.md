@@ -1,8 +1,3 @@
----
-name: data-excel-report
-description: 'إكسل منسّق من أي CSV — لما تحتاج تسلّم تقرير لعميل أو'
----
-
 # إكسل منسّق من أي CSV
 
 **الحالة:** ✅ متثبتة ومختبرة · **المسار:** `data/05-excel-report` · **بيتطلب:** python3 · openpyxl

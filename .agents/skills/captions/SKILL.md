@@ -1,6 +1,6 @@
 ---
-name: montage-captions
-description: 'Add timed social video captions'
+name: captions
+description: Add timed social video captions
 ---
 
 # Captions

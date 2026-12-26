@@ -1,6 +1,6 @@
 ---
-name: montage-long-to-shorts
-description: 'Cut long videos into Reels'
+name: long-to-shorts
+description: Cut long videos into Reels
 ---
 
 # Long to shorts

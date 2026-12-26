@@ -1,6 +1,6 @@
 ---
-name: montage-pacing
-description: 'Control video rhythm and pacing'
+name: pacing
+description: Control video rhythm and pacing
 ---
 
 # Pacing and cuts

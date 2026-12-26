@@ -1,8 +1,3 @@
----
-name: content-why-people-like
-description: 'ليه الناس بتحب حاجة؟ ٦ أسباب قابلة للاستخدام'
----
-
 # ليه الناس بتحب حاجة؟ ٦ أسباب قابلة للاستخدام
 
 **الحالة:** ✅ جاهزة · **المصادر:** Zajonc (mere exposure، ١٩٦٨) · Cialdini *Influence* · Berger *Contagious* · Godin *This Is Marketing*.

@@ -1,6 +1,6 @@
 ---
-name: montage-ffmpeg-skill
-description: 'Local FFmpeg editing workflow'
+name: ffmpeg-skill
+description: Local FFmpeg editing workflow
 ---
 
 # ffmpeg-skill

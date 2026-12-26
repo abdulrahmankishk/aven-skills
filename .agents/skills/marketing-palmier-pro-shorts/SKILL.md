@@ -1,19 +1,6 @@
 ---
 name: palmier-pro-shorts
-description: >
-  Vertical short-form video editing workflow using Palmier Pro (the local
-  desktop NLE controlled via MCP) instead of Descript. Produces a 9:16
-  vertical clip for YouTube Shorts, Instagram Reels, or TikTok: imports a
-  local video file directly (no upload step needed), crops/stacks
-  side-by-side dual-monitor recordings (facecam + screen) or crops
-  talking-head footage to face, and burns in auto-generated captions.
- 
-  Trigger this skill whenever the user wants a short, reel, vertical video,
-  TikTok clip, or 60-second clip AND mentions Palmier, Palmier Pro, or says
-  to use Palmier instead of Descript. Also trigger if Palmier Pro is the
-  active/connected video-editing tool and the user asks for a short-form
-  edit without naming a tool. For Descript-based shorts editing, use the
-  shorts-editor skill instead.
+description: Vertical short-form video editing workflow...
 ---
  
 # Palmier Pro Shorts Editor — 9:16 Vertical
@@ -475,4 +462,6 @@ already on the real timeline.
 - **Canvas isn't 1080×1920 and you proceeded anyway** — stop; don't guess.
   Ask the user to set it in-app. Crop/transform math computed against the
   wrong canvas size produces a broken composite.
- 
+
+<!-- الوصف الكامل (الأصلي) -->
+Vertical short-form video editing workflow using Palmier Pro (the local desktop NLE controlled via MCP) instead of Descript. Produces a 9:16 vertical clip for YouTube Shorts, Instagram Reels, or TikTok: imports a local video file directly (no upload step needed), crops/stacks side-by-side dual-monitor recordings (facecam + screen) or crops talking-head footage to face, and burns in auto-generated captions. Trigger this skill whenever the user wants a short, reel, vertical video, TikTok clip, or 60-second clip AND mentions Palmier, Palmier Pro, or says to use Palmier instead of Descript. Also trigger if Palmier Pro is the active/connected video-editing tool and the user asks for a short-form edit without naming a tool. For Descript-based shorts editing, use the shorts-editor skill instead.

@@ -1,6 +1,6 @@
 ---
 name: clone-static-ad
-description: Clone a static (image) ad for the user's brand. Invoke with /arcads:clone-static-ad or via another skill.
+description: Clone a static (image) ad for the user's...
 ---
 
 # Static Ad Cloner
@@ -289,3 +289,6 @@ Checklist:
 | `arcads_add_text_overlay` | Step 5 fallback — burn a clean wordmark/text overlay when the model garbles on-screen text |
 | `curl -o` (save only) + file links | Deliver the final images |
 | `AskUserQuestion` | Copy confirmation + final feedback |
+
+<!-- الوصف الكامل (الأصلي) -->
+Clone a static (image) ad for the user's brand. Invoke with /arcads:clone-static-ad or via another skill.

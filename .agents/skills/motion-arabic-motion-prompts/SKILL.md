@@ -1,8 +1,3 @@
----
-name: motion-arabic-motion-prompts
-description: 'برومبتات موشن معرّبة (من Claude Motion Pack) — كل مرة'
----
-
 # برومبتات موشن معرّبة (من Claude Motion Pack)
 
 **الحالة:** ✅ متثبتة ومختبرة · **المسار:** `motion/08-arabic-motion-prompts` · **بيتطلب:** مفيش للتوليد · Remotion لو هتنفّذ

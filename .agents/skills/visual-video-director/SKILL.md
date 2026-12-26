@@ -1,6 +1,6 @@
 ---
-name: montage-visual-video-director
-description: 'Film direction and shot craft'
+name: visual-video-director
+description: Film direction and shot craft
 ---
 
 # AI Director, Screenwriter & Editor

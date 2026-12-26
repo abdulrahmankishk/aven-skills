@@ -1,6 +1,6 @@
 ---
-name: montage-ugc-creator
-description: 'Edit authentic UGC Reels'
+name: ugc-creator
+description: Edit authentic UGC Reels
 ---
 
 # UGC Ad Creator

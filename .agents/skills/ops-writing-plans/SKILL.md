@@ -1,8 +1,3 @@
----
-name: ops-writing-plans
-description: 'كتابة خطة تنفيذ قبل أي شغل متعدد الخطوات'
----
-
 # كتابة خطة تنفيذ قبل أي شغل متعدد الخطوات
 
 **الحالة:** ✅ متثبتة ومستخدمة · **الأصل:** `obra/superpowers` (MIT) — skill `writing-plans` · نسخة إنجليزية كاملة في `vendor/superpowers/skills/writing-plans/`

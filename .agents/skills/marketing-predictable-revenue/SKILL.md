@@ -1,6 +1,10 @@
 ---
-name: marketing-predictable-revenue
-description: 'استخدمها لتقسيم وقت جلب الليدز عن التأهيل والمعاينات'
+name: 28-predictable-revenue
+description: استخدمها لتقسيم وقت جلب الليدز عن التأهيل...
+license: MIT
+metadata:
+  version: '1.0.0'
+  upstream: https://github.com/wondelai/skills/tree/main/predictable-revenue
 ---
 
 # متابعة الليدز بالموبايل والواتساب
@@ -32,3 +36,6 @@ description: 'استخدمها لتقسيم وقت جلب الليدز عن ال
 ## المصدر
 
 تطبيق مستقل لشغل Aven Properties مستوحى من [مهارة Wondel](https://skills.wondel.ai/skills/predictable-revenue/). المصدر الأصلي منشور برخصة MIT، مرفقة في الحزمة.
+
+<!-- الوصف الكامل (الأصلي) -->
+استخدمها لتقسيم وقت جلب الليدز عن التأهيل والمعاينات وقياس كل مرحلة.

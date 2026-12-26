@@ -1,6 +1,6 @@
 ---
 name: song-ad
-description: 'AI music ads: turn a product into a song ad (singing ad, music ad, jingle, musical ad, brand music video) on the Arcads MCP connector plus local ffmpeg. A song about the product (the user''s lyrics, or 2-3 options written from the brief) is generated with Suno v6 (arcads_create_music), vocals from the first second, and plays over a fast-cut animated story with a setup, a turn and a payoff, made with Seedance 2.5 in blocks that each hear their slice of the song, ending on a held, centred product hero. Nobody sings on screen. The full song is laid on top once, then captions. Trigger whenever the user wants their product sung, asks for a song ad, a music ad, an AI music ad, a jingle or a musical ad, or mentions Suno + Seedance for an ad. Do NOT use for spoken voice-over ads (pixar-ad, animated-ad), cinematic films with dialogue (cinematic-ads), or adding background music to an existing video (media-router).'
+description: AI music ads: turn a product into a song...
 ---
 
 # Song ad (AI music ads)
@@ -325,3 +325,6 @@ Dialogue scenes where a cruel line is quoted and answered; the sister or brother
 | `arcads_add_subtitles` | Step 9 — captions from the corrected song lines |
 | `arcads_get_asset` | Polling and download links for every generated asset |
 | Local `ffmpeg` / `ffprobe` / `curl` | Head trim, song slices, scene detection, trim, concat, song on top, downloads |
+
+<!-- الوصف الكامل (الأصلي) -->
+AI music ads: turn a product into a song ad (singing ad, music ad, jingle, musical ad, brand music video) on the Arcads MCP connector plus local ffmpeg. A song about the product (the user''s lyrics, or 2-3 options written from the brief) is generated with Suno v6 (arcads_create_music), vocals from the first second, and plays over a fast-cut animated story with a setup, a turn and a payoff, made with Seedance 2.5 in blocks that each hear their slice of the song, ending on a held, centred product hero. Nobody sings on screen. The full song is laid on top once, then captions. Trigger whenever the user wants their product sung, asks for a song ad, a music ad, an AI music ad, a jingle or a musical ad, or mentions Suno + Seedance for an ad. Do NOT use for spoken voice-over ads (pixar-ad, animated-ad), cinematic films with dialogue (cinematic-ads), or adding background music to an existing video (media-router).

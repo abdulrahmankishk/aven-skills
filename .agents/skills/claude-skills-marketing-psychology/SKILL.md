@@ -1,8 +1,3 @@
----
-name: claude-skills-marketing-psychology
-description: 'Marketing Psychology'
----
-
 # Marketing Psychology
 
 **الحالة:** ✅ جاهزة للرفع على Claude · **المصدر:** coreyhaines31/marketingskills · **الرخصة:** MIT · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

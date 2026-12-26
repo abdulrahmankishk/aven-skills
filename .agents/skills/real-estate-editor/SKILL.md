@@ -1,6 +1,6 @@
 ---
-name: montage-real-estate-editor
-description: 'Edit real estate showcase videos'
+name: real-estate-editor
+description: Edit real estate showcase videos
 ---
 
 # Real Estate Editor

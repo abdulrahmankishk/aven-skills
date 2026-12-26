@@ -1,8 +1,3 @@
----
-name: context-token-optimizer-fast-path
-description: 'Token Optimizer — Fast Path'
----
-
 # Token Optimizer — Fast Path
 
 **الحالة:** ✅ جاهزة للرفع · **المصدر:** KINGSTAR-OMEGA/claude-token-optimizer · **الرخصة:** MIT · **تاريخ:** ٢٥ ديسمبر ٢٠٢٦

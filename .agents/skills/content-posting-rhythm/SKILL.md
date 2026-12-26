@@ -1,8 +1,3 @@
----
-name: content-posting-rhythm
-description: 'إيقاع النشر و٥ أنواع محتوى متكررة'
----
-
 # إيقاع النشر و٥ أنواع محتوى متكررة
 
 **الحالة:** ✅ جاهزة · **المصادر:** Zajonc (التعرّض) · Berger (الـTriggers) · `marketing/05-content-calendar`.

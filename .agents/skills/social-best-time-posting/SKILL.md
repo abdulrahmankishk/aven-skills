@@ -1,8 +1,3 @@
----
-name: social-best-time-posting
-description: 'أفضل وقت للنشر — لما تنشر ومحدش يشوف — التوقيت بيفرق'
----
-
 # أفضل وقت للنشر
 
 **الحالة:** ✅ متثبتة ومختبرة · **المسار:** `social/08-best-time-posting` · **بيتطلب:** Insights

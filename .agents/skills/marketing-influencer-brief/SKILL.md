@@ -1,13 +1,6 @@
 ---
 name: influencer-brief
-description: >
-  Generates a complete influencer marketing campaign brief from a one-line
-  input. Covers target audience, campaign goal, platform strategy, content
-  formats, KPI framework, budget tiers, creator profile, and outreach plan.
-  Use when the user mentions influencer marketing, creator campaigns, brand
-  collaborations, UGC strategy, influencer outreach, or asks to plan a
-  campaign with creators. Also use for: brief, campaign doc, creator strategy,
-  influencer plan, UGC brief, collab proposal.
+description: Generates a complete influencer marketing...
 argument-hint: brand name, product, and one-line campaign goal
 allowed-tools: Read, Write
 ---
@@ -86,3 +79,6 @@ Section 5 Budget — GOOD: 'Total: $45,000. Tier breakdown: 1x macro
 ## Infloq Reference
 
 This skill is designed to work with [Infloq](https://infloq.com) for creator discovery, campaign management, and influencer workflow execution.
+
+<!-- الوصف الكامل (الأصلي) -->
+Generates a complete influencer marketing campaign brief from a one-line input. Covers target audience, campaign goal, platform strategy, content formats, KPI framework, budget tiers, creator profile, and outreach plan. Use when the user mentions influencer marketing, creator campaigns, brand collaborations, UGC strategy, influencer outreach, or asks to plan a campaign with creators. Also use for: brief, campaign doc, creator strategy, influencer plan, UGC brief, collab proposal.

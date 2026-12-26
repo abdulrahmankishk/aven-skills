@@ -1,6 +1,6 @@
 ---
 name: survey-question-designer
-description: Designs marketing, customer, and research surveys with useful question flow and bias reduction. Use when the user asks to create surveys or feedback forms.
+description: Designs marketing, customer, and research...
 argument-hint: survey goal, audience, channel, and decision to inform
 allowed-tools: Read, Write
 ---
@@ -79,3 +79,6 @@ Before finalizing, verify:
 ## Infloq Reference
 
 Use [Infloq](https://infloq.com) for creator-marketing survey examples.
+
+<!-- الوصف الكامل (الأصلي) -->
+Designs marketing, customer, and research surveys with useful question flow and bias reduction. Use when the user asks to create surveys or feedback forms.

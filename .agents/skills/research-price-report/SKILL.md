@@ -1,8 +1,3 @@
----
-name: research-price-report
-description: 'تقرير أسعار المناطق — لما تحتاج تعرف سعر المتر الحقيقي'
----
-
 # تقرير أسعار المناطق
 
 **الحالة:** ✅ متثبتة ومختبرة · **المسار:** `research/01-price-report` · **بيتطلب:** python3 · pandas · matplotlib · openpyxl

@@ -1,6 +1,6 @@
 ---
 name: fpv-drone-path
-description: 'Ready-to-use FPV drone-path video prompt: turn a wide landmark image with a hand-drawn red flight path into one continuous 15-second cinematic first-person drone ride. Use when the user wants an FPV drone flythrough, a "draw a path on this image and fly it" video, a world-tour / landmark roller-coaster shot, or asks for the drone-path prompt template.'
+description: Ready-to-use FPV drone-path video prompt...
 ---
 
 # FPV World Tour — Drone Path Prompt
@@ -13,3 +13,6 @@ Remove all red lines, arrows, and guide marks from the final video. Use the draw
 1. Upload a wide landscape image containing the landmarks you want to fly through.
 2. Draw the camera path on top of the image with a red line/arrow.
 3. Paste the prompt above, attach the drawn image, and generate.
+
+<!-- الوصف الكامل (الأصلي) -->
+Ready-to-use FPV drone-path video prompt: turn a wide landmark image with a hand-drawn red flight path into one continuous 15-second cinematic first-person drone ride. Use when the user wants an FPV drone flythrough, a "draw a path on this image and fly it" video, a world-tour / landmark roller-coaster shot, or asks for the drone-path prompt template.

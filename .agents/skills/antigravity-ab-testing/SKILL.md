@@ -1,8 +1,3 @@
----
-name: antigravity-ab-testing
-description: 'A/B Testing'
----
-
 # A/B Testing
 
 **الحالة:** ✅ · **الفئة:** Marketing · **المصدر:** coreyhaines31/marketingskills · **الرخصة:** MIT · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

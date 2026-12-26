@@ -1,8 +1,3 @@
----
-name: legal-brokerage-contract
-description: 'عقد سمسرة (docx) — كل صفقة — العقد المكتوب بقى إلزامي'
----
-
 # عقد سمسرة (docx)
 
 **الحالة:** ✅ متثبتة ومختبرة · **المسار:** `legal/03-brokerage-contract` · **بيتطلب:** python3 · python-docx

@@ -1,8 +1,3 @@
----
-name: claude-skills-remotion
-description: 'Remotion'
----
-
 # Remotion
 
 **الحالة:** ✅ جاهزة للرفع على Claude · **المصدر:** مكتوبة عندنا من وثائق Remotion + iart-ai/motion-skills · **الرخصة:** MIT · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

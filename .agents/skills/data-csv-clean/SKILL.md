@@ -1,8 +1,3 @@
----
-name: data-csv-clean
-description: 'تنظيف أي CSV — لما يوصلك ملف من حد أو تصدير من منصة'
----
-
 # تنظيف أي CSV
 
 **الحالة:** ✅ متثبتة ومختبرة · **المسار:** `data/02-csv-clean` · **بيتطلب:** python3 · pandas

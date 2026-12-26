@@ -1,6 +1,6 @@
 ---
-name: montage-camera-motion
-description: 'Plan camera movement and zoom'
+name: camera-motion
+description: Plan camera movement and zoom
 ---
 
 # Camera motion

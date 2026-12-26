@@ -1,6 +1,6 @@
 ---
-name: montage-brand-guardian
-description: 'Keep visual brand consistency'
+name: brand-guardian
+description: Keep visual brand consistency
 ---
 
 # Brand Guardian

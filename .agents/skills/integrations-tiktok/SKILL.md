@@ -1,5 +1,5 @@
 ---
-name: integrations-tiktok
+name: integration-tiktok
 description: 'تيك توك — تجهيز ونشر يدوي'
 ---
 

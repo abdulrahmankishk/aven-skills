@@ -1,8 +1,3 @@
----
-name: antigravity-react-next-perf
-description: 'React & Next.js Perf'
----
-
 # React & Next.js Perf
 
 **الحالة:** 📄 · **الفئة:** Automation & DevOps · **المصدر:** vercel-labs/agent-skills · **الرخصة:** بلا رخصة · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

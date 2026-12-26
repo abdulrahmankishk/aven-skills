@@ -1,5 +1,5 @@
 ---
-name: integrations-google-calendar
+name: integration-google-calendar
 description: 'مواعيد المعاينة والاجتماعات على تقويم جوجل'
 ---
 

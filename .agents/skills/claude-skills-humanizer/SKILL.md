@@ -1,8 +1,3 @@
----
-name: claude-skills-humanizer
-description: 'Humanizer'
----
-
 # Humanizer
 
 **الحالة:** ✅ جاهزة للرفع على Claude · **المصدر:** blader/humanizer · **الرخصة:** MIT · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

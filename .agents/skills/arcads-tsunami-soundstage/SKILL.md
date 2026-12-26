@@ -1,6 +1,6 @@
 ---
 name: tsunami-soundstage
-description: 'Ready-to-use video prompt for the "tsunami on a film soundstage" shot: a wide behind-the-scenes take where a colossal steel door slams, a water tank heaves and a wave sweeps a miniature Paris while the crew scrambles. Use when the user wants this viral miniature-flood soundstage format, a practical-effects behind-the-scenes video, or asks for the tsunami soundstage prompt.'
+description: Ready-to-use video prompt for the "tsunami...
 ---
 
 # Tsunami Soundstage — Video Prompt
@@ -80,3 +80,6 @@ Looks like real behind-the-scenes phone footage shot from the back of a stage: f
 ## POSITIVE LOCKS
 
 The camera stays far back at the same 84° wide framing for the entire shot, with the foreground crew and the full city both in frame from first frame to last. Many crew members and their equipment stay visible throughout. The colossal steel door stands as the far end wall of the stage and stays clear of the water. The wave begins in the ocean beside the door and travels leftward along the tank across the frame for its whole run, its crest staying as tall as the tallest towers. Every building goes under in step with the arriving water front. The water that floods the stage floor comes over the tank's left side lip. All voices stay off-screen and no face speaks on camera.
+
+<!-- الوصف الكامل (الأصلي) -->
+Ready-to-use video prompt for the "tsunami on a film soundstage" shot: a wide behind-the-scenes take where a colossal steel door slams, a water tank heaves and a wave sweeps a miniature Paris while the crew scrambles. Use when the user wants this viral miniature-flood soundstage format, a practical-effects behind-the-scenes video, or asks for the tsunami soundstage prompt.

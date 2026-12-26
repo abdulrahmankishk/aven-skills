@@ -1,8 +1,3 @@
----
-name: antigravity-cloudflare-workers
-description: 'Cloudflare Workers'
----
-
 # Cloudflare Workers
 
 **الحالة:** ✅ · **الفئة:** Automation & DevOps · **المصدر:** cloudflare/skills · **الرخصة:** Apache-2.0 · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

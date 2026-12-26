@@ -1,8 +1,3 @@
----
-name: ops-verification-before-done
-description: 'التحقق قبل ما تقول «خلص»'
----
-
 # التحقق قبل ما تقول «خلص»
 
 **الحالة:** ✅ متثبتة · **الأصل:** `obra/superpowers` (MIT) — skill `verification-before-completion` · النسخة الكاملة في `vendor/superpowers/skills/verification-before-completion/`

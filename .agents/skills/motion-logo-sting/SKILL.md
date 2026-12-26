@@ -1,8 +1,3 @@
----
-name: motion-logo-sting
-description: 'انترو لوجو ٢ ثانية — بداية كل ريل — بصمة بصرية بتخلي'
----
-
 # انترو لوجو ٢ ثانية
 
 **الحالة:** 📄 موثقة · **المسار:** `motion/03-logo-sting` · **بيتطلب:** Remotion أو ffmpeg

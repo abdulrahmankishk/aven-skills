@@ -1,8 +1,3 @@
----
-name: psychology-influence
-description: 'التأثير — ٧ مبادئ Cialdini في البيع العقاري'
----
-
 # التأثير — ٧ مبادئ Cialdini في البيع العقاري
 
 **الحالة:** ✅ جاهزة · **المصدر:** Robert Cialdini، *Influence* (١٩٨٤/٢٠٢١) و*Pre-Suasion*.

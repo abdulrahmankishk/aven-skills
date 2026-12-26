@@ -1,6 +1,7 @@
 ---
-name: ecc-deep-research
-description: 'Multi-source deep research using firecrawl and exa'
+name: deep-research
+description: Multi-source deep research using firecrawl...
+license: MIT
 ---
 
 **الحالة:** ✅ جاهزة · **المصدر:** affaan-m/ECC (MIT) · **تاريخ السحب:** ٢٥ ديسمبر ٢٠٢٦
@@ -154,3 +155,6 @@ Each agent searches, reads sources, and returns findings. The main session synth
 "What's happening with the US housing market right now?"
 "Investigate the competitive landscape for AI code editors"
 ```
+
+<!-- الوصف الكامل (الأصلي) -->
+Multi-source deep research using firecrawl and exa MCPs. Searches the web, synthesizes findings, and delivers cited reports with source attribution. Use when the user wants thorough research on any topic with evidence and citations.

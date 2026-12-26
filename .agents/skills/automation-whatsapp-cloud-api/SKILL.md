@@ -1,8 +1,3 @@
----
-name: automation-whatsapp-cloud-api
-description: 'واتساب رسمي (Cloud API) — لو احتاج أتمتة رسائل واتساب'
----
-
 # واتساب رسمي (Cloud API)
 
 **الحالة:** 📄 موثقة (مجاني بحد) · **المسار:** `automation/03-whatsapp-cloud-api` · **بيتطلب:** Meta Business + رقم منفصل

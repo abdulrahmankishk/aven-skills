@@ -1,8 +1,3 @@
----
-name: marketing-carousel-instagram
-description: 'كاروسيل إنستجرام لعقار — لما تعرض عقار على'
----
-
 # كاروسيل إنستجرام لعقار
 
 **الحالة:** ✅ متثبتة ومختبرة · **المسار:** `marketing/01-carousel-instagram` · **بيتطلب:** python3 · Pillow · Cairo font · qrcode

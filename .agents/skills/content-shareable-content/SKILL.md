@@ -1,8 +1,3 @@
----
-name: content-shareable-content
-description: 'إيه اللي بيخلّي المحتوى يتشارك ويتحفظ'
----
-
 # إيه اللي بيخلّي المحتوى يتشارك ويتحفظ
 
 **الحالة:** ✅ جاهزة · **المصدر:** Jonah Berger، *Contagious* (STEPPS).

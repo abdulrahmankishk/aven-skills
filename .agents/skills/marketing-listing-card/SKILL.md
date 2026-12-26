@@ -1,8 +1,3 @@
----
-name: marketing-listing-card
-description: 'كارت عقار واحد + QR واتساب — لما تحتاج صورة واحدة'
----
-
 # كارت عقار واحد + QR واتساب
 
 **الحالة:** ✅ متثبتة ومختبرة · **المسار:** `marketing/02-listing-card` · **بيتطلب:** python3 · Pillow · qrcode

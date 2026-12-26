@@ -1,6 +1,6 @@
 ---
 name: amazon-listing-system
-description: 'Turn one product URL + one product photo into a full Amazon listing image set: research buyer angles, then generate Hero/Benefits/Ingredients/Lifestyle/Reviews images via Arcads.'
+description: Turn one product URL + one product photo...
 ---
 
 # Arcads Amazon Listing System
@@ -145,3 +145,6 @@ Run in parallel where possible.
 - You produce images only. The operator uploads to Amazon and reads winner data
   (Brand Analytics / Helium 10). Don't claim to deploy or read Amazon analytics.
 - If web research or Arcads generation fails, say so plainly and stop. Don't invent.
+
+<!-- الوصف الكامل (الأصلي) -->
+Turn one product URL + one product photo into a full Amazon listing image set: research buyer angles, then generate Hero/Benefits/Ingredients/Lifestyle/Reviews images via Arcads.

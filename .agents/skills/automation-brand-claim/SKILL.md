@@ -1,8 +1,3 @@
----
-name: automation-brand-claim
-description: 'توثيق براند Aven جوه ChatGPT (لو احتاجناه بعدين)'
----
-
 # توثيق براند Aven جوه ChatGPT (لو احتاجناه بعدين)
 
 **الحالة:** 📄 موثقة · **المصدر:** `vendor/Claim Your Brand Guide.pdf` (عبدالله درويش، ملخص صفحة مساعدة OpenAI لحد ٦ ديسمبر ٢٠٢٦) · **ببلاش**

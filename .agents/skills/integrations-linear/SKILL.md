@@ -1,5 +1,5 @@
 ---
-name: integrations-linear
+name: integration-linear
 description: 'مهام وتذاكر الفريق'
 ---
 

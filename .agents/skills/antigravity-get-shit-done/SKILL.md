@@ -1,8 +1,3 @@
----
-name: antigravity-get-shit-done
-description: 'Get Shit Done'
----
-
 # Get Shit Done
 
 **الحالة:** ✅ · **الفئة:** Vibe Coding · **المصدر:** gsd-build/get-shit-done · **الرخصة:** MIT · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

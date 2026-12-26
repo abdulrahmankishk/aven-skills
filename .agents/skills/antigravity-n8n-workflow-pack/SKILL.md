@@ -1,8 +1,3 @@
----
-name: antigravity-n8n-workflow-pack
-description: 'n8n Workflow Pack'
----
-
 # n8n Workflow Pack
 
 **الحالة:** ✅ · **الفئة:** Automation & DevOps · **المصدر:** czlonkowski/n8n-skills · **الرخصة:** MIT · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

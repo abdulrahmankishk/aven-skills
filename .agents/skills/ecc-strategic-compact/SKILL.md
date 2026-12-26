@@ -1,6 +1,7 @@
 ---
-name: ecc-strategic-compact
-description: 'Suggests manual context compaction at logical'
+name: strategic-compact
+description: Suggests manual context compaction at...
+license: MIT
 ---
 
 **الحالة:** ✅ جاهزة · **المصدر:** affaan-m/ECC (MIT) · **تاريخ السحب:** ٢٥ ديسمبر ٢٠٢٦
@@ -63,3 +64,6 @@ Project files and Git state remain available. Conversation details, previous too
 
 - [The Longform Guide](https://x.com/affaanmustafa/status/2014040193557471352) - Token optimization section
 - `continuous-learning` skill - Extracts patterns before session ends
+
+<!-- الوصف الكامل (الأصلي) -->
+Suggests manual context compaction at logical intervals to preserve context through task phases rather than arbitrary auto-compaction. Use when a session is approaching a context limit and a task phase is a natural place to compact.

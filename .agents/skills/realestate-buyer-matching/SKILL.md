@@ -1,8 +1,3 @@
----
-name: realestate-buyer-matching
-description: 'مطابقة طلب/عرض — لما حد ينشر «مطلوب شقة في التجمع ١٥٠'
----
-
 # مطابقة طلب/عرض
 
 **الحالة:** ✅ متثبتة ومختبرة · **المسار:** `realestate/04-buyer-matching`

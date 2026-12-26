@@ -1,6 +1,6 @@
 ---
 name: spy-competitor-ads
-description: Find and download competitor ads from the Meta Ad Library (video, image, or both). Invoke with /arcads:spy-competitor-ads or via another skill.
+description: Find and download competitor ads from the...
 ---
 
 # Spy Competitor Ads — Find & Download
@@ -426,3 +426,6 @@ The downstream skills (`arcads:clone-hook`, `arcads:clone-static-ad`) will ask f
 | `Bash` (`mv`) | Step 4 — move files from Downloads to `/tmp/` (`.mp4` for VIDEO, `.jpg`/`.png` for IMAGE, both for BOTH) |
 | `arcads:clone-hook` skill | Step 5 — chained for the selected video, passing the local `/tmp/spy-ad-*.mp4` path |
 | `arcads:clone-static-ad` skill | Step 5 — chained for the selected image, passing the local `/tmp/spy-ad-*.{jpg,png}` path |
+
+<!-- الوصف الكامل (الأصلي) -->
+Find and download competitor ads from the Meta Ad Library (video, image, or both). Invoke with /arcads:spy-competitor-ads or via another skill.

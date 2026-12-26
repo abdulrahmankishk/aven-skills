@@ -1,6 +1,6 @@
 ---
-name: montage-text-led-video
-description: 'Build kinetic text-led videos'
+name: text-led-video
+description: Build kinetic text-led videos
 ---
 
 # Text-led video

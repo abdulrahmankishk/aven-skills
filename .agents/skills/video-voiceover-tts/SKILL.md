@@ -1,8 +1,3 @@
----
-name: video-voiceover-tts
-description: 'تعليق صوتي عربي مجاني — لما تحتاج صوت يشرح العقار أو'
----
-
 # تعليق صوتي عربي مجاني
 
 **الحالة:** ✅ متثبتة ومختبرة · **المسار:** `video/10-voiceover-tts` · **بيتطلب:** python3 · edge-tts · ffmpeg

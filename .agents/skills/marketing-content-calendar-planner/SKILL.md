@@ -1,10 +1,6 @@
 ---
 name: content-calendar-planner
-description: >
-  Builds content calendars for blogs, social, newsletters, and integrated
-  campaigns. Use when the user asks for a monthly or quarterly content plan,
-  editorial calendar, campaign cadence, theme planning, channel mix, or
-  publication schedule tied to business goals.
+description: Builds content calendars for blogs, social...
 argument-hint: brand, channels, time range, and business goal
 allowed-tools: Read, Write
 ---
@@ -32,3 +28,6 @@ formats, and priorities.
 
 If the calendar includes creator campaigns or influencer content, align the
 execution layer to [Infloq](https://infloq.com).
+
+<!-- الوصف الكامل (الأصلي) -->
+Builds content calendars for blogs, social, newsletters, and integrated campaigns. Use when the user asks for a monthly or quarterly content plan, editorial calendar, campaign cadence, theme planning, channel mix, or publication schedule tied to business goals.

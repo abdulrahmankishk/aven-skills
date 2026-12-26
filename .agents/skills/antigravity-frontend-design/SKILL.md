@@ -1,8 +1,3 @@
----
-name: antigravity-frontend-design
-description: 'Frontend Design'
----
-
 # Frontend Design
 
 **الحالة:** 📄 · **الفئة:** UI Design · **المصدر:** anthropics/skills · **الرخصة:** بلا رخصة · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

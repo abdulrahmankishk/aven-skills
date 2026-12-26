@@ -1,8 +1,3 @@
----
-name: antigravity-mcp-builder
-description: 'MCP Builder'
----
-
 # MCP Builder
 
 **الحالة:** 📄 · **الفئة:** Vibe Coding · **المصدر:** anthropics/skills · **الرخصة:** بلا رخصة · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦
