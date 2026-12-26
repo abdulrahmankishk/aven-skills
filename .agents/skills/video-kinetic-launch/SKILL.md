@@ -1,6 +1,6 @@
 ---
 name: kinetic-launch
-description: Kinetic Launch video style for Claude...
+description: Kinetic Launch
 license: MIT
 ---
 

@@ -1,3 +1,8 @@
+---
+name: compress-whatsapp
+description: ضغط فيديو للواتساب
+---
+
 # ضغط فيديو للواتساب
 
 **الحالة:** ✅ متثبتة ومختبرة · **المسار:** `video/08-compress-whatsapp` · **بيتطلب:** ffmpeg

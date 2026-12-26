@@ -1,3 +1,8 @@
+---
+name: head-chef
+description: Head Chef
+---
+
 # Head Chef
 
 **الحالة:** ✅ جاهزة للرفع · **المصدر:** Serion89/head-chef · **الرخصة:** MIT · **تاريخ:** ٢٥ ديسمبر ٢٠٢٦

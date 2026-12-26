@@ -1,3 +1,8 @@
+---
+name: listing-flyer-pdf
+description: بروشور PDF للعقار
+---
+
 # بروشور PDF للعقار
 
 **الحالة:** ✅ متثبتة ومختبرة · **المسار:** `realestate/06-listing-flyer-pdf` · **بيتطلب:** python3 · WeasyPrint

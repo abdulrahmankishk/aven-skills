@@ -1,6 +1,6 @@
 ---
 name: 26-contagious
-description: استخدمها لعمل فكرة ريل أو صورة واتساب تستاهل...
+description: محتوى الناس تبعته لبعض
 license: MIT
 metadata:
   version: '1.0.0'

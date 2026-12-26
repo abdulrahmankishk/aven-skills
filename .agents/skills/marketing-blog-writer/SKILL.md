@@ -1,6 +1,6 @@
 ---
 name: blog-writer
-description: Writes SEO- and GEO-aware blog posts for any...
+description: Blog Writer
 argument-hint: topic, audience, keyword, and desired outcome
 allowed-tools: Read, Write
 ---

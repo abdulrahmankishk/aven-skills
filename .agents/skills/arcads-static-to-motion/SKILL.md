@@ -1,6 +1,6 @@
 ---
 name: static-to-motion
-description: Turn a finished static ad into short video...
+description: Static to Motion
 ---
 
 # Static to Motion

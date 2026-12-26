@@ -1,6 +1,6 @@
 ---
 name: localise-dub
-description: Localisation and dubbing editor for Claude...
+description: Localise and Dub
 license: MIT
 ---
 

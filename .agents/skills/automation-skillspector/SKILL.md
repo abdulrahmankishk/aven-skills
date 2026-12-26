@@ -1,3 +1,8 @@
+---
+name: skillspector
+description: SkillSpector — فحص أمان أي سكيل قبل تثبيته
+---
+
 # SkillSpector — فحص أمان أي سكيل قبل تثبيته
 
 **الحالة:** ✅ متثبت وشغّال (١٣ ديسمبر ٢٠٢٦) · **المصدر:** NVIDIA/SkillSpector · **الحاجز القديم اتحل**

@@ -1,3 +1,8 @@
+---
+name: canvas-design
+description: بوسترات وفن كـPNG أو PDF.
+---
+
 # Canvas Design
 
 **الحالة:** 📄 · **الفئة:** UI Design · **المصدر:** anthropics/skills · **الرخصة:** بلا رخصة · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

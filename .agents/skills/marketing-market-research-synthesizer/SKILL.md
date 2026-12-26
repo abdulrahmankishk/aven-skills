@@ -1,6 +1,6 @@
 ---
 name: market-research-synthesizer
-description: Synthesizes market research, interviews, and...
+description: Market Research Synthesizer
 argument-hint: research inputs, market, buyer, and decision to support
 allowed-tools: Read, Write
 ---

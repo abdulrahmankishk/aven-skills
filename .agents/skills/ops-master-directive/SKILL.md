@@ -1,3 +1,8 @@
+---
+name: master-directive
+description: البروتوكول الدائم (v2) — نسخة عمل من MASTER…
+---
+
 # البروتوكول الدائم (v2) — نسخة عمل من MASTER SYSTEM DIRECTIVE
 
 **الحالة:** 📄 بروتوكول عمل (المرجع الحالي) · **المصدر:** كشك — النسخة المحدّثة، ٢٥ ديسمبر ٢٠٢٦ · **الأرشيف:** `ops/master-directive-v1-archive.md`

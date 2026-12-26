@@ -1,3 +1,8 @@
+---
+name: tiktok-creative-center
+description: مركز إبداع تيك توك (مجاني)
+---
+
 # مركز إبداع تيك توك (مجاني)
 
 **الحالة:** 📄 موثقة (مجاني بدون حساب) · **المسار:** `social/03-tiktok-creative-center` · **بيتطلب:** متصفح

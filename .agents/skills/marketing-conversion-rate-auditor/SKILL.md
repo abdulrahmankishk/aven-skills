@@ -1,6 +1,6 @@
 ---
 name: conversion-rate-auditor
-description: Audits pages and funnels for conversion...
+description: Conversion Rate Auditor
 argument-hint: page URL, funnel stage, traffic source, and conversion action
 allowed-tools: Read, Write
 ---

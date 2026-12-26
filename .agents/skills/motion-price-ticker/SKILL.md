@@ -1,3 +1,8 @@
+---
+name: price-ticker
+description: موشن أسعار/أرقام
+---
+
 # موشن أسعار/أرقام
 
 **الحالة:** 📄 موثقة (كود) · **المسار:** `motion/02-price-ticker` · **بيتطلب:** Remotion أو ffmpeg drawtext

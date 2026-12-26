@@ -1,6 +1,6 @@
 ---
 name: community-growth-planner
-description: Plans community growth strategies for...
+description: Community Growth Planner
 argument-hint: community type, audience, growth goal, and moderation constraints
 allowed-tools: Read, Write
 ---

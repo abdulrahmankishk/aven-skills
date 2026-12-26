@@ -1,6 +1,6 @@
 ---
 name: hook-lab
-description: Hook Lab video-editing style for Claude...
+description: Hook Lab
 license: MIT
 ---
 

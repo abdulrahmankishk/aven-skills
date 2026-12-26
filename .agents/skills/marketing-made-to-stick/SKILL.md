@@ -1,6 +1,6 @@
 ---
 name: 27-made-to-stick
-description: استخدمها لمراجعة بيان، هوك لريل أو افتتاحية...
+description: بيان عقار سهل يتفهم ويتحفظ
 license: MIT
 metadata:
   version: '1.0.0'

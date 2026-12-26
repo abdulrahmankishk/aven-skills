@@ -1,3 +1,8 @@
+---
+name: ponytail
+description: Ponytail
+---
+
 # Ponytail
 
 **الحالة:** ✅ جاهزة للرفع · **المصدر:** DietrichGebert/ponytail · **الرخصة:** MIT · **تاريخ:** ٢٥ ديسمبر ٢٠٢٦

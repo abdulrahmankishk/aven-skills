@@ -1,3 +1,8 @@
+---
+name: remotion-captions
+description: ترجمة متحركة على الفيديو.
+---
+
 # Remotion Captions
 
 **الحالة:** 📄 · **الفئة:** Video Editing · **المصدر:** remotion-dev/skills · **الرخصة:** بلا رخصة · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

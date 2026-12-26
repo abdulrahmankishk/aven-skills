@@ -1,6 +1,6 @@
 ---
 name: internal-link-optimizer
-description: Optimizes internal linking across a website...
+description: Internal Link Optimizer
 argument-hint: site URL, sitemap URL, target pages, or internal linking goal
 allowed-tools: Read, Write
 ---

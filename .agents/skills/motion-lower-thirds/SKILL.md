@@ -1,3 +1,8 @@
+---
+name: lower-thirds
+description: شرائط الأسماء والزوايا (lower thirds)
+---
+
 # شرائط الأسماء والزوايا (lower thirds)
 
 **الحالة:** ✅ متثبتة (محتوى كامل + مراجع + سكربتات) · **المصدر:** iart-ai/motion-skills (MIT) · **تاريخ السحب:** ٢٥ ديسمبر ٢٠٢٦

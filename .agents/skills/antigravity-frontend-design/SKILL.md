@@ -1,3 +1,8 @@
+---
+name: frontend-design
+description: تصميم واجهات من غير «شكل الـAI العام».
+---
+
 # Frontend Design
 
 **الحالة:** 📄 · **الفئة:** UI Design · **المصدر:** anthropics/skills · **الرخصة:** بلا رخصة · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

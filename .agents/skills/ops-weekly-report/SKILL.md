@@ -1,3 +1,8 @@
+---
+name: weekly-report
+description: تقرير أسبوعي
+---
+
 # تقرير أسبوعي
 
 **الحالة:** ✅ متثبتة ومختبرة · **المسار:** `ops/01-weekly-report` · **بيتطلب:** python3 · pandas

@@ -1,3 +1,8 @@
+---
+name: n8n-official
+description: بناء وتصحيح ووركفلو n8n عبر MCP.
+---
+
 # n8n Official Skills
 
 **الحالة:** ✅ · **الفئة:** Automation & DevOps · **المصدر:** n8n-io/skills · **الرخصة:** Apache-2.0 · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

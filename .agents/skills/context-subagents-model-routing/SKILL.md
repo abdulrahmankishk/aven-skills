@@ -1,3 +1,8 @@
+---
+name: subagents-model-routing
+description: Subagents بموديل أرخص — توجيه الشغل الصغير…
+---
+
 # Subagents بموديل أرخص — توجيه الشغل الصغير لموديل صغير
 
 **الحالة:** ✅ شغال ومتحقق من توثيق Anthropic

@@ -1,6 +1,6 @@
 ---
 name: 25-storybrand-messaging
-description: استخدمها لما عايز تعريف Aven في البايو أو...
+description: رسالة Aven في جملة
 license: MIT
 metadata:
   version: '1.0.0'

@@ -1,6 +1,6 @@
 ---
 name: survey-question-designer
-description: Designs marketing, customer, and research...
+description: Survey Question Designer
 argument-hint: survey goal, audience, channel, and decision to inform
 allowed-tools: Read, Write
 ---

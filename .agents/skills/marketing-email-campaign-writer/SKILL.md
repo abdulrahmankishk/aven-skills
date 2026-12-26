@@ -1,6 +1,6 @@
 ---
 name: email-campaign-writer
-description: Writes email campaigns, sequences, and...
+description: Email Campaign Writer
 argument-hint: audience, offer, sequence type, and desired action
 allowed-tools: Read, Write
 ---

@@ -1,3 +1,8 @@
+---
+name: humanizer-arabic
+description: Humanizer عربي — تنضيف بصمة الكتابة الآلية
+---
+
 # Humanizer عربي — تنضيف بصمة الكتابة الآلية
 
 **الحالة:** ✅ متثبتة ومختبرة · **الأصل:** `blader/humanizer` v4.0.0 (MIT، ★٨٠ ألف) — النسخة الإنجليزية في `humanizer-en.md` · **السكربت:** `check_ar.py`

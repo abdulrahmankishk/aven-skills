@@ -1,6 +1,6 @@
 ---
 name: commit-message
-description: Generates conventional commit messages by...
+description: Commit Message Generator
   changes. Use when the user asks to commit, write a commit message, or
   mentions git commits.
 disable-model-invocation: true

@@ -1,6 +1,6 @@
 ---
 name: cinematic-ads
-description: Turn product photos plus a brief into a...
+description: Cinematic Ads for E-com
 ---
 
 # Cinematic Ads for E-com

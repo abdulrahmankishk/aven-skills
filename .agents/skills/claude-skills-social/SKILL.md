@@ -1,3 +1,8 @@
+---
+name: social
+description: فكرة واحدة → بوست أصلي لكل منصة
+---
+
 # Social
 
 **الحالة:** ✅ جاهزة للرفع على Claude · **المصدر:** coreyhaines31/marketingskills · **الرخصة:** MIT · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

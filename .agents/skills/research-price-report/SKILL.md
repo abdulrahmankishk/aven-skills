@@ -1,3 +1,8 @@
+---
+name: price-report
+description: تقرير أسعار المناطق
+---
+
 # تقرير أسعار المناطق
 
 **الحالة:** ✅ متثبتة ومختبرة · **المسار:** `research/01-price-report` · **بيتطلب:** python3 · pandas · matplotlib · openpyxl

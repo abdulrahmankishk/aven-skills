@@ -1,3 +1,8 @@
+---
+name: caption-arabic
+description: كابشن عربي بستايل Aven
+---
+
 # كابشن عربي بستايل Aven
 
 **الحالة:** ✅ متثبتة ومختبرة · **المسار:** `marketing/03-caption-arabic` · **بيتطلب:** مفيش — شغل كتابة

@@ -1,6 +1,6 @@
 ---
 name: omniflash-restyle
-description: Restyle a raw talking-head video into the...
+description: Arcads Omni Flash Restyle
 ---
 
 # Arcads Omni Flash Restyle

@@ -1,6 +1,6 @@
 ---
 name: partnership-outreach-writer
-description: Writes partnership outreach emails...
+description: Partnership Outreach Writer
 argument-hint: partner type, offer, value exchange, and objective
 allowed-tools: Read, Write
 ---

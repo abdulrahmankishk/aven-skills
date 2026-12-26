@@ -1,6 +1,6 @@
 ---
 name: sales-enablement-asset-writer
-description: Writes one-pagers, battlecards, call...
+description: Sales Enablement Asset Writer
 argument-hint: asset type, buyer, product, and sales objective
 allowed-tools: Read, Write
 ---

@@ -1,6 +1,6 @@
 ---
 name: collage-motion
-description: End-to-end Arcads-native pipeline for...
+description: Arcads Collage Motion
 ---
 
 # Arcads Collage Motion

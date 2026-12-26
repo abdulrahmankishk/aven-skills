@@ -1,3 +1,8 @@
+---
+name: webapp-testing
+description: يختبر واجهة الويب بـPlaywright.
+---
+
 # Webapp Testing
 
 **الحالة:** 📄 · **الفئة:** Vibe Coding · **المصدر:** anthropics/skills · **الرخصة:** بلا رخصة · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

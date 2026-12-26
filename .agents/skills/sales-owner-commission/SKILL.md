@@ -1,3 +1,8 @@
+---
+name: owner-commission
+description: التفاوض على العمولة مع المالك
+---
+
 # التفاوض على العمولة مع المالك
 
 **الحالة:** ✅ جاهزة · **المصادر:** Fisher & Ury *Getting to Yes* (مصالح مش مواقف) · Voss *Never Split the Difference* (التسمية).

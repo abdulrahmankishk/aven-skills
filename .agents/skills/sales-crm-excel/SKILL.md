@@ -1,3 +1,8 @@
+---
+name: crm-excel
+description: CRM إكسل جاهز
+---
+
 # CRM إكسل جاهز
 
 **الحالة:** ✅ متثبتة ومختبرة · **المسار:** `sales/06-crm-excel` · **بيتطلب:** python3 · openpyxl

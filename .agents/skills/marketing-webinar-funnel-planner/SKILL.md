@@ -1,6 +1,6 @@
 ---
 name: webinar-funnel-planner
-description: Plans webinar funnels including registration...
+description: Webinar Funnel Planner
 argument-hint: webinar topic, audience, offer, and timeline
 allowed-tools: Read, Write
 ---

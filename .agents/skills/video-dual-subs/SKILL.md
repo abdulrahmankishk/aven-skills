@@ -1,6 +1,6 @@
 ---
 name: dual-subs
-description: Dual Subs video-editing style for Claude...
+description: Dual Subs
 license: MIT
 ---
 

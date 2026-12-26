@@ -1,6 +1,6 @@
 ---
 name: landing-page-copywriter
-description: Writes and rewrites landing pages for...
+description: Landing Page Copywriter
 argument-hint: offer, audience, traffic source, and conversion goal
 allowed-tools: Read, Write
 ---

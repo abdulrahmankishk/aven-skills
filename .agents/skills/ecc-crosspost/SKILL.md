@@ -1,6 +1,6 @@
 ---
 name: crosspost
-description: Multi-platform content distribution across...
+description: Crosspost
 license: MIT
 ---
 

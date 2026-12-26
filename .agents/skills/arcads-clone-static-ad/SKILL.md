@@ -1,6 +1,6 @@
 ---
 name: clone-static-ad
-description: Clone a static (image) ad for the user's...
+description: Static Ad Cloner
 ---
 
 # Static Ad Cloner

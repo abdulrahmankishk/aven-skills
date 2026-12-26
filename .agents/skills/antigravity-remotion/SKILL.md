@@ -1,3 +1,8 @@
+---
+name: remotion
+description: فيديوهات بكود React.
+---
+
 # Remotion
 
 **الحالة:** 📄 · **الفئة:** Video Editing · **المصدر:** remotion-dev/skills · **الرخصة:** بلا رخصة · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

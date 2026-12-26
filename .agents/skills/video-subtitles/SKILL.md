@@ -1,3 +1,8 @@
+---
+name: subtitles
+description: سبتايتل عربي محروق
+---
+
 # سبتايتل عربي محروق
 
 **الحالة:** ✅ متثبتة ومختبرة · **المسار:** `video/06-subtitles` · **بيتطلب:** python3 · pysubs2 · ffmpeg

@@ -1,3 +1,8 @@
+---
+name: compact-and-clear
+description: /compact و auto-compact و /clear — إدارة…
+---
+
 # /compact و auto-compact و /clear — إدارة الـcontext نفسه
 
 **الحالة:** ✅ شغال ومتحقق من توثيق Anthropic

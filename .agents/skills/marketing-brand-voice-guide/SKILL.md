@@ -1,6 +1,6 @@
 ---
 name: brand-voice-guide
-description: Defines brand voice, tone principles...
+description: Brand Voice Guide
 argument-hint: brand, audience, positioning, and desired tone
 allowed-tools: Read, Write
 ---

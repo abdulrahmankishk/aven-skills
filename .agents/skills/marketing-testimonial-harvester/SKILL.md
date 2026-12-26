@@ -1,6 +1,6 @@
 ---
 name: testimonial-harvester
-description: Designs testimonial collection workflows...
+description: Testimonial Harvester
 argument-hint: customer type, product, proof goal, and use case
 allowed-tools: Read, Write
 ---

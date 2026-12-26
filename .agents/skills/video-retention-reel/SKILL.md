@@ -1,6 +1,6 @@
 ---
 name: retention-reel
-description: Professional retention editor for...
+description: Retention Reel
 license: MIT
 ---
 

@@ -1,3 +1,8 @@
+---
+name: whatsapp-first-contact
+description: whatsapp first contact
+---
+
 # أول رسالة واتساب + متابعة ٣ أيام
 
 **الحالة:** ✅ جاهزة · **المصدر:** مزيج من *Gap Selling* (السؤال قبل العرض) و*Influence* (Cialdini — الالتزام والاتساق) بصياغة مصرية.

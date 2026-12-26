@@ -1,3 +1,8 @@
+---
+name: viewing-checklist
+description: تشيك ليست المعاينة
+---
+
 # تشيك ليست المعاينة
 
 **الحالة:** ✅ متثبتة ومختبرة · **المسار:** `sales/04-viewing-checklist` · **بيتطلب:** WeasyPrint

@@ -1,6 +1,6 @@
 ---
 name: ugc-ad-kit
-description: UGC Ad Kit video-editing style for Claude...
+description: UGC Ad Kit
 license: MIT
 ---
 

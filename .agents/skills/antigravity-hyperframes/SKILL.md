@@ -1,3 +1,8 @@
+---
+name: hyperframes
+description: HTML → موشن جرافيك وMP4.
+---
+
 # HyperFrames
 
 **الحالة:** 📄 · **الفئة:** Video Editing · **المصدر:** heygen-com/hyperframes · **الرخصة:** Apache-2.0 · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

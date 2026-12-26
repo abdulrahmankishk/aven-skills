@@ -1,3 +1,8 @@
+---
+name: theme-factory
+description: شكل واحد متماسك على السلايدات والملفات
+---
+
 # Theme Factory
 
 **الحالة:** ✅ جاهزة للرفع على Claude · **المصدر:** anthropics/skills · **الرخصة:** Apache-2.0 · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

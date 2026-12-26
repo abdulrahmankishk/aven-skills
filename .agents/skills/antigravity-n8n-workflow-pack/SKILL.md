@@ -1,3 +1,8 @@
+---
+name: n8n-workflow-pack
+description: أنماط n8n للإنتاج والسيلف-هوستنج.
+---
+
 # n8n Workflow Pack
 
 **الحالة:** ✅ · **الفئة:** Automation & DevOps · **المصدر:** czlonkowski/n8n-skills · **الرخصة:** MIT · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

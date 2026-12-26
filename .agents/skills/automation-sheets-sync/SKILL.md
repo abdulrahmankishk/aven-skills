@@ -1,3 +1,8 @@
+---
+name: sheets-sync
+description: مزامنة جوجل شيت
+---
+
 # مزامنة جوجل شيت
 
 **الحالة:** 📄 موثقة (عندنا أدوات جاهزة) · **المسار:** `automation/04-sheets-sync` · **بيتطلب:** Google Sheets

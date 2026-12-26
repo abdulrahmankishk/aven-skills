@@ -1,3 +1,8 @@
+---
+name: photo-slideshow
+description: سلايدشو صور بموسيقى
+---
+
 # سلايدشو صور بموسيقى
 
 **الحالة:** ✅ متثبتة ومختبرة · **المسار:** `video/09-photo-slideshow` · **بيتطلب:** ffmpeg

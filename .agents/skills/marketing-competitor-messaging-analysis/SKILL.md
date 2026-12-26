@@ -1,6 +1,6 @@
 ---
 name: competitor-messaging-analysis
-description: Analyzes how competitors position themselves...
+description: Competitor Messaging Analysis
 argument-hint: company, competitors, page URLs, and market category
 allowed-tools: Read, Write
 ---

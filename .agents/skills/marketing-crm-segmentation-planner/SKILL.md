@@ -1,6 +1,6 @@
 ---
 name: crm-segmentation-planner
-description: Plans CRM segments for lifecycle campaigns...
+description: CRM Segmentation Planner
 argument-hint: data available, lifecycle goal, and messaging use case
 allowed-tools: Read, Write
 ---

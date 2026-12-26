@@ -1,6 +1,6 @@
 ---
 name: creator-search
-description: Converts a campaign brief into a practical...
+description: Creator Search
 argument-hint: niche, audience, geography, platform, and campaign goal
 allowed-tools: Read, Write
 ---

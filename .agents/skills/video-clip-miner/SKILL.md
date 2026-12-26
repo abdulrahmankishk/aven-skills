@@ -1,6 +1,6 @@
 ---
 name: clip-miner
-description: Clip Miner video-editing style for Claude...
+description: Clip Miner
 license: MIT
 ---
 

@@ -1,3 +1,8 @@
+---
+name: price-objection
+description: الرد على «غالي» و«هستشير» و«هبعتلك»
+---
+
 # الرد على «غالي» و«هستشير» و«هبعتلك»
 
 **الحالة:** ✅ جاهزة · **المصادر:** Chris Voss *Never Split the Difference* (٢٠١٦) للتفاوض · Keenan *Gap Selling* لإعادة التأطير · Alex Hormozi *$100M Offers* لبناء القيمة.

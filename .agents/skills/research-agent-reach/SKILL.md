@@ -1,3 +1,8 @@
+---
+name: agent-reach
+description: Agent-Reach — إنترنت للـAgent: يوتيوب ·…
+---
+
 # Agent-Reach — إنترنت للـAgent: يوتيوب · GitHub · Reddit · Bilibili · X
 
 **الحالة:** 📄 (مرجع — محتاج تثبيت محلي قبل الاستخدام)

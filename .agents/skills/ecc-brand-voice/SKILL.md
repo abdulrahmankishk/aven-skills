@@ -1,6 +1,6 @@
 ---
 name: brand-voice
-description: Build a source-derived writing style profile...
+description: Brand Voice
 license: MIT
 ---
 

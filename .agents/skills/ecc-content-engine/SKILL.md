@@ -1,6 +1,6 @@
 ---
 name: content-engine
-description: Create platform-native content systems for...
+description: Content Engine
 license: MIT
 ---
 

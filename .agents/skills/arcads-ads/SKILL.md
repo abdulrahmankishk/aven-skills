@@ -1,6 +1,6 @@
 ---
 name: ads
-description: Arcads ads skill — understand the user''s...
+description: Arcads Ads — understand the goal, research…
 category: ads
 version: 2.0.0
 author: Arcads

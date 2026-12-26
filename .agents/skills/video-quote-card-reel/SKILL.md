@@ -1,6 +1,6 @@
 ---
 name: quote-card-reel
-description: Quote Card Reel video-editing style for...
+description: Quote Card Reel
 license: MIT
 ---
 

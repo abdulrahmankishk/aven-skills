@@ -1,6 +1,6 @@
 ---
 name: win-loss-analysis
-description: Analyzes won and lost deals to identify...
+description: Win Loss Analysis
 argument-hint: deal notes, segment, competitors, and decision goal
 allowed-tools: Read, Write
 ---

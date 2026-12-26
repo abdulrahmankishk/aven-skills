@@ -1,6 +1,6 @@
 ---
 name: real-estate-montage-styles
-description: Instagram & GitHub real estate Reel editing...
+description: Real Estate Montage & Motion Graphics Styles…
 ---
 
 # Real Estate Montage & Motion Graphics Styles (Instagram + GitHub 2026)

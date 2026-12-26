@@ -1,6 +1,6 @@
 ---
 name: video-director
-description: The boss of all Video Studio skills: give it...
+description: Video Director
 license: MIT
 ---
 

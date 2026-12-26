@@ -1,3 +1,8 @@
+---
+name: before-after
+description: قبل/بعد بمسحة
+---
+
 # قبل/بعد بمسحة
 
 **الحالة:** ✅ متثبتة ومختبرة · **المسار:** `video/03-before-after` · **بيتطلب:** ffmpeg

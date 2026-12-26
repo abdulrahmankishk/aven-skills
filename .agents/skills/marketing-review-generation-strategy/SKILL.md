@@ -1,6 +1,6 @@
 ---
 name: review-generation-strategy
-description: Plans review acquisition systems, customer...
+description: Review Generation Strategy
 argument-hint: product or service, audience, review channel, and goal
 allowed-tools: Read, Write
 ---

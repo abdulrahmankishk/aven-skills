@@ -1,6 +1,6 @@
 ---
 name: customer-persona-builder
-description: Builds customer personas for messaging...
+description: Customer Persona Builder
 argument-hint: product, market, customer type, and buying context
 allowed-tools: Read, Write
 ---

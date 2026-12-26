@@ -1,6 +1,6 @@
 ---
 name: ad-copy-generator
-description: Generates paid ad copy for Meta, Google...
+description: Ad Copy Generator
 argument-hint: offer, audience, platform, and objective
 allowed-tools: Read, Write
 ---

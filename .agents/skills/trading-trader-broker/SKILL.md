@@ -1,6 +1,6 @@
 ---
 name: trader-broker
-description: Order Executor. Sends approved orders to...
+description: trader-broker
 argument-hint: "[order number]"
 ---
 

@@ -1,3 +1,8 @@
+---
+name: ui-ux-pro-max
+description: ستايلات وپاليتات وخطوط لأي ستاك.
+---
+
 # UI/UX Pro Max
 
 **الحالة:** ✅ · **الفئة:** UI Design · **المصدر:** nextlevelbuilder/ui-ux-pro-max-skill · **الرخصة:** MIT · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

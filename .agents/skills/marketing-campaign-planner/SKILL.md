@@ -1,6 +1,6 @@
 ---
 name: campaign-planner
-description: Creates a structured influencer or creator...
+description: Campaign Planner
 argument-hint: brand, campaign goal, budget, timing, and target audience
 allowed-tools: Read, Write
 ---

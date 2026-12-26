@@ -1,6 +1,6 @@
 ---
 name: article-writing
-description: Write articles, guides, blog posts...
+description: Article Writing
 license: MIT
 ---
 

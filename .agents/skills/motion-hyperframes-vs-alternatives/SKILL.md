@@ -1,3 +1,8 @@
+---
+name: hyperframes-vs-alternatives
+description: HyperFrames والبدائل — مقارنة عملية
+---
+
 # HyperFrames والبدائل — مقارنة عملية
 
 **الحالة:** 📄 مرجع · آخر تحقق: ١٣ ديسمبر ٢٠٢٦ (من صفحة المستودع والـREADME الرسمي)

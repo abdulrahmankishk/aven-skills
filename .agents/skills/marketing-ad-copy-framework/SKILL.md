@@ -1,3 +1,8 @@
+---
+name: ad-copy-framework
+description: كتابة إعلان عقاري بيبيع (فرايموركس)
+---
+
 # كتابة إعلان عقاري بيبيع (فرايموركس)
 
 **الحالة:** ✅ جاهزة · **المصادر:** Eugene Schwartz *Breakthrough Advertising* (١٩٦٦) — مراحل الوعي · Drew Eric Whitman *Cashvertising* — الدوافع · Seth Godin *This Is Marketing* — الاختيار مش الإقناع.

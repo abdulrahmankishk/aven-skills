@@ -1,3 +1,8 @@
+---
+name: copywriting
+description: كتابة وإعادة كتابة كوبي الصفحة والإعلان.
+---
+
 # Copywriting
 
 **الحالة:** ✅ · **الفئة:** Marketing · **المصدر:** coreyhaines31/marketingskills · **الرخصة:** MIT · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

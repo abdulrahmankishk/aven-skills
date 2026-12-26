@@ -1,3 +1,8 @@
+---
+name: docker
+description: بناء واختبار وتحسين الحاويات.
+---
+
 # Docker Skills
 
 **الحالة:** ✅ · **الفئة:** Automation & DevOps · **المصدر:** docker/skills · **الرخصة:** Apache-2.0 · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

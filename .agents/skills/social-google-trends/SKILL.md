@@ -1,3 +1,8 @@
+---
+name: google-trends
+description: جوجل ترندز بالكود (pytrends)
+---
+
 # جوجل ترندز بالكود (pytrends)
 
 **الحالة:** ✅ متثبتة ومختبرة · **المسار:** `social/02-google-trends` · **بيتطلب:** python3 · pytrends

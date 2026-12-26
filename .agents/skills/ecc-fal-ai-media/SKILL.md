@@ -1,6 +1,6 @@
 ---
 name: fal-ai-media
-description: Unified media generation via fal.ai MCP...
+description: fal.ai Media Generation
 license: MIT
 ---
 

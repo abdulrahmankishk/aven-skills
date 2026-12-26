@@ -1,6 +1,6 @@
 ---
 name: event-promotion-planner
-description: Plans promotion for virtual and in-person...
+description: Event Promotion Planner
 argument-hint: event type, audience, channels, and attendance goal
 allowed-tools: Read, Write
 ---

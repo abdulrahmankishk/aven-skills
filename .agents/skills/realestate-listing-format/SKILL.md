@@ -1,3 +1,8 @@
+---
+name: listing-format
+description: فورم البيان بتاعه
+---
+
 # فورم البيان بتاعه
 
 **الحالة:** 📄 مرجع · **المسار:** `realestate/01-listing-format` · **بيتطلب:** مفيش

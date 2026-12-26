@@ -1,3 +1,8 @@
+---
+name: shareable-content
+description: - الجداول (أسعار/مقارنات) بتتحفظ للرجوع.
+---
+
 # إيه اللي بيخلّي المحتوى يتشارك ويتحفظ
 
 **الحالة:** ✅ جاهزة · **المصدر:** Jonah Berger، *Contagious* (STEPPS).

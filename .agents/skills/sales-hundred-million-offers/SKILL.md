@@ -1,6 +1,6 @@
 ---
 name: 19-hundred-million-offers
-description: استخدمها لو العميل مش شايف قيمة خدمة الوساطة...
+description: عرض خدمة وساطة من غير خصم تلقائي
 license: MIT
 metadata:
   version: '1.0.0'

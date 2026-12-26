@@ -1,6 +1,6 @@
 ---
 name: testimonial-card
-description: Testimonial Card video style for Claude: A...
+description: Testimonial Card
 license: MIT
 ---
 

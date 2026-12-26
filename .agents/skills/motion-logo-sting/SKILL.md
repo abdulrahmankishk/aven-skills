@@ -1,3 +1,8 @@
+---
+name: logo-sting
+description: انترو لوجو ٢ ثانية
+---
+
 # انترو لوجو ٢ ثانية
 
 **الحالة:** 📄 موثقة · **المسار:** `motion/03-logo-sting` · **بيتطلب:** Remotion أو ffmpeg

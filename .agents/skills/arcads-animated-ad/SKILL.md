@@ -1,6 +1,6 @@
 ---
 name: animated-ad
-description: Converts a product, offer, or raw ad script...
+description: Arcads Animated Ad Skill (Vox-style, Arcads…
 ---
 
 # Arcads Animated Ad Skill (Vox-style, Arcads Seedance 2.0)

@@ -1,6 +1,6 @@
 ---
 name: trader-budget
-description: Budget Manager. Sizes every position to your...
+description: trader-budget
 argument-hint: "[budget in dollars]"
 ---
 

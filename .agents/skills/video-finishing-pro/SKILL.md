@@ -1,6 +1,6 @@
 ---
 name: finishing-pro
-description: Finishing editor for Claude: takes any...
+description: Finishing Pro
 license: MIT
 ---
 

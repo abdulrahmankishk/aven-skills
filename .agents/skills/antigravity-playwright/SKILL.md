@@ -1,3 +1,8 @@
+---
+name: playwright
+description: يشغّل براوزر ويتعامل مع صفحة زي مستخدم حقيقي.
+---
+
 # Playwright Skill
 
 **الحالة:** ✅ · **الفئة:** Vibe Coding · **المصدر:** lackeyjb/playwright-skill · **الرخصة:** MIT · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

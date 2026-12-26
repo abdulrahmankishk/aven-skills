@@ -1,6 +1,6 @@
 ---
 name: 24-obviously-awesome-positioning
-description: استخدمها عشان تحدد Aven بتخدم مين وإيه اللي...
+description: تمركز Aven Properties
 license: MIT
 metadata:
   version: '1.0.0'

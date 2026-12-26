@@ -1,7 +1,7 @@
 ---
 **الحالة:** ✅ متثبتة ومختبرة · **المسار:** `motion/09-goal-motion-analysis` · **بيتطلب:** opencv-contrib 4.10 + ffmpeg
 name: "goal-motion-analysis-video"
-description: Turn a football goal clip into a...
+description: تحليل هدف بالموشن (بدون إيقاف الفيديو)
 ---
 
 # تحليل هدف بالموشن (بدون إيقاف الفيديو)

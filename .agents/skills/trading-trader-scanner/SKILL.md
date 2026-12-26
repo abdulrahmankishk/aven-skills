@@ -1,6 +1,6 @@
 ---
 name: trader-scanner
-description: Chart Scanner. Scans thousands of charts for...
+description: trader-scanner
 argument-hint: "[universe | daily | orb] [--at HH:MM]"
 ---
 

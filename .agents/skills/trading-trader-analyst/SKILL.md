@@ -1,6 +1,6 @@
 ---
 name: trader-analyst
-description: The Earnings Analyst. Reads a company's...
+description: trader-analyst
 argument-hint: "[tickers]"
 ---
 

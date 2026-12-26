@@ -1,6 +1,6 @@
 ---
 name: keyword-cluster-builder
-description: Builds keyword clusters, topic groups, and...
+description: Keyword Cluster Builder
 argument-hint: seed keyword, market, audience, and content goal
 allowed-tools: Read, Write
 ---

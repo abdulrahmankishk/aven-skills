@@ -1,6 +1,6 @@
 ---
 name: content-optimizer
-description: Improves existing website, landing page...
+description: Content Optimizer
 argument-hint: page URL or copy plus the optimization goal
 allowed-tools: Read, Write
 ---

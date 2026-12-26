@@ -1,3 +1,8 @@
+---
+name: n8n-recipes
+description: أتمتة بـn8n (self-hosted مجاني)
+---
+
 # أتمتة بـn8n (self-hosted مجاني)
 
 **الحالة:** ⚙️ محتاجة سيرفر (مجانية) · **المسار:** `automation/01-n8n-recipes` · **بيتطلب:** n8n · سيرفر ١GB رام

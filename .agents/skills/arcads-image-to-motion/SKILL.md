@@ -1,6 +1,6 @@
 ---
 name: image-to-motion
-description: Turn any still image into a professional...
+description: Image → Motion Graphic
 ---
 
 # Image → Motion Graphic

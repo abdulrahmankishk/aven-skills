@@ -1,6 +1,6 @@
 ---
 name: trader-alerts
-description: Price Alerts. Rings when a price, a stop or...
+description: trader-alerts
 argument-hint: "[ticker] [price]"
 ---
 

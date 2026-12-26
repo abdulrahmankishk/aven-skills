@@ -1,6 +1,6 @@
 ---
 name: offer-positioning
-description: Clarifies and sharpens the positioning of a...
+description: Offer Positioning
 argument-hint: product or service, target customer, and business goal
 allowed-tools: Read, Write
 ---

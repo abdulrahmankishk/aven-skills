@@ -1,3 +1,8 @@
+---
+name: output-styles-concise
+description: Output Styles — خلي الرد مختصر من غير ما…
+---
+
 # Output Styles — خلي الرد مختصر من غير ما تطلب كل مرة
 
 **الحالة:** ✅ شغال ومتحقق من توثيق Anthropic

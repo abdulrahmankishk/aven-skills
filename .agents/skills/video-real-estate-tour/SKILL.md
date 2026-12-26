@@ -1,6 +1,6 @@
 ---
 name: real-estate-tour
-description: Real-estate tour editor for Claude: turns...
+description: Real Estate Tour
 license: MIT
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: upsell-cross-sell-writer
-description: Writes upsell and cross-sell messaging for...
+description: Upsell Cross-Sell Writer
 argument-hint: current plan, target upgrade, customer context, and channel
 allowed-tools: Read, Write
 ---

@@ -1,3 +1,8 @@
+---
+name: frontend-slides
+description: سلايدات HTML متحركة.
+---
+
 # Frontend Slides
 
 **الحالة:** ✅ · **الفئة:** UI Design · **المصدر:** zarazhangrui/frontend-slides · **الرخصة:** MIT · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

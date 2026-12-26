@@ -1,3 +1,8 @@
+---
+name: buyer-matching
+description: مطابقة طلب/عرض
+---
+
 # مطابقة طلب/عرض
 
 **الحالة:** ✅ متثبتة ومختبرة · **المسار:** `realestate/04-buyer-matching`

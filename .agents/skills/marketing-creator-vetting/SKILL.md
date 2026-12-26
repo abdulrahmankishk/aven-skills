@@ -1,6 +1,6 @@
 ---
 name: creator-vetting
-description: Evaluates creators for audience fit...
+description: Creator Vetting
 argument-hint: creator profile, campaign type, and evaluation goal
 allowed-tools: Read, Write
 ---

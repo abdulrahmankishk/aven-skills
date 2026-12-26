@@ -1,6 +1,6 @@
 ---
 name: press-release-writer
-description: Writes press releases for launches...
+description: Press Release Writer
 argument-hint: announcement, audience, date, and key proof points
 allowed-tools: Read, Write
 ---

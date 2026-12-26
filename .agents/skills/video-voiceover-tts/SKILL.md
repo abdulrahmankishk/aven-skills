@@ -1,3 +1,8 @@
+---
+name: voiceover-tts
+description: تعليق صوتي عربي مجاني
+---
+
 # تعليق صوتي عربي مجاني
 
 **الحالة:** ✅ متثبتة ومختبرة · **المسار:** `video/10-voiceover-tts` · **بيتطلب:** python3 · edge-tts · ffmpeg

@@ -1,6 +1,6 @@
 ---
 name: 28-predictable-revenue
-description: استخدمها لتقسيم وقت جلب الليدز عن التأهيل...
+description: متابعة الليدز بالموبايل والواتساب
 license: MIT
 metadata:
   version: '1.0.0'

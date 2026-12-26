@@ -1,3 +1,8 @@
+---
+name: claude-code-router
+description: Claude Code Router — توجيه الطلبات لموديلات…
+---
+
 # Claude Code Router — توجيه الطلبات لموديلات ومزوّدين مختلفين
 
 **الحالة:** ⚙️ (أداة — محتاجة تثبيت محلي)

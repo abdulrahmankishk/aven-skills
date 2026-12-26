@@ -1,6 +1,6 @@
 ---
 name: product-spotlight
-description: Product Spotlight video style for Claude...
+description: Product Spotlight
 license: MIT
 ---
 

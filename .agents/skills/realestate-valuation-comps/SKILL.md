@@ -1,3 +1,8 @@
+---
+name: valuation-comps
+description: تسعير بالمقارنة
+---
+
 # تسعير بالمقارنة
 
 **الحالة:** ✅ متثبتة ومختبرة · **المسار:** `realestate/03-valuation-comps` · **بيتطلب:** python3 · pandas

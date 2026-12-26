@@ -1,3 +1,8 @@
+---
+name: six-token-habits
+description: 6 عادات بتوفّر توكنز في Claude (من ريل…
+---
+
 # 6 عادات بتوفّر توكنز في Claude (من ريل @walidsagents)
 
 **الحالة:** ✅ · **المصدر:** ريل 17 ديسمبر 2026 — https://www.instagram.com/reel/DhDlEtfhM2d/

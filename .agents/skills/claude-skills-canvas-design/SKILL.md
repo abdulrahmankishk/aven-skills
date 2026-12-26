@@ -1,3 +1,8 @@
+---
+name: canvas-design
+description: بوسترات وجرافيك PNG/PDF بتصميم متماسك
+---
+
 # Canvas Design
 
 **الحالة:** ✅ جاهزة للرفع على Claude · **المصدر:** anthropics/skills · **الرخصة:** Apache-2.0 · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

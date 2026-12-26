@@ -1,6 +1,6 @@
 ---
 name: tsunami-soundstage
-description: Ready-to-use video prompt for the "tsunami...
+description: Tsunami Soundstage — Video Prompt
 ---
 
 # Tsunami Soundstage — Video Prompt

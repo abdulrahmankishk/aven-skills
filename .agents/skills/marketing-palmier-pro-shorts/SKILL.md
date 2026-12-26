@@ -1,6 +1,6 @@
 ---
 name: palmier-pro-shorts
-description: Vertical short-form video editing workflow...
+description: Palmier Pro Shorts Editor — 9:16 Vertical
 ---
  
 # Palmier Pro Shorts Editor — 9:16 Vertical

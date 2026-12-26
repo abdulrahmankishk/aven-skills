@@ -1,6 +1,6 @@
 ---
 name: seo-content-brief
-description: Creates SEO content briefs with search...
+description: SEO Content Brief
 argument-hint: topic, keyword, audience, and conversion goal
 allowed-tools: Read, Write
 ---

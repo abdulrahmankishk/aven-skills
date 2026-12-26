@@ -1,3 +1,8 @@
+---
+name: doctor-prompt-audit
+description: /doctor prompt-audit — مراجعة تعليماتك…
+---
+
 # /doctor prompt-audit — مراجعة تعليماتك القديمة في Claude Code
 
 **الحالة:** ✅ (أمر رسمي جوه Claude Code — مش محتاج أي إعداد)

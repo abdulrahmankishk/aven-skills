@@ -1,6 +1,6 @@
 ---
 name: market-research
-description: Conduct market research, competitive...
+description: Market Research
 license: MIT
 ---
 

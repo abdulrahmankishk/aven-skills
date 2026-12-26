@@ -1,6 +1,6 @@
 ---
 name: backlink-optimizer
-description: Optimizes backlink strategy, outreach...
+description: Backlink Optimizer
 argument-hint: domain, target pages, competitors, and backlink goal
 allowed-tools: Read, Write
 ---

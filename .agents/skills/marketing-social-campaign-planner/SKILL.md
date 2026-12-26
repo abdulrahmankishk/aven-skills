@@ -1,6 +1,6 @@
 ---
 name: social-campaign-planner
-description: Plans social media campaigns across organic...
+description: Social Campaign Planner
 argument-hint: campaign goal, platforms, audience, and timeline
 allowed-tools: Read, Write
 ---

@@ -1,6 +1,6 @@
 ---
 name: marketing-kpi-dashboard-planner
-description: Designs KPI dashboards, reporting views, and...
+description: Marketing KPI Dashboard Planner
 argument-hint: channels, funnel stage, stakeholders, and reporting goal
 allowed-tools: Read, Write
 ---

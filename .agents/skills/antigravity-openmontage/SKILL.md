@@ -1,3 +1,8 @@
+---
+name: openmontage
+description: نظام إنتاج فيديو بالـAI agents.
+---
+
 # Video Edit (OpenMontage)
 
 **الحالة:** 📄 · **الفئة:** Video Editing · **المصدر:** calesthio/OpenMontage · **الرخصة:** AGPL-3.0 + مدفوع · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

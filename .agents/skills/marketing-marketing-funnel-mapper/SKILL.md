@@ -1,6 +1,6 @@
 ---
 name: marketing-funnel-mapper
-description: Maps acquisition, nurture, conversion, and...
+description: Marketing Funnel Mapper
 argument-hint: product, audience, channels, and funnel goal
 allowed-tools: Read, Write
 ---

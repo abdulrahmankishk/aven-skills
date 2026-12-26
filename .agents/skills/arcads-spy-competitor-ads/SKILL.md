@@ -1,6 +1,6 @@
 ---
 name: spy-competitor-ads
-description: Find and download competitor ads from the...
+description: Spy Competitor Ads — Find & Download
 ---
 
 # Spy Competitor Ads — Find & Download

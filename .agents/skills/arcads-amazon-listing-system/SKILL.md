@@ -1,6 +1,6 @@
 ---
 name: amazon-listing-system
-description: Turn one product URL + one product photo...
+description: Arcads Amazon Listing System
 ---
 
 # Arcads Amazon Listing System

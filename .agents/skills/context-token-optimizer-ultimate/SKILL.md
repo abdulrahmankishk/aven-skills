@@ -1,3 +1,8 @@
+---
+name: token-optimizer-ultimate
+description: وضع «صفر كلام»: كل المخرجات JSON مصغّر
+---
+
 # Token Optimizer — Ultimate
 
 **الحالة:** ✅ جاهزة للرفع · **المصدر:** KINGSTAR-OMEGA/claude-token-optimizer · **الرخصة:** MIT · **تاريخ:** ٢٥ ديسمبر ٢٠٢٦

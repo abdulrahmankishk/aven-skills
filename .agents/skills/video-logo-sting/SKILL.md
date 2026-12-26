@@ -1,6 +1,6 @@
 ---
 name: logo-sting
-description: Logo Sting video style for Claude: A 3-6...
+description: Logo Sting
 license: MIT
 ---
 

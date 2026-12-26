@@ -1,6 +1,6 @@
 ---
 name: video-editing
-description: AI-assisted video editing workflows for...
+description: Video Editing
 license: MIT
 ---
 

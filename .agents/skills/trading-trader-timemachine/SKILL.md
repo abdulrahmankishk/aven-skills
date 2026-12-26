@@ -1,6 +1,6 @@
 ---
 name: trader-timemachine
-description: Time Machine. Replays every possible outcome...
+description: trader-timemachine
 argument-hint: "[path to plan.json, or TICKER]"
 ---
 

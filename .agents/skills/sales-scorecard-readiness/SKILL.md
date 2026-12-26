@@ -1,6 +1,6 @@
 ---
 name: 18-scorecard-readiness
-description: استخدمها عشان ترتب متابعة العملاء بمقياس...
+description: اختبار جاهزية للمعاينة
 license: MIT
 metadata:
   version: '1.0.0'

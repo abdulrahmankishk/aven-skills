@@ -1,6 +1,6 @@
 ---
 name: trader-risk
-description: Risk Manager. Checks every trade against...
+description: trader-risk
 argument-hint: "[path to orders.json]"
 ---
 

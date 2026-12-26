@@ -1,3 +1,8 @@
+---
+name: objection-handling
+description: الرد على الاعتراضات
+---
+
 # الرد على الاعتراضات
 
 **الحالة:** ✅ متثبتة ومختبرة · **المسار:** `sales/03-objection-handling` · **بيتطلب:** مفيش

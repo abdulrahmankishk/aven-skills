@@ -1,6 +1,6 @@
 ---
 name: content-calendar-planner
-description: Builds content calendars for blogs, social...
+description: Content Calendar Planner
 argument-hint: brand, channels, time range, and business goal
 allowed-tools: Read, Write
 ---

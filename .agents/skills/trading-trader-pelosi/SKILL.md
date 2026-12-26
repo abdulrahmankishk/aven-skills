@@ -1,6 +1,6 @@
 ---
 name: trader-pelosi
-description: The Pelosi Tracker. Watches the stock trades...
+description: trader-pelosi
 argument-hint: "[member name] [--read]"
 ---
 

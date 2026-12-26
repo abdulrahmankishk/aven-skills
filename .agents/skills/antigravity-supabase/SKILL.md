@@ -1,3 +1,8 @@
+---
+name: supabase
+description: Auth وEdge Functions وmigrations وRLS.
+---
+
 # Supabase
 
 **الحالة:** ✅ · **الفئة:** Automation & DevOps · **المصدر:** supabase/agent-skills · **الرخصة:** MIT · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

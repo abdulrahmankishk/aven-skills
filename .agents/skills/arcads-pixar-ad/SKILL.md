@@ -1,6 +1,6 @@
 ---
 name: pixar-ad
-description: Turn a product (URL and/or product image)...
+description: Arcads Pixar Ad
 ---
 
 # Arcads Pixar Ad

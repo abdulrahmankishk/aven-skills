@@ -1,3 +1,8 @@
+---
+name: video-use
+description: مونتاج بالمحادثة + قواعد صحّة إنتاج صارمة.
+---
+
 # video-use
 
 **الحالة:** ✅ · **الفئة:** Video Editing · **المصدر:** browser-use/video-use · **الرخصة:** MIT · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

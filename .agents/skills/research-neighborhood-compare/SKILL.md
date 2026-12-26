@@ -1,3 +1,8 @@
+---
+name: neighborhood-compare
+description: neighborhood compare
+---
+
 # مقارنة أحياء/مناطق بمصفوفة قرار
 
 **الحالة:** ✅ جاهزة · **المصادر:** ممارسة تحليل السوق · Munger (قرارات بمتعدد معايير) · `research/01-price-report`.

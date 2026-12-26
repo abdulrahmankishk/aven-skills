@@ -1,6 +1,6 @@
 ---
 name: referral-program-designer
-description: Designs referral programs with incentives...
+description: Referral Program Designer
 argument-hint: product, audience, referral reward, and goal
 allowed-tools: Read, Write
 ---

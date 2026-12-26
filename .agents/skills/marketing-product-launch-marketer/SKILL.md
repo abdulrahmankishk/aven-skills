@@ -1,6 +1,6 @@
 ---
 name: product-launch-marketer
-description: Plans product-launch messaging, channel...
+description: Product Launch Marketer
 argument-hint: product, launch date, audience, and business objective
 allowed-tools: Read, Write
 ---

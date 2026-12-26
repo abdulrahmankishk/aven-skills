@@ -1,3 +1,8 @@
+---
+name: frontend-design
+description: صفحات مش شبه قوالب الـAI
+---
+
 # Frontend Design
 
 **الحالة:** ✅ جاهزة للرفع على Claude · **المصدر:** anthropics/skills · **الرخصة:** Apache-2.0 · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

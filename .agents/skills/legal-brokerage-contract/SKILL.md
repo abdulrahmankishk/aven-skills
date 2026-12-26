@@ -1,3 +1,8 @@
+---
+name: brokerage-contract
+description: عقد سمسرة (docx)
+---
+
 # عقد سمسرة (docx)
 
 **الحالة:** ✅ متثبتة ومختبرة · **المسار:** `legal/03-brokerage-contract` · **بيتطلب:** python3 · python-docx

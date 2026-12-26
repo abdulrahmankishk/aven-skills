@@ -1,3 +1,8 @@
+---
+name: context7-docs
+description: Context7 Docs
+---
+
 # Context7 Docs
 
 **الحالة:** ✅ جاهزة للرفع · **المصدر:** lufox-digital/context7-skill · **الرخصة:** MIT AND CC-BY-SA-4.0 · **تاريخ:** ٢٥ ديسمبر ٢٠٢٦

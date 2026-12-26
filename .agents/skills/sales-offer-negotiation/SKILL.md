@@ -1,3 +1,8 @@
+---
+name: offer-negotiation
+description: التفاوض على العرض
+---
+
 # التفاوض على العرض
 
 **الحالة:** ✅ متثبتة ومختبرة · **المسار:** `sales/05-offer-negotiation`

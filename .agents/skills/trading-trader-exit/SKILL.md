@@ -1,6 +1,6 @@
 ---
 name: trader-exit
-description: Exit Planner. Sets your stop and your target...
+description: trader-exit
 argument-hint: "[--stop or-mid|or-low|price:X|pct:X|atr:K] [--target 2R|1R|price:X]"
 ---
 

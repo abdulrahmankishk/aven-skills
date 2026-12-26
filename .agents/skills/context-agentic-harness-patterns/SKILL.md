@@ -1,3 +1,8 @@
+---
+name: agentic-harness-patterns
+description: Agentic Harness Patterns
+---
+
 # Agentic Harness Patterns
 
 **الحالة:** ✅ جاهزة للرفع · **المصدر:** keli-wen/agentic-harness-patterns-skill · **الرخصة:** MIT · **تاريخ:** ٢٥ ديسمبر ٢٠٢٦

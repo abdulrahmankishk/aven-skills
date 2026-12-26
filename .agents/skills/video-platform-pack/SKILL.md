@@ -1,6 +1,6 @@
 ---
 name: platform-pack
-description: Platform pack for Claude: turns one finished...
+description: Platform Pack
 license: MIT
 ---
 

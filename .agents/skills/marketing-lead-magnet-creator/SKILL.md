@@ -1,6 +1,6 @@
 ---
 name: lead-magnet-creator
-description: Creates lead magnet concepts and drafts for...
+description: Lead Magnet Creator
 argument-hint: audience, topic, funnel stage, and conversion goal
 allowed-tools: Read, Write
 ---

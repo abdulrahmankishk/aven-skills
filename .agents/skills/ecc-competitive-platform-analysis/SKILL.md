@@ -1,6 +1,6 @@
 ---
 name: competitive-platform-analysis
-description: Use when scoping a competitive landscape...
+description: Competitive Platform Analysis
 license: MIT
 ---
 

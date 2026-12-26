@@ -1,6 +1,6 @@
 ---
 name: clone-hook
-description: Identify a video ad''s hook and clone it for...
+description: Arcads Clone Hook
 ---
 
 # Arcads Clone Hook

@@ -1,3 +1,8 @@
+---
+name: competitor-audit
+description: تحليل حساب منافس
+---
+
 # تحليل حساب منافس
 
 **الحالة:** ✅ متثبتة ومختبرة · **المسار:** `social/04-competitor-audit` · **بيتطلب:** مفيش

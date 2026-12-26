@@ -1,6 +1,6 @@
 ---
 name: song-ad
-description: AI music ads: turn a product into a song...
+description: Song ad (AI music ads)
 ---
 
 # Song ad (AI music ads)

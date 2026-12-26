@@ -1,6 +1,6 @@
 ---
 name: newsletter-strategy-builder
-description: Designs newsletter strategy, editorial mix...
+description: Newsletter Strategy Builder
 argument-hint: audience, newsletter goal, cadence, and monetization model
 allowed-tools: Read, Write
 ---

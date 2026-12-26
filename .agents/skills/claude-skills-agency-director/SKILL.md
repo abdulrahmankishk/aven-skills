@@ -1,3 +1,8 @@
+---
+name: agency-director
+description: Agency Director
+---
+
 # Agency Director
 
 **الحالة:** ✅ جاهزة للرفع · **المصدر:** Raheel2774/agency-agents (fork of contains-studio/agents) · **الرخصة:** MIT · **تاريخ:** ٢٥ ديسمبر ٢٠٢٦

@@ -1,6 +1,6 @@
 ---
 name: strategic-compact
-description: Suggests manual context compaction at...
+description: Strategic Compact Skill
 license: MIT
 ---
 

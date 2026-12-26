@@ -1,3 +1,8 @@
+---
+name: expo-skills
+description: بناء تطبيقات موبايل بـReact Native/Expo.
+---
+
 # Expo Skills
 
 **الحالة:** ✅ · **الفئة:** Vibe Coding · **المصدر:** expo/skills · **الرخصة:** MIT · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

@@ -1,6 +1,6 @@
 ---
 name: generative-engine-optimisation-geo
-description: Generative Engine Optimisation (GEO) and SEO...
+description: Generative Engine Optimisation (GEO)
 argument-hint: website URL, target page, keyword cluster, or audit goal
 allowed-tools: Read, Write
 ---

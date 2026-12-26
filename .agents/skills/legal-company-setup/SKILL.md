@@ -1,3 +1,8 @@
+---
+name: company-setup
+description: لما تبدأ تسجيل Aven Properties رسميًا.
+---
+
 # تأسيس شركة عقارات (GAFI)
 
 **الحالة:** 📄 مرجع قانوني · **المسار:** `legal/01-company-setup` · **بيتطلب:** محامي/مركز خدمات المستثمرين

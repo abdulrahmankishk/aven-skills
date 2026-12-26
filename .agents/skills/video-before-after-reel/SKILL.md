@@ -1,6 +1,6 @@
 ---
 name: before-after-reel
-description: Before After video-editing style for Claude...
+description: Before After
 license: MIT
 ---
 

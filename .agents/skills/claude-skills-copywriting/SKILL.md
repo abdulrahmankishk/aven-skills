@@ -1,3 +1,8 @@
+---
+name: copywriting
+description: كتابة الكوبي اللي بيبيع: هوكات وبايو وصفحات
+---
+
 # Copywriting
 
 **الحالة:** ✅ جاهزة للرفع على Claude · **المصدر:** coreyhaines31/marketingskills · **الرخصة:** MIT · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

@@ -1,3 +1,8 @@
+---
+name: ai-seo
+description: إن اسمك يتذكر في إجابات ChatGPT وPerplexity.
+---
+
 # AI SEO
 
 **الحالة:** ✅ · **الفئة:** Marketing · **المصدر:** coreyhaines31/marketingskills · **الرخصة:** MIT · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

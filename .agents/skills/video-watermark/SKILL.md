@@ -1,3 +1,8 @@
+---
+name: watermark
+description: ووترمارك Aven
+---
+
 # ووترمارك Aven
 
 **الحالة:** ✅ متثبتة ومختبرة · **المسار:** `video/04-watermark` · **بيتطلب:** ffmpeg

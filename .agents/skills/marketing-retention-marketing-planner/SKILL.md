@@ -1,6 +1,6 @@
 ---
 name: retention-marketing-planner
-description: Plans retention campaigns, activation...
+description: Retention Marketing Planner
 argument-hint: product, user stage, churn risk, and retention goal
 allowed-tools: Read, Write
 ---

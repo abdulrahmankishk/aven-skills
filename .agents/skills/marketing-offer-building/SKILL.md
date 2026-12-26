@@ -1,3 +1,8 @@
+---
+name: offer-building
+description: بناء عرض (Grand Slam Offer) — $100M Offers
+---
+
 # بناء عرض (Grand Slam Offer) — $100M Offers
 
 **الحالة:** ✅ متثبتة (الإطار منسوخ ومقروء) · **الأصل:** `vendor/wondel-skills/hundred-million-offers` (MIT) · **المصدر:** Alex Hormozi

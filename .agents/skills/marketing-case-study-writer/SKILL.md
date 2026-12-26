@@ -1,6 +1,6 @@
 ---
 name: case-study-writer
-description: Writes customer case studies, success...
+description: Case Study Writer
 argument-hint: customer, problem, solution, and measurable result
 allowed-tools: Read, Write
 ---

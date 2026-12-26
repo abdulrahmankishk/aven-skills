@@ -1,6 +1,6 @@
 ---
 name: fpv-drone-path
-description: Ready-to-use FPV drone-path video prompt...
+description: FPV World Tour — Drone Path Prompt
 ---
 
 # FPV World Tour — Drone Path Prompt

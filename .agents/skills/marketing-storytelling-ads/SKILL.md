@@ -1,3 +1,8 @@
+---
+name: storytelling-ads
+description: ستوريتيلنج للإعلان والفيديو (٣٠ ثانية)
+---
+
 # ستوريتيلنج للإعلان والفيديو (٣٠ ثانية)
 
 **الحالة:** ✅ جاهزة · **المصادر:** Donald Miller *Building a StoryBrand* · Jonah Berger *Contagious* (STEPPS) · ممارسة الريلز.

@@ -1,6 +1,6 @@
 ---
 name: local-seo-optimizer
-description: Optimizes local SEO strategy, profiles...
+description: Local SEO Optimizer
 argument-hint: business type, location, service area, and local SEO goal
 allowed-tools: Read, Write
 ---

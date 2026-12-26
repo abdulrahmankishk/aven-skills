@@ -1,6 +1,6 @@
 ---
 name: pricing-page-copywriter
-description: Writes and rewrites pricing pages, plan...
+description: Pricing Page Copywriter
 argument-hint: plans, audience, objections, and conversion goal
 allowed-tools: Read, Write
 ---

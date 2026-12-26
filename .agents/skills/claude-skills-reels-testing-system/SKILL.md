@@ -1,3 +1,8 @@
+---
+name: reels-testing-system
+description: Reels Testing System
+---
+
 # Reels Testing System
 
 **الحالة:** ✅ جاهزة للرفع · **المصدر:** طريقة من ريل @ghalebi، مكتوبة كخطوات · **الرخصة:** MIT · **تاريخ:** ٢٥ ديسمبر ٢٠٢٦

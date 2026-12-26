@@ -1,6 +1,6 @@
 ---
 name: seo-geo
-description: SEO & GEO (Generative Engine Optimization)...
+description: SEO/GEO Optimization Skill
 argument-hint: website URL, target page, keyword cluster, or audit goal
 allowed-tools: Read, Write, WebSearch
 ---

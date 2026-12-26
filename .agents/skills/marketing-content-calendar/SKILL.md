@@ -1,3 +1,8 @@
+---
+name: content-calendar
+description: تقويم محتوى ٣٠ يوم
+---
+
 # تقويم محتوى ٣٠ يوم
 
 **الحالة:** ✅ متثبتة ومختبرة · **المسار:** `marketing/05-content-calendar` · **بيتطلب:** python3 · openpyxl

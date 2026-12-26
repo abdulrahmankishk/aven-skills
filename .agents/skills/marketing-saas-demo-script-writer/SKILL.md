@@ -1,6 +1,6 @@
 ---
 name: saas-demo-script-writer
-description: Writes demo scripts for sales, onboarding...
+description: SaaS Demo Script Writer
 argument-hint: product, audience, demo context, and key outcome
 allowed-tools: Read, Write
 ---

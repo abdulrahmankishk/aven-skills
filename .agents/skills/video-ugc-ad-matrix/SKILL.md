@@ -1,6 +1,6 @@
 ---
 name: ugc-ad-matrix
-description: Performance-ad editor for UGC...
+description: UGC Ad Matrix
 license: MIT
 ---
 

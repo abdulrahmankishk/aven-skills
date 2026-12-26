@@ -1,6 +1,6 @@
 ---
 name: influencer-brief
-description: Generates a complete influencer marketing...
+description: Influencer Campaign Brief Generator
 argument-hint: brand name, product, and one-line campaign goal
 allowed-tools: Read, Write
 ---

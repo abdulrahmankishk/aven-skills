@@ -1,6 +1,6 @@
 ---
 name: feature-announcement-writer
-description: Writes feature announcements for email...
+description: Feature Announcement Writer
 argument-hint: feature, audience, distribution channel, and benefit
 allowed-tools: Read, Write
 ---

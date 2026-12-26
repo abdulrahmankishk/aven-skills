@@ -1,6 +1,6 @@
 ---
 name: trader-news
-description: News Monitor. Tracks breaking news on every...
+description: trader-news
 argument-hint: "[tickers]"
 ---
 

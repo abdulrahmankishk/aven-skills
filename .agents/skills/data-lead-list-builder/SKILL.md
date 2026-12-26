@@ -1,3 +1,8 @@
+---
+name: lead-list-builder
+description: بناء قايمة ليدز من مصادر عامة
+---
+
 # بناء قايمة ليدز من مصادر عامة
 
 **الحالة:** ✅ متثبتة ومختبرة · **المسار:** `data/01-lead-list-builder` · **بيتطلب:** python3 · pandas · openpyxl

@@ -1,3 +1,8 @@
+---
+name: skill-creator
+description: تحويل طريقة شغلك لمهارة قابلة للتكرار
+---
+
 # Skill Creator
 
 **الحالة:** ✅ جاهزة للرفع على Claude · **المصدر:** anthropics/skills · **الرخصة:** Apache-2.0 · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

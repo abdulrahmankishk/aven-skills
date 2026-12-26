@@ -1,3 +1,8 @@
+---
+name: browser-use
+description: يشغّل Chrome عبر CDP للسكرابينج والـQA.
+---
+
 # Browser Use CLI
 
 **الحالة:** 📄 · **الفئة:** Automation & DevOps · **المصدر:** browser-use/browser-use · **الرخصة:** MIT · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

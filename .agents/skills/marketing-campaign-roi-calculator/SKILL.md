@@ -1,6 +1,6 @@
 ---
 name: campaign-roi-calculator
-description: Calculates expected or realized ROI for...
+description: Campaign ROI Calculator
 argument-hint: campaign budget, creator mix, traffic or revenue assumptions
 allowed-tools: Read, Write
 ---

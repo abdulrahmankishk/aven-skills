@@ -1,3 +1,8 @@
+---
+name: writing-plans
+description: [نتيجة واحدة قابلة للقياس]
+---
+
 # كتابة خطة تنفيذ قبل أي شغل متعدد الخطوات
 
 **الحالة:** ✅ متثبتة ومستخدمة · **الأصل:** `obra/superpowers` (MIT) — skill `writing-plans` · نسخة إنجليزية كاملة في `vendor/superpowers/skills/writing-plans/`

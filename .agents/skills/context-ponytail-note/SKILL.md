@@ -1,3 +1,8 @@
+---
+name: ponytail-note
+description: Ponytail — أقل كود وأقل كلام (موجود عندنا)
+---
+
 # Ponytail — أقل كود وأقل كلام (موجود عندنا)
 
 **الحالة:** ✅ · **الريبو:** https://github.com/DietrichGebert/ponytail · **MIT** · **★219,702**

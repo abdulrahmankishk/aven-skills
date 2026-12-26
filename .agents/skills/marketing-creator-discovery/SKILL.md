@@ -1,6 +1,6 @@
 ---
 name: creator-discovery
-description: Builds a creator sourcing strategy and...
+description: Creator Discovery
 argument-hint: brand, campaign goal, audience, platform, and creator type
 allowed-tools: Read, Write
 ---

@@ -1,3 +1,8 @@
+---
+name: markitdown
+description: MarkItDown — تحويل PDF وWord وExcel…
+---
+
 # MarkItDown — تحويل PDF وWord وExcel لـMarkdown
 
 **الحالة:** ✅ متثبتة ومختبرة · **المصدر:** microsoft/markitdown · MIT · **تاريخ:** ٢٥ ديسمبر ٢٠٢٦

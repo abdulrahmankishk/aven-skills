@@ -1,6 +1,6 @@
 ---
 name: unified-memory
-description: Share durable, inspectable context and...
+description: Unified Memory
 license: MIT
 ---
 

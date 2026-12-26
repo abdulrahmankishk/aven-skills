@@ -1,6 +1,6 @@
 ---
 name: brand-discovery
-description: Use when a brand needs to discover or...
+description: Brand Discovery
 license: MIT
 ---
 

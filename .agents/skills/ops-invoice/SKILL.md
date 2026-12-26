@@ -1,3 +1,8 @@
+---
+name: invoice
+description: فاتورة عمولة
+---
+
 # فاتورة عمولة
 
 **الحالة:** ✅ متثبتة ومختبرة · **المسار:** `ops/04-invoice` · **بيتطلب:** python3 · openpyxl

@@ -1,6 +1,6 @@
 ---
 name: trader-entry
-description: Entry Timer. Watches a setup bar by bar and...
+description: trader-entry
 argument-hint: "[TICKER] [--setup orb|level] [--interval 5m|1m]"
 ---
 

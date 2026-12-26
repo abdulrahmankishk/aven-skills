@@ -1,3 +1,8 @@
+---
+name: seo-audit
+description: SEO Audit
+---
+
 # SEO Audit
 
 **الحالة:** ✅ · **الفئة:** Marketing · **المصدر:** coreyhaines31/marketingskills · **الرخصة:** MIT · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

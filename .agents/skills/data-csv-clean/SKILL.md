@@ -1,3 +1,8 @@
+---
+name: csv-clean
+description: تنظيف أي CSV
+---
+
 # تنظيف أي CSV
 
 **الحالة:** ✅ متثبتة ومختبرة · **المسار:** `data/02-csv-clean` · **بيتطلب:** python3 · pandas

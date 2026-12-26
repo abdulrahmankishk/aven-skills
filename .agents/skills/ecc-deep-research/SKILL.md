@@ -1,6 +1,6 @@
 ---
 name: deep-research
-description: Multi-source deep research using firecrawl...
+description: Deep Research
 license: MIT
 ---
 

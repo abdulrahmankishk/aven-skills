@@ -1,6 +1,6 @@
 ---
 name: affiliate-program-planner
-description: Plans affiliate programs including...
+description: Affiliate Program Planner
 argument-hint: product, margin, partner type, and program goal
 allowed-tools: Read, Write
 ---

@@ -1,3 +1,8 @@
+---
+name: marketing-psychology
+description: مبادئ الإقناع: ليه الناس بتحفظ وبتشير
+---
+
 # Marketing Psychology
 
 **الحالة:** ✅ جاهزة للرفع على Claude · **المصدر:** coreyhaines31/marketingskills · **الرخصة:** MIT · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

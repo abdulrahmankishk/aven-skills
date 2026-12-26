@@ -1,6 +1,6 @@
 ---
 name: media-router
-description: Smart router for any "generate" or...
+description: Arcads Media Router
 ---
 
 # Arcads Media Router

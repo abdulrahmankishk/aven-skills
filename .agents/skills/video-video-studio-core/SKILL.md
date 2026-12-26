@@ -1,6 +1,6 @@
 ---
 name: video-studio-core
-description: Shared engine and editor brain for the Video...
+description: Video Studio Core (v2)
 license: MIT
 ---
 

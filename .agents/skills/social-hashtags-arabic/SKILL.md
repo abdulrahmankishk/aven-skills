@@ -1,3 +1,8 @@
+---
+name: hashtags-arabic
+description: هاشتاجات عربية للعقارات
+---
+
 # هاشتاجات عربية للعقارات
 
 **الحالة:** ✅ متثبتة ومختبرة · **المسار:** `social/05-hashtags-arabic`

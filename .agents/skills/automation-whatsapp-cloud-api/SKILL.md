@@ -1,3 +1,8 @@
+---
+name: whatsapp-cloud-api
+description: واتساب رسمي (Cloud API)
+---
+
 # واتساب رسمي (Cloud API)
 
 **الحالة:** 📄 موثقة (مجاني بحد) · **المسار:** `automation/03-whatsapp-cloud-api` · **بيتطلب:** Meta Business + رقم منفصل

@@ -1,3 +1,8 @@
+---
+name: ios-simulator
+description: يشغّل ويختبر تطبيقات iOS في المحاكي.
+---
+
 # iOS Simulator
 
 **الحالة:** ✅ · **الفئة:** Vibe Coding · **المصدر:** conorluddy/ios-simulator-skill · **الرخصة:** MIT · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

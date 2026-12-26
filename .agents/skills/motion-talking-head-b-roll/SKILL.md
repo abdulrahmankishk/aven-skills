@@ -1,3 +1,8 @@
+---
+name: talking-head-b-roll
+description: B-roll على فيديو كلام
+---
+
 # B-roll على فيديو كلام
 
 **الحالة:** ✅ متثبتة (محتوى كامل + مراجع + سكربتات) · **المصدر:** iart-ai/motion-skills (MIT) · **تاريخ السحب:** ٢٥ ديسمبر ٢٠٢٦

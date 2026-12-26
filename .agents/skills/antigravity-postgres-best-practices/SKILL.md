@@ -1,3 +1,8 @@
+---
+name: postgres-best-practices
+description: تحسين استعلامات SQL والفهارس والـpooling.
+---
+
 # Postgres Best Practices
 
 **الحالة:** ✅ · **الفئة:** Automation & DevOps · **المصدر:** supabase/agent-skills · **الرخصة:** MIT · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

@@ -1,3 +1,8 @@
+---
+name: ffmpeg
+description: قص وترجمة وتصدير للريلز والشورتس بـffmpeg.
+---
+
 # FFmpeg Skill
 
 **الحالة:** ✅ · **الفئة:** Video Editing · **المصدر:** kajisho5/ffmpeg-skill · **الرخصة:** MIT · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

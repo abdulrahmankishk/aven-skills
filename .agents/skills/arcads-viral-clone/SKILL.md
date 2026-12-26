@@ -1,6 +1,6 @@
 ---
 name: viral-clone
-description: Clone any viral video ad frame by frame with...
+description: Arcads Viral Clone (product swap)
 ---
 
 # Arcads Viral Clone (product swap)

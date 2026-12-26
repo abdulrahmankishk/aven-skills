@@ -1,3 +1,8 @@
+---
+name: best-time-posting
+description: أفضل وقت للنشر
+---
+
 # أفضل وقت للنشر
 
 **الحالة:** ✅ متثبتة ومختبرة · **المسار:** `social/08-best-time-posting` · **بيتطلب:** Insights

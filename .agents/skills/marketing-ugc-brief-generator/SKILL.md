@@ -1,6 +1,6 @@
 ---
 name: ugc-brief-generator
-description: Generates briefs for UGC creators with...
+description: UGC Brief Generator
 argument-hint: product, audience, platform, and content objective
 allowed-tools: Read, Write
 ---

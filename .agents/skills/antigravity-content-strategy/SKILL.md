@@ -1,3 +1,8 @@
+---
+name: content-strategy
+description: تخطيط المحتوى: إيه الموضوع اللي يستاهل الأول.
+---
+
 # Content Strategy
 
 **الحالة:** ✅ · **الفئة:** Marketing · **المصدر:** coreyhaines31/marketingskills · **الرخصة:** MIT · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

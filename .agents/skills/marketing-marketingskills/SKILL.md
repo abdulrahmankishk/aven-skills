@@ -1,3 +1,8 @@
+---
+name: marketingskills
+description: حزمة marketingskills — ٥٣ مهارة تسويق (Corey…
+---
+
 # حزمة marketingskills — ٥٣ مهارة تسويق (Corey Haines)
 
 **الحالة:** ✅ محفوظة كاملة (٥٣ مهارة + مراجع) · **المصدر:** coreyhaines31/marketingskills · MIT · ★68,423 · **تاريخ السحب:** ٢٥ ديسمبر ٢٠٢٦

@@ -1,3 +1,8 @@
+---
+name: developer-dossier
+description: ملف مطور عقاري
+---
+
 # ملف مطور عقاري
 
 **الحالة:** 📄 موثقة · **المسار:** `research/04-developer-dossier` · **بيتطلب:** مصادر عامة

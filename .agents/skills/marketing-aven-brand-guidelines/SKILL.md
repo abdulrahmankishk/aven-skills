@@ -1,3 +1,8 @@
+---
+name: aven-brand-guidelines
+description: هوية Aven — الدليل اللي أي مخرج بيتقيد بيه
+---
+
 # هوية Aven — الدليل اللي أي مخرج بيتقيد بيه
 
 **الحالة:** ✅ متثبتة ومختبرة (مطبّقة في الكاروسيل والكروت والـPDF) · **المصدر:** `assets/` + `lib/aven.py` + مقارنة `realestate/07-design-benchmark`

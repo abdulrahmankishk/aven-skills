@@ -1,6 +1,6 @@
 ---
 name: claude-code-five-tools
-description: ٥ أدوات مجانية مع Claude Code من ريل...
+description: ٥ أدوات مجانية مع Claude Code
 ---
 
 # ٥ أدوات مجانية مع Claude Code

@@ -1,3 +1,8 @@
+---
+name: design-benchmark
+description: bash
+---
+
 # سحب نظام تصميم أي موقع منافس (SkillUI) — ومقارنته بهوية Aven
 
 **الحالة:** ✅ متثبتة ومختبرة · **الأداة:** SkillUI (`npx skillui --url`) — مجاني، npm · **اتجربت:** ١٣ ديسمبر ٢٠٢٦

@@ -1,3 +1,8 @@
+---
+name: variant-analysis
+description: يدوّر على أخطاء شبيهة باللي اتصلّح.
+---
+
 # Variant Analysis
 
 **الحالة:** ✅ · **الفئة:** Security · **المصدر:** trailofbits/skills · **الرخصة:** CC-BY-SA-4.0 · **تاريخ التسجيل:** ٢٥ ديسمبر ٢٠٢٦

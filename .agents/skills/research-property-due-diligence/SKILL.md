@@ -1,3 +1,8 @@
+---
+name: property-due-diligence
+description: فحص عقار قبل البيع
+---
+
 # فحص عقار قبل البيع
 
 **الحالة:** 📄 موثقة (تشيك ليست) · **المسار:** `research/06-property-due-diligence` · **بيتطلب:** مصادر رسمية
