@@ -1,6 +1,6 @@
 ---
 name: fastsh-tools
-description: bash
+description: أدوات fastsh السريعة
 ---
 
 # ٣ أدوات من fastsh — منفّذة عندنا وشغّالة (مش أفكار)
