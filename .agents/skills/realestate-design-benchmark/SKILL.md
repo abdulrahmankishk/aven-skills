@@ -1,6 +1,6 @@
 ---
 name: design-benchmark
-description: bash
+description: سحب نظام تصميم أي موقع منافس ومقارنته بـAven
 ---
 
 # سحب نظام تصميم أي موقع منافس (SkillUI) — ومقارنته بهوية Aven
